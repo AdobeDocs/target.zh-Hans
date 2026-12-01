@@ -2,7 +2,7 @@
 keywords: 推荐;备用
 description: 了解如何在Adobe [!DNL Target Recommendations]中使用备份推荐。
 title: 使用备用推荐
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
 feature: Recommendations
 role: User
 level: Intermediate

@@ -45,7 +45,7 @@ ht-degree: 24%
 <table>
 <thead>
 <tr>
-<th>[！BADGE New]{type=Positive} <strong>辅助进程入口点已添加到活动列表</strong><br/></th>
+<th>[!BADGE New]{type=Positive} <strong>辅助进程入口点已添加到活动列表</strong><br/></th>
 </tr>
 </thead>
 <tbody>
@@ -65,7 +65,7 @@ ht-degree: 24%
 <table>
 <thead>
 <tr>
-<th>已向Adobe Target</strong><br/>添加[！BADGE New]{type=Positive} <strong>Safari支持</th>
+<th>已向Adobe Target</strong><br/>添加[!BADGE New]{type=Positive} <strong>Safari支持</th>
 </tr>
 </thead>
 <tbody>

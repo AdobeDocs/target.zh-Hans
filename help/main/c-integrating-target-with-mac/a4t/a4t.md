@@ -136,7 +136,7 @@ A4T报告在[!DNL Target]中可用，它们也可以在[!DNL Analytics]中打开
 * A4T的工作原理
 * A4T的先决条件
 
->[!VIDEO](https://video.tv.adobe.com/v/17384)
+>[!VIDEO](https://video.tv.adobe.com/v/3421723?captions=chi_hans)
 
 ### Analytics/Adobe Target集成(A4T) (40:33) ![教程徽章](/help/main/assets/tutorial.png)
 

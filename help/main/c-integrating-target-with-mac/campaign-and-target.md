@@ -84,6 +84,6 @@ ht-degree: 34%
 
 ## 视频：将[!DNL Target]与[!DNL Campaign]集成
 
->[!VIDEO](https://video.tv.adobe.com/v/35149)
+>[!VIDEO](https://video.tv.adobe.com/v/3508014?captions=chi_hans)
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-campaign-and-target.md}}

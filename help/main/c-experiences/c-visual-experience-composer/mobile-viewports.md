@@ -159,12 +159,12 @@ ht-degree: 19%
 * 预览和构建响应式网站的体验
 * 使用叠加高亮显示元素类型
 
->[!VIDEO](https://video.tv.adobe.com/v/17401)
+>[!VIDEO](https://video.tv.adobe.com/v/30330?captions=chi_hans)
 
 ### Adobe Target 中的帐户首选项 ![“概述”标记](/help/main/assets/overview.png)
 
 本视频从4:40开始介绍设置移动视区。
 
->[!VIDEO](https://video.tv.adobe.com/v/17379)
+>[!VIDEO](https://video.tv.adobe.com/v/3507633?captions=chi_hans)
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-mobile-viewports.md}}

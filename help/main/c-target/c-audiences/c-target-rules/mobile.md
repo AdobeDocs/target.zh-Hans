@@ -111,6 +111,6 @@ iOS 12.2（或更高版本）更新不会影响以下模型的识别，因为这
 * 创建受众
 * 定义受众类别
 
->[!VIDEO](https://video.tv.adobe.com/v/17392)
+>[!VIDEO](https://video.tv.adobe.com/v/3507778?captions=chi_hans)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-mobile.md}}

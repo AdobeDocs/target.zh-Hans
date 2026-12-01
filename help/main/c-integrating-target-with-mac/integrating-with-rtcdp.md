@@ -141,7 +141,7 @@ Real-Time CDP 轮廓属性可以共享给 [!DNL Target]，用于 HTML 产品建�
 * *目标概述*&#x200B;指南中的[Adobe Target连接](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/personalization/adobe-target-connection.html){target=_blank}
 * *目标概述*&#x200B;指南中的[映射属性](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/activate-profile-request-destinations.html?lang=zh-Hans#map-attributes){target=_blank}。
 * 在&#x200B;*目标概述*&#x200B;指南中[将受众激活到边缘个性化目标](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/activate-edge-personalization-destinations.html){target=_blank}。
-* 通过&#x200B;*目标概述*&#x200B;指南中“常见问题”下的 [!DNL Adobe Target] 和自定义Personalization目标](https://experienceleague.adobe.com/docs/experience-platform/destinations/destinations-faq.html?lang=en#same-next-page-personalization){target=_blank}进行同一页面和下一页面个性化。[
+* 通过&#x200B;*目标概述*&#x200B;指南中“常见问题”下的 [!DNL Adobe Target] 和自定义Personalization目标[&#128279;](https://experienceleague.adobe.com/docs/experience-platform/destinations/destinations-faq.html?lang=en#same-next-page-personalization){target=_blank}进行同一页面和下一页面个性化。
 
 ## 视频和博客帖子 {#videos-blogs}
 

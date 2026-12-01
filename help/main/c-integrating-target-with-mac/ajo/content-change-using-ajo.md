@@ -122,7 +122,7 @@ ht-degree: 1%
 
    有关配置文件属性的更多信息，请参阅&#x200B;*Journey Optimizer文档*&#x200B;中的[个性化编辑器入门](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/content-management/personalization/expression-editor/personalization-build-expressions){target=_blank}。
 
-1. 搜索并单击加号以添加“名字”配置文件属性，根据需要调整文本，然后单击“保存”****。
+1. 搜索并单击加号以添加“名字”配置文件属性，根据需要调整文本，然后单击“保存”**&#x200B;**。
 
    ![为名称](/help/main/c-integrating-target-with-mac/ajo/assets/add-profile-attribute-for-name.png)添加配置文件属性
 

@@ -3,10 +3,12 @@ keywords: Adobe Target；Co-worker；AI；技能；试验；推荐
 title: Adobe Target的同事技能
 description: 了解可用于Adobe Target的同事技能，包括活动发现、测试创建、分析、受众构成和建议疑难解答。
 feature: Overview
+role: User
+level: Beginner, Intermediate
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
     internal-label: Target
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '799'
 ht-degree: 2%

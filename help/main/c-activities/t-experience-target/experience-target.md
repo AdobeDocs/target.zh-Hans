@@ -3,6 +3,8 @@ keywords: 定位;体验定位;XT;登陆页面;登陆页面营销活动
 description: 了解如何在[!DNL Adobe Target]中使用[!UICONTROL 体验定位] (XT)活动，根据营销人员定义的一组规则和标准将内容交付给特定受众。
 title: 什么是[!UICONTROL 体验定位] (XT)活动？
 feature: Experience Targeting
+role: User
+level: Beginner
 exl-id: 416d8941-d4de-487f-8fd2-27806b73a63c
 TQID: 'https://experienceleague.adobe.com/PCTBCP2tGaNZSIAScWLR84B6an42E-2PJ1Ijm0tHrn4'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '416'
 ht-degree: 2%

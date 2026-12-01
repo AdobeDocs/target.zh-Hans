@@ -3,6 +3,8 @@ keywords: QA;预览;书签;预览链接
 description: 了解如何使用Adobe [!DNL Target] QA书签强制[!DNL Target]将您从QA模式中释放出来。
 title: 如何使用活动QA书签？
 feature: Activities
+role: User, Developer
+level: Intermediate
 exl-id: dbfe59eb-6853-4909-abf1-e5630e979a98
 TQID: 'https://experienceleague.adobe.com/kOQcdF2WgiAGkOS3rrLWfDSFTvRJX8jb-IeaahWnM0c'
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0a683f6e68bb7481b9e45c91a275a46b84a1ffd8
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '356'
 ht-degree: 6%

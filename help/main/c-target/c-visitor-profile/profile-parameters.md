@@ -3,6 +3,8 @@ keywords: 轮廓脚本;轮廓脚本属性;轮廓脚本最佳实践;调试;调试
 description: 了解访客专属的一些属性，这些属性存储在访客的配置文件中，以提供可在您的Adobe [!DNL Target]活动中使用的信息。
 title: 什么是轮廓属性？
 feature: Audiences
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: 6c689629-bbd3-461e-9a68-5b16d4eb4250
 TQID: https://experienceleague.adobe.com/jW4BCxf12N2GRN4ZsxNR1xBd0upkEc-FjuTEQ4KvKis
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '2523'
 ht-degree: 86%

@@ -3,6 +3,8 @@ keywords: Target Standard;faq;常见问题解答;速查表;备忘单
 description: 浏览关于使用[!DNL Target]中各项功能的常见问题解答列表，以及信息和链接以了解更多信息。
 title: 可在何处找到优化和个性化问题的答案？
 feature: Overview
+role: User
+level: Beginner, Intermediate
 exl-id: 75e29d2a-78e7-40aa-b134-36a7cc8b3ed8
 TQID: 'https://experienceleague.adobe.com/ZLjNWdMjyDhOM4i7SzNGKZ5izqeusWmDLLNWG1HBaFg'
 product_v2:
@@ -45,7 +47,7 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '2918'
 ht-degree: 48%
@@ -215,7 +217,7 @@ ht-degree: 48%
 **如何使用[!DNL Target]的决策功能接收可用于单页应用程序(SPA)或服务器端集成的体验/选件？**
 
 +++查看详细信息
-使用包含 [JSON 产品建议](/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D)的[基于表单的活动](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E)的强大功能来实现您的目标。
+使用包含 [JSON 产品建议](/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D)的[基于表单的活动](/help/main/c-experiences/form-experience-composer.md#form-experience-composer)的强大功能来实现您的目标。
 
 +++
 
@@ -309,7 +311,7 @@ ht-degree: 48%
 +++查看详细信息
 尝试使用我们的帮助页面中列出的[故障诊断信息](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshoot-composer.md#troubleshoot-composer)。 如果这些方法都不起作用，请联系 [Adobe 支持](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)。
 
-此外，我们还提供了[基于表单的方法](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E)，这些方法可以帮助您。
+此外，我们还提供了[基于表单的方法](/help/main/c-experiences/form-experience-composer.md#form-experience-composer)，这些方法可以帮助您。
 
 另请阅读[增强型体验编辑器](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec)何时以及为何有用。 您可能需要联系IT部门以[Adobe的代理服务器](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#vec-best-practices)。
 
@@ -371,7 +373,7 @@ ht-degree: 48%
 **我是前[!DNL Target Classic]用户。 我是否可以在某些用例中使用我的 mbox？**
 
 +++查看详细信息
-使用[基于表单的方法](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E)来创建活动。
+使用[基于表单的方法](/help/main/c-experiences/form-experience-composer.md#form-experience-composer)来创建活动。
 
 +++
 
@@ -409,7 +411,7 @@ ht-degree: 48%
 **我能否使用[!UICONTROL Target]的决策功能接收可用于单页应用程序(SPA)或服务器端集成的体验/选件？**
 
 +++查看详细信息
-使用包含 [JSON 产品建议](/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D)的[基于表单的活动](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E)的强大功能来实现您的目标。
+使用包含 [JSON 产品建议](/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D)的[基于表单的活动](/help/main/c-experiences/form-experience-composer.md#form-experience-composer)的强大功能来实现您的目标。
 
 +++
 

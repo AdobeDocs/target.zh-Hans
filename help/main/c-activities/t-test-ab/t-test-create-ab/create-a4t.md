@@ -3,6 +3,8 @@ keywords: 定位；analytics；跟踪服务器；analytics for target；a4t
 description: 了解如何在[!DNL Adobe Target]中将活动配置为使用[!DNL Adobe Analytics]作为报表源(A4T)。
 title: 如何在[!DNL Target]中使用[!DNL Analytics]数据？
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate
 exl-id: 85605ff9-c09a-4a1a-9784-bdacda377e1d
 TQID: 'https://experienceleague.adobe.com/x38YsYI4a6-92oOr6Fs3RfKrJHbSaLNj0cki5CInPPg'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 4876228feee28031373f7e0abe62a66b05b15274
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '448'
 ht-degree: 0%
@@ -41,7 +43,7 @@ Analytics for Target (A4T)使用数据和量度[!DNL Adobe Analytics]测量[!DNL
 
 在创建活动之前，确立其目标，例如提高每位访客带来的收入(RPV)或增加购物车的点击次数。 然后选择用于衡量此目标的最终成功量度。 可随时在[!DNL Analytics]中选择其他量度，但您仍必须指定该测试预计会影响的一个量度。
 
-## 选择Analytics作为报表源 {#select-reporting-source}
+## 将Select分析作为报表源 {#select-reporting-source}
 
 >[!NOTE]
 >

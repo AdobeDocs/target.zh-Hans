@@ -3,6 +3,8 @@ keywords: qa；qa模式；活动qa；qa url；qa url；预览url；预览url
 description: 了解如何使用Adobe [!DNL Target] QA URL来执行简单的端到端活动QA，它提供了永不变更的预览链接、可选的受众定位以及从实时活动数据中分段的QA报表。
 title: 如何QA活动？
 feature: Activities
+role: User, Developer
+level: Intermediate
 exl-id: 5c606d61-6d13-4a9b-9a23-4840f1754d3c
 TQID: 'https://experienceleague.adobe.com/glE1Kx2xhqagq9v-SgSkdwr6lYwpioe4DlSkLRFQ0jI'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ec6df29fa12dab229b89c061a9db3374e38c2152
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1868'
 ht-degree: 12%

@@ -3,6 +3,8 @@ keywords: 多页面;历程测试;多页面活动
 description: 了解如何在Adobe [!DNL Target]中创建多页面活动，允许您使用特定于每个页面的设计跨多个页面创建故事。
 title: 如何创建多页面活动？
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: d000cc73-4729-4ce0-ab30-756dd3ca8545
 TQID: 'https://experienceleague.adobe.com/ZFqgbNp-sLF-ahG-uXKvWY0XPcxO0oZScGkpNX8hDHY'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c18d9e03-ac7d-4811-9c92-3e92ddc70ade
     internal-label: Mobile experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '374'
 ht-degree: 13%

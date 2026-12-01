@@ -1,9 +1,10 @@
 ---
 keywords: 响应令牌；令牌；插件；插件；at.js；响应；平台web sdk；google analytics
-description: 了解如何在 [!DNL Adobe Target] 中使用响应令牌来输出特定的信息，以便调试并与第三方工具集成。
+description: 了解如何在[!DNL Adobe Target]中使用响应令牌来输出特定的信息，以便调试并与第三方工具集成。
 title: 什么是响应令牌？如何使用它们？
 feature: Administration & Configuration
 role: Admin
+level: Intermediate, Experienced
 exl-id: d0c1e914-3172-466d-9721-fe0690abd30b
 TQID: https://experienceleague.adobe.com/Fm2VW0HmAPjf0ZCDawI-s1nPl3c-wjU-evhq-tSAKqA
 product_v2:
@@ -43,13 +44,11 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 1767
+source-wordcount: '1768'
 ht-degree: 22%
-
 ---
-
 # 响应令牌
 
 响应令牌允许您自动将特定于[!DNL Adobe Target]的信息输出到品牌网页。 此信息可以包括有关活动、选件、体验、用户配置文件、地理信息等的详细信息。 这些详细信息提供了额外的响应数据，可用于与内部或第三方工具共享或用于调试。

@@ -1,8 +1,10 @@
 ---
 keywords: 客户关系管理；客户记录服务；crs；crm；mbox3rdpartyid；客户属性；定位；csv；crm；adobe experience cloud人员
-description: 了解如何使用客户关系管理(CRM)数据库中的企业客户数据在 [!DNL Adobe Target]中进行内容定位。
+description: 了解如何使用客户关系管理(CRM)数据库中的企业客户数据在[!DNL Adobe Target]中进行内容定位。
 title: 什么是客户属性以及如何使用它们？
 feature: Audiences
+role: User, Admin, Developer
+level: Intermediate, Experienced
 exl-id: 4a36230a-ae86-42a2-b6fe-60e7ab45e1a8
 TQID: https://experienceleague.adobe.com/Ahg5FSw4ugzcnpccVs6s5r5JMe37Oet4lEbC8CS21u4
 product_v2:
@@ -26,13 +28,11 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 1617
+source-wordcount: '1617'
 ht-degree: 29%
-
 ---
-
 # 客户属性
 
 有关使用[!DNL Adobe Experience Cloud People]服务中的客户属性将客户关系管理(CRM)数据库中的企业客户数据用于[!DNL Adobe Target]中的内容定位的信息。
@@ -52,8 +52,8 @@ ht-degree: 29%
 * 在使用[!DNL People]服务中的[!UICONTROL 客户属性]功能之前，您必须满足一些先决条件要求。 有关详细信息，请参阅&#x200B;*Experience Cloud界面和管理*&#x200B;指南的[客户属性](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/attributes.html?lang=zh-Hans#section_BD38693AFBF34926BA28E964963B4EA0)中的“上传客户属性的先决条件”。
 * 请注意，如&#x200B;*Experience Cloud界面和管理*&#x200B;指南中的[客户属性数据文件和源](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=cn)中所述，有关文件上传的限制。 作为最佳实践：
 
-   * 上载单个大型文件（在指定的[限制内](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=cn)）。 单个大文件优先于多个较小文件。
-   * 如果必须将上载拆分为多个文件，请确保在提交新文件之前已完全处理这些文件。 在提交批次中的下一个文件之前，请确保批次中的每个文件均已完全处理。
+  * 上载单个大型文件（在指定的[限制内](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=cn)）。 单个大文件优先于多个较小文件。
+  * 如果必须将上载拆分为多个文件，请确保在提交新文件之前已完全处理这些文件。 在提交批次中的下一个文件之前，请确保批次中的每个文件均已完全处理。
 
 * [!DNL Adobe]不保证CRM数据库中100%的客户属性（访客配置文件）数据将加载到[!DNL Experience Cloud]，因此可用于在[!DNL Target]中定位。 在当前设计中，有可能不加载一小部分数据（最多占大批量生产的0.1%）。
 * 从[!DNL Experience Cloud]导入到[!DNL Target]的客户属性数据的生命周期取决于访客配置文件的生命周期，默认情况下为14天。 有关详细信息，请参阅[访客配置文件生命周期](/help/main/c-target/c-visitor-profile/visitor-profile-lifetime.md#concept_D9F21B416F1F49159F03036BA2DD54FD)。

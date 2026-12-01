@@ -1,8 +1,10 @@
 ---
 keywords: 受众;受众规则;创建受众
-description: 了解如何创建自定义受众并将它们保存到 [!DNL Adobe Target] [!UICONTROL 受众]库以供在活动中使用。
+description: 了解如何创建自定义受众并将它们保存到[!DNL Adobe Target] [!UICONTROL 受众]库以供在活动中使用。
 title: 如何构建受众？
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: 59057461-d958-4d38-9725-53aacbe1f7eb
 TQID: https://experienceleague.adobe.com/-t5UqbGCl2EwCyScCq1B8X9bWxQQYWSd0e7RBoUoYQg
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 538
+source-wordcount: '539'
 ht-degree: 50%
-
 ---
-
 # 在[!DNL Target]中生成受众
 
 创建自定义受众并将它们保存到[!DNL Adobe Target] [!UICONTROL 受众]库，以便在您的活动中使用。 您还可以复制现有受众，然后对其进行编辑以创建类似受众并合并多个受众。

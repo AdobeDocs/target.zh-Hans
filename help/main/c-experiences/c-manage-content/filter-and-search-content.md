@@ -3,6 +3,8 @@ keywords: 内容库；资产；搜索；过滤器
 description: 了解如何在[!UICONTROL 选件]库中搜索代码和图像选件。
 title: 如何在选件库中搜索内容？
 feature: Experiences and Offers
+role: User
+level: Beginner
 exl-id: 68ff0da5-4556-493e-b6b3-7bcbba320d57
 TQID: 'https://experienceleague.adobe.com/xtTQAyp8W-kfGyICiennKS-122Ltte2bZr-i0o7nkYw'
 product_v2:
@@ -17,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '281'
 ht-degree: 0%

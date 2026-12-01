@@ -1,8 +1,10 @@
 ---
 keywords: 概述和参考
-description: 了解如何将Adobe [!DNL Target] 与Adobe Campaign结合使用以优化电子邮件内容。
-title: 如何将 [!DNL Target] 与Adobe Campaign集成？
+description: 了解如何将Adobe [!DNL Target]与Adobe Campaign结合使用来优化电子邮件内容。
+title: 如何将[!DNL Target]与Adobe Campaign集成？
 feature: Integrations
+role: User, Admin
+level: Intermediate
 exl-id: 605b8fe4-e32f-43bc-9131-245008b655e1
 TQID: https://experienceleague.adobe.com/RMW9ijj8UqzrDr1-PKwwfw5aWfH4YmtSi1HR7rLDSZ4
 product_v2:
@@ -16,13 +18,11 @@ topic_v2:
     internal-label: Customer experience
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 379
-ht-degree: 35%
-
+source-wordcount: '381'
+ht-degree: 34%
 ---
-
 # 将[!DNL Target]与Adobe Campaign集成
 
 使用带有[!DNL Adobe Campaign]的[!DNL Target]优化电子邮件内容。

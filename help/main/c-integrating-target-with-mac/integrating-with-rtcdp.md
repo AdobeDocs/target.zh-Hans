@@ -1,8 +1,10 @@
 ---
 keywords: Real-Time Customer Data Platform；rtcdp；个性化；aep 受众；Adobe Experience Platform 受众；轮廓属性
-description: 了解如何使用 [!DNL Target]/[!DNL Real-Time Customer Data Platform] (RTCDP) 集成提供更丰富的客户数据和更有效的个性化。
-title: 如何将 [!DNL Target] 与 [!DNL Real-Time Customer Data Platform] 集成？
+description: 了解如何使用[!DNL Target]/[!DNL Real-Time Customer Data Platform] (RTCDP)集成提供更丰富的客户数据和更有效的个性化。
+title: 如何将[!DNL Target]与[!DNL Real-Time Customer Data Platform]集成？
 feature: Integrations
+role: User, Admin, Developer
+level: Intermediate
 exl-id: 1c066b62-91a2-4b8c-807a-3cc56fca7778
 TQID: https://experienceleague.adobe.com/0Zw98ulFxHFH-PdV8tmocpOXYCKR2ciKtqFKwD44iiM
 product_v2:
@@ -31,13 +33,11 @@ topic_v2:
     internal-label: Privacy
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 6d72a6d0a1de27d8cd0286c799e61028d6419761
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 1239
-ht-degree: 67%
-
+source-wordcount: '1240'
+ht-degree: 65%
 ---
-
 # 与 [!DNL Real-Time Customer Data Platform] 集成
 
 基于 [!DNL Adobe Experience Platform]，[!DNL Real-Time Customer Data Platform] (RTCDP) 可帮助公司汇集来自多个企业来源的已知和匿名数据。 RTCDP 允许您创建轮廓，这些轮廓可用于在所有渠道和设备中实时提供个性化的客户体验。
@@ -122,9 +122,9 @@ Real-Time CDP 轮廓属性可以共享给 [!DNL Target]，用于 HTML 产品建�
 
 创建 JSON 产品建议以共享 AEP/统一轮廓属性 [!DNL Target]：
 
-1. 在[创建JSON选件](/help/main/c-experiences/c-manage-content/create-json-offer.md)时，从&#x200B;**[!UICONTROL 选择源]**&#x200B;列表中选择&#x200B;**[!UICONTROL Adobe Experience Platform]**。
-1. 从&#x200B;**[!UICONTROL 选择配置文件沙盒名称]**&#x200B;列表中，选择所需的沙盒。
-1. 从&#x200B;**[!UICONTROL 选择配置文件属性]**&#x200B;列表中，选择所需属性。
+1. 在[创建JSON选件](/help/main/c-experiences/c-manage-content/create-json-offer.md)时，从&#x200B;**[!UICONTROL Select源列表]**&#x200B;中选择&#x200B;**[!UICONTROL Adobe Experience Platform]**。
+1. 从&#x200B;**[!UICONTROL Select配置文件沙盒名称]**&#x200B;列表中，选择所需的沙盒。
+1. 从&#x200B;**[!UICONTROL Select配置文件属性]**&#x200B;列表中，选择所需的属性。
 1. （可选）从&#x200B;**[!UICONTROL 插入默认值]**&#x200B;列表中，选择所需的值。
 1. 单击&#x200B;**[!UICONTROL 添加]**。
 

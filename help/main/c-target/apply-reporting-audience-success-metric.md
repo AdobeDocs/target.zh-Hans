@@ -3,6 +3,8 @@ keywords: 定位;受众;报表;成功量度
 description: 了解如何在[!DNL Adobe Target]中选择一个能够让用户符合报表受众条件的成功量度。
 title: 能否将报表受众应用到成功量度？
 feature: Success Metrics
+role: User
+level: Intermediate
 exl-id: 6b2f6669-6178-4da4-850d-8b1ce796a50d
 TQID: 'https://experienceleague.adobe.com/n3iyCzlY5oDOrCEqvo6nO51PvknlySPCMasQZ0JfIEM'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: c87804d95464cc31658be23bc7de051c6e1bc12e
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '407'
 ht-degree: 43%

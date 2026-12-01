@@ -3,6 +3,8 @@ keywords: 体验;json;AEM;Adobe Experience Manager;导出到 Adobe Target;内容
 description: 了解如何在[!DNL Adobe Target]活动中使用[!DNL Adobe Experience Manager] [!UICONTROL 内容片段]。
 title: 如何使用[!DNL Adobe Experience Manager] (AEM) [!UICONTROL 内容片段]？
 feature: Integrations
+role: User, Admin
+level: Intermediate
 exl-id: 2057d9fe-c0f9-41d5-82e1-529db9ef7ca5
 TQID: https://experienceleague.adobe.com/tb500kFSZoR3czs10Gs3EIOWEX2ybnd7tSWwDmWSMWQ
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '777'
 ht-degree: 20%
@@ -91,13 +93,13 @@ ht-degree: 20%
 
 **要使用基于[!UICONTROL 表单的体验编辑器]的[!UICONTROL 内容片段]：**
 
-1. 在[!DNL Target]中，在[基于表单的体验编辑器](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E)中创建或编辑体验时，在页面上选择要插入[!DNL AEM]内容的位置，然后选择&#x200B;**[!UICONTROL 更改内容片段]**&#x200B;以显示[!UICONTROL 选择内容片段]列表。
+1. 在[!DNL Target]中，在[基于表单的体验编辑器](/help/main/c-experiences/form-experience-composer.md#form-experience-composer)中创建或编辑体验时，在页面上选择要插入[!DNL AEM]内容的位置，然后选择&#x200B;**[!UICONTROL 更改内容片段]**&#x200B;以显示[!UICONTROL 选择内容片段]列表。
 
    ![内容片段列表图像](/help/main/c-integrating-target-with-mac/aem/assets/choose-content-fragment.png)
 
    [!UICONTROL 内容片段]列表显示在[!DNL AEM]中创建的内容，该内容现在可从[!DNL Target]中以本地方式使用。
 
-1. 选择所需的[!UICONTROL 内容片段]，然后单击&#x200B;**[!UICONTROL 保存]**。
+1. Select所需的[!UICONTROL 内容片段]，然后单击&#x200B;**[!UICONTROL 保存]**。
 1. 配置完活动。
 
 ## 其他信息

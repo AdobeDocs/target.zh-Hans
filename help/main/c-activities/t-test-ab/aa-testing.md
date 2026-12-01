@@ -3,6 +3,8 @@ keywords: a/b；a/a；aa；
 description: 了解A/A测试是什么、为何要执行A/A测试、应运行测试多久以及如何解释结果。
 title: 什么是A/A测试？
 feature: A/B Tests
+role: User
+level: Intermediate
 exl-id: 7489f4f5-3655-45f9-a743-651ba1c23c53
 TQID: 'https://experienceleague.adobe.com/-kLz0mG8LaFqEbB-9M89vJWTFjfypupbcOQ3MjQz-jQ'
 product_v2:
@@ -19,7 +21,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '915'
 ht-degree: 1%

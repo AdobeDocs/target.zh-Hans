@@ -3,6 +3,8 @@ keywords: VEC;可视化体验编辑器;VEC;iframe;扩展;浏览器
 description: 了解为什么某些网站可能无法在[!UICONTROL 可视化体验编辑器] (VEC)中以可靠的方式打开。 通过VEC助手浏览器扩展，您可以在VEC中以可靠的方式加载网站。
 title: 如何使用[!UICONTROL 可视化体验编辑器] (VEC)助手扩展？
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: 3f38db69-046d-42c9-8c09-eca11d404b12
 TQID: 'https://experienceleague.adobe.com/lqZGGWG1NVtKDzNGPq5k2bDPzxDfNWqPtJ-bYfLCr3Q'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Web experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1119'
 ht-degree: 5%

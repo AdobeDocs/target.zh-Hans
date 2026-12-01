@@ -4,6 +4,8 @@ description: 了解如何设置最多包含五个标准的序列，以便更好�
 title: 如何在推荐中创建标准序列？
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: 5366c86c-7685-478b-a621-9b3f24296ab7
 TQID: 'https://experienceleague.adobe.com/dxO5cKxesTxgzZyfcvydQUlSq4TAgFN0ztT5VIe1WKU'
 product_v2:
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '862'
 ht-degree: 8%
@@ -72,7 +74,7 @@ ht-degree: 8%
 
    ![“创建标准序列”对话框的“标准序列”部分，其中包含五个标准字段和已选标准1的加号](../assets/criteria_create_7.png)
 
-1. 在&#x200B;**[!UICONTROL 选择标准]**&#x200B;屏幕上，选择一个标准，然后单击&#x200B;**[!UICONTROL 保存]**。
+1. 在&#x200B;**[!UICONTROL Select标准]**&#x200B;屏幕上，选择一个标准，然后单击&#x200B;**[!UICONTROL 保存]**。
 
    可以使用&#x200B;**[!UICONTROL 搜索]**&#x200B;框和筛选器选项查找所需的条件。
 

@@ -5,7 +5,6 @@ title: Adobe Target MCP服务器工具参考
 description: Adobe Target MCP服务器公开的所有工具的完整参数引用，包括读取和写入操作。
 feature: Integrations
 topic: Experimentation, Personalization, Artificial Intelligence
-badge: label="Beta" type="Informative"
 role: Developer, User
 level: Intermediate, Experienced
 product_v2:
@@ -24,9 +23,9 @@ level_v2:
     internal-label: Intermediate
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: e40476928a33591d0812ff466314bc714cfe131b
 workflow-type: tm+mt
-source-wordcount: '3805'
+source-wordcount: '3804'
 ht-degree: 14%
 ---
 # [!DNL Adobe Target] MCP服务器工具参考 {#target-mcp-tools-reference}
@@ -928,3 +927,5 @@ ht-degree: 14%
 
 * [使用MCP客户端](target-mcp.md)
 * [[!DNL Adobe Target]管理员API引用](https://developers.adobe.com/target/administer/admin-api/){target="_blank"}
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-mcp-target-mcp-tools-reference.md}}

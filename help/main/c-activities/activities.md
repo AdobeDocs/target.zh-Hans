@@ -3,6 +3,8 @@ keywords: 活动列表；活动；活动类型；编辑活动；活动操作；�
 description: 通过[!DNL Adobe Target]活动为特定受众个性化内容和测试页面设计。
 title: 如何使用[!DNL Target]个性化内容和测试页面设计？
 feature: Activities
+role: User
+level: Beginner
 exl-id: 7e61525d-b2db-44f6-a7c2-df5a8d28eca2
 TQID: 'https://experienceleague.adobe.com/q3-Z8r2eEWTISBkZBBJTJ8XarLi-lTa2qsqj961hhEQ'
 product_v2:
@@ -28,7 +30,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '2762'
 ht-degree: 21%

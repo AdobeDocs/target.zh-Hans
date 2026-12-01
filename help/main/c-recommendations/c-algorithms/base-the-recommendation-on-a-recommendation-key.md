@@ -3,6 +3,8 @@ keywords: 推荐键；推荐逻辑；当前类别；自定义属性；上次购�
 description: 了解如何使用基于键的推荐，这些键使用访客行为上下文在[!UICONTROL 推荐]活动中显示相关结果。
 title: 如何使[!UICONTROL 推荐]基于[!UICONTROL 推荐键]？
 feature: Recommendations
+role: User
+level: Intermediate
 mini-toc-levels: 2
 exl-id: 49764f18-88fb-41be-b2a0-e7ced9de742c
 TQID: 'https://experienceleague.adobe.com/1gI3rMMf9s5ogc4BvBz4fMUqxed1Nqad0XoaR8SlU58'
@@ -26,7 +28,7 @@ topic_v2:
     internal-label: Behavioral data
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '3740'
 ht-degree: 12%

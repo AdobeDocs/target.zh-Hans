@@ -3,6 +3,8 @@ keywords: 产品建议;内容;创建文件夹;资产;移动文件夹;复制文�
 description: 如何在选件库中创建文件夹？
 title: 了解如何在Adobe [!DNL Target]选件库中创建用于保存代码和图像选件的文件夹以及其他文件夹。
 feature: Experiences and Offers
+role: User
+level: Beginner
 exl-id: 64d1a24a-5ce1-4f64-9ff2-1c2f13a112bb
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -13,7 +15,7 @@ feature_v2:
 subfeature_v2:
   - id: ef98a6e0-f26c-4870-9bd4-e6b72e9cc699
     internal-label: Experiences and offers
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '278'
 ht-degree: 16%
@@ -52,11 +54,11 @@ ht-degree: 16%
    名称不能包含以下字符：百分比符号`%`、正斜线`/`、反斜线`\`、冒号`:`、星号`*`、问号`?`、双引号`"`、方括号`[`、方括号`]`、加号： `+`、竖线： `|`、句点： `.`、数字符号： `#`、大括号： `{`、大括号`}`、插入号`^`或分号`;`。 您可以使用连字符(`- `)代替这些字符。
 
 1. （可选）编辑&#x200B;**[!UICONTROL 名称]**。
-1. （可选）选中&#x200B;**[!UICONTROL 私有]**&#x200B;复选框。
+1. （可选）Select **[!UICONTROL Private]**&#x200B;复选框。
 
    将文件夹指定为私有后，只有您本人能够查看此文件夹及其内容。
 
-1. （可选）选中&#x200B;**[!UICONTROL 可在列表视图]**&#x200B;中重新排序复选框。
+1. （可选）Select列表视图&#x200B;**中的**&#x200B;可重新排序复选框。
 
    指定您和其他人可以重新排序文件夹在[!UICONTROL 列表视图]中的位置。
 

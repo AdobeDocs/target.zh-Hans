@@ -3,6 +3,8 @@ keywords: 定位；受众
 description: 了解如何使用[!DNL Adobe Target]中的受众将不同的内容和体验定位到特定的受众，以优化您的Web营销工作。
 title: 如何使用[!UICONTROL 受众]将不同的内容定位到特定的区段？
 feature: Audiences
+role: User
+level: Beginner
 exl-id: 5c52ddf1-11e1-4b99-9f74-1af03190136a
 TQID: https://experienceleague.adobe.com/SWnY6R7U3OXq9cVN5CHruKswSDX-z6fX51QSmBIfWDw
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '321'
 ht-degree: 38%

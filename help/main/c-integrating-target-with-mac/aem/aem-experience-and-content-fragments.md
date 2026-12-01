@@ -3,6 +3,8 @@ keywords: aem；experience manager；adobe experience manager；集成；集成�
 description: 了解如何在[!DNL Adobe Target]活动中使用[!DNL Adobe Experience Manager]体验和内容片段。
 title: 如何使用[!DNL Adobe Experience Manager] (AEM) [!UICONTROL 体验片段]和[!UICONTROL 内容片段]？
 feature: Integrations
+role: User
+level: Beginner, Intermediate
 exl-id: 6f1a02da-8f59-4a8b-8e97-c20444ef53c8
 TQID: https://experienceleague.adobe.com/OlgveSjoE0rh1orFsbEZVCSbjd3TKEk8fdBbbXtLxhA
 product_v2:
@@ -24,7 +26,7 @@ topic_v2:
     internal-label: Content and assets
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '412'
 ht-degree: 35%

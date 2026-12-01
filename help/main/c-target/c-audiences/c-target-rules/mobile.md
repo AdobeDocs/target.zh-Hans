@@ -3,6 +3,8 @@ keywords: 定位;移动设备;Target 移动设备;DeviceAtlas;iPhone;iPhone 机�
 description: 了解如何在[!DNL Adobe Target]中创建受众以定位移动设备。
 title: 我是否可以根据移动设备选项定位访客？
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: 73d5c80c-bfa2-4806-8c04-652781b70bf2
 TQID: https://experienceleague.adobe.com/oCyCtd21XayR3G4ClrQwyqcrgyxS4nmUONE-iIwavOY
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '829'
 ht-degree: 31%

@@ -3,6 +3,8 @@ keywords: 欢迎套件;target 欢迎套件;简介;简介;开始使用
 description: 您已在Adobe Target中创建了您的第一个活动。 接下来做什么？ 使用本文查找其他资源、培训教程和操作方法视频的链接。
 title: 可在何处找到其他资源以更有效地使用 Target？
 feature: Overview
+role: User
+level: Beginner
 exl-id: 76bd62e6-07fa-40b9-9d81-529a825500fb
 TQID: 'https://experienceleague.adobe.com/gnPAfU7eUX1v-Ku2KYzbn4l1SNqdLLtwcnpbVbiyrQM'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '708'
 ht-degree: 77%

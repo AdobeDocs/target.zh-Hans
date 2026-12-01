@@ -3,10 +3,10 @@ user-guide-title: Adobe Target 从业者指南
 breadcrumb-title: Target 指南
 user-guide-description: 了解如何在网站、应用程序和社交渠道中个性化客户体验，从而提升营收。
 feature-set: Target
-source-git-commit: d917e1b4f0d3c70eccd6c5fa1df5f799093f1f41
+source-git-commit: f9d9207b8f80db20a681fd5265a020e2f851e79f
 workflow-type: tm+mt
-source-wordcount: '1335'
-ht-degree: 71%
+source-wordcount: '1338'
+ht-degree: 70%
 ---
 
 # Adobe Target 从业者指南 {#using}
@@ -256,7 +256,7 @@ ht-degree: 71%
   + 产品建议 {#offers}
     + [优惠入门](c-experiences/c-manage-content/manage-content.md)
     + [创建产品建议文件夹](c-experiences/c-manage-content/create-content-folder.md)
-    + [上传内容](c-experiences/c-manage-content/assets-upload.md)
+    + [上传或删除图像选件](c-experiences/c-manage-content/assets-upload.md)
     + [创建重定向产品建议](c-experiences/c-manage-content/offer-redirect.md)
     + [创建远程产品建议](c-experiences/c-manage-content/about-remote-offers.md)
     + [创建 JSON 产品建议](c-experiences/c-manage-content/create-json-offer.md)

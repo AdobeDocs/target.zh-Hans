@@ -3,6 +3,8 @@ keywords: 时间范围;开始日期;结束日期;开始/结束日期;锁定时�
 description: 了解如何使用开始和结束日期及时间来定位在特定时间段内访问您网站的用户。
 title: 我能否定位在特定时间访问我的网站的访客？
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: 814d545d-baee-4f8b-a2ed-ed68fceaeb7f
 TQID: https://experienceleague.adobe.com/EilEXJtLuzmytW8OmhGbhOTfsVxx4WuTKfT6zgmFYdc
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 454
-ht-degree: 24%
-
+source-wordcount: '456'
+ht-degree: 26%
 ---
-
 # [!UICONTROL 时间范围]
 
 您可以在[!DNL Adobe Target]中添加开始和结束日期及时间，以定位在特定时间范围内访问您网站的用户。 您也可以设置“将星期与日期分开”选项来为受众定位创建循环模式。
@@ -43,7 +43,7 @@ ht-degree: 24%
    >
    >请考虑以下事项：
    >
-   >* 开始/结束日期的时区显示为GMT +/- NN:NN，其中NN:NN是与GMT的时间差，它反映的是帐户级别时区，而不是访客所在时区。 例如，加利福尼亚的时区将显示为GMT -08:00。
+   >* 开始/结束日期的时区显示为GMT +/- NN:NN，其中NN:NN是与GMT的时间差，它反映的是帐户级别时区，而不是访客所在时区。 例如，加利福尼亚的时区会显示为 GMT -08:00。
    >
    >* [!DNL Target]时间受众未考虑夏令时(DST)更改。 您必须手动重新保存受众以考虑DST更改。
 
@@ -57,7 +57,7 @@ ht-degree: 24%
 
    >[!NOTE]
    >
-   >[!UICONTROL 将星期与日期分开]的时区显示为GMT +/- NN:NN，其中NN:NN是与GMT的时间差，它反映的是帐户级别时区，而不是访客所在时区。 例如，加利福尼亚的太平洋夏令时时时区将显示为GMT -07:00。
+   >[!UICONTROL 将星期与日期分开]的时区显示为GMT +/- NN:NN，其中NN:NN是与GMT的时间差，它反映的是帐户级别时区，而不是访客所在时区。 例如，加利福尼亚的太平洋夏令时时时区会显示为GMT -07:00。
 
 1. （可选）为受众设置其他规则。
 

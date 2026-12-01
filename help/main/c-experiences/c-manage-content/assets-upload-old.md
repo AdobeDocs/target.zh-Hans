@@ -3,6 +3,8 @@ keywords: 内容;更新内容;资产;上传内容;上传资产
 description: 了解如何上传图像以在Adobe Target中用作图像选件。
 title: 如何将内容上传到选件库？
 feature: Experiences and Offers
+role: User
+level: Beginner
 exl-id: c0fb26ca-4b98-4558-81c6-d84cf6841903
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -13,7 +15,7 @@ feature_v2:
 subfeature_v2:
   - id: ef98a6e0-f26c-4870-9bd4-e6b72e9cc699
     internal-label: Experiences and offers
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '235'
 ht-degree: 17%
@@ -36,7 +38,7 @@ ht-degree: 17%
 
 若要在[!UICONTROL 卡片视图]和[!UICONTROL 列表视图]之间切换，请单击内容库右上角的[!UICONTROL 卡片视图]图标或[!UICONTROL 列表视图]图标。
 
-在[!UICONTROL 卡片视图]中，将鼠标悬停在所需的图像选件或文件夹上，单击&#x200B;**[!UICONTROL 选择]**&#x200B;图标（复选标记），然后单击&#x200B;**[!UICONTROL 删除]**。
+在[!UICONTROL 卡片视图]中，将鼠标悬停在所需的图像选件或文件夹上，单击&#x200B;**[!UICONTROL Select]**&#x200B;图标（复选标记），然后单击&#x200B;**[!UICONTROL 删除]**。
 
 在[!UICONTROL 列表视图]中，单击列表左侧的图像缩略图图像以选择所需的图像选件或文件夹，然后单击&#x200B;**[!UICONTROL 删除]**，如下所示：
 
@@ -46,7 +48,7 @@ ht-degree: 17%
 
 以下视频包含有关管理内容的信息。
 
-* [Experience Cloud 资产库](https://experienceleague.adobe.com/docs/core-services/interface/assets/creative-cloud.html?lang=zh-Hans)与 Target 内容库之间的关联
+* [Experience Cloud 资产库](https://experienceleague.adobe.com/docs/core-services/interface/assets/creative-cloud.html)与 Target 内容库之间的关联
 * 自定义 HTML 选件
 * 可视化体验编辑器中的自定义 HTML 选件
 

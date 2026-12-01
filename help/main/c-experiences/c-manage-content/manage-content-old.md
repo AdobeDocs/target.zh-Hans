@@ -3,6 +3,8 @@ keywords: 内容;资产;管理内容;产品建议;管理资产;进入选择模�
 description: 了解如何使用Adobe Target中的选件库来管理代码和图像选件。
 title: 如何管理代码和图像选件？
 feature: Experiences and Offers
+role: User
+level: Beginner
 exl-id: d8c24656-64d6-4a4b-a5f2-bcde57180007
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -13,7 +15,7 @@ feature_v2:
 subfeature_v2:
   - id: ef98a6e0-f26c-4870-9bd4-e6b72e9cc699
     internal-label: Experiences and offers
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '471'
 ht-degree: 16%
@@ -99,7 +101,7 @@ ht-degree: 16%
 
 This video includes information about managing offers.
 
-* Connection between the [Experience Cloud Asset Library](https://experienceleague.adobe.com/docs/core-services/interface/assets/creative-cloud.html?lang=zh-Hans) and the Target Content Library 
+* Connection between the [Experience Cloud Asset Library](https://experienceleague.adobe.com/docs/core-services/interface/assets/creative-cloud.html) and the Target Content Library 
 * Custom HTML Offers 
 * Custom HTML Offer in the [!UICONTROL Visual Experience Composer]
 

@@ -3,6 +3,8 @@ keywords: 可视化体验编辑器选项；体验编辑器选项；体验选项�
 description: 浏览[!DNL Adobe Target] [!UICONTROL 可视化体验编辑器] (VEC)中可用的选项。
 title: 如何使用[!UICONTROL 可视化体验编辑器] (VEC)选项？
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: 50993d6c-5025-488a-8b33-9ed7c142de6e
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -10,7 +12,7 @@ product_v2:
 feature_v2:
   - id: f7501c88-b36a-590b-9cc4-dea607bda94b
     internal-label: Visual Experience Composer (VEC)
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '3014'
 ht-degree: 55%
@@ -311,7 +313,7 @@ ht-degree: 55%
 
 ### [!UICONTROL HTML选件]
 
-从[!UICONTROL 内容库]中选择其他选件。
+Select是与[!UICONTROL 内容库]不同的选件。
 
 **注意：**&#x200B;[!DNL Target]HTML 产品建议存储在 服务器上。
 

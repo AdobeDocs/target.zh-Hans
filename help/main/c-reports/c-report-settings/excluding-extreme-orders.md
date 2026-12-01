@@ -3,6 +3,8 @@ keywords: Target;报表;报表设置;超常订单;极端值
 description: 了解如何在Adobe [!DNL Target]中排除影响报表的极端值，以便少数异常订单不会影响您的活动结果。
 title: 如何在报表中排除极端值？
 feature: Reports
+role: User
+level: Intermediate
 exl-id: fd2d0c18-62c0-41e0-800c-b2ae123f0e74
 TQID: 'https://experienceleague.adobe.com/yQtG4u-sLVJ66PezWW9ZgmY8ZuK177m-hLdQq-zlmfI'
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '336'
 ht-degree: 53%

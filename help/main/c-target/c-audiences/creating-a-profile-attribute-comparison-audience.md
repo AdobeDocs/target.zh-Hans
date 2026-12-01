@@ -3,6 +3,8 @@ keywords: 受众;倾向;轮廓属性;比较;对比;创建受众
 description: 了解如何定义受众以比较两个配置文件属性。
 title: 我能否比较两个配置文件属性，以便用于受众？
 feature: Audiences
+role: User
+level: Intermediate
 exl-id: 033e90f1-5a05-4fce-a520-68826860a908
 TQID: https://experienceleague.adobe.com/ri17ME4xHa-HoBjcwOg4fnG7QwIoy2r9Pa3-tB-ECJ8
 product_v2:
@@ -18,13 +20,11 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 444
+source-wordcount: '444'
 ht-degree: 55%
-
 ---
-
 # 创建轮廓属性比较受众
 
 在[!DNL Adobe Target]中定义受众以比较[受众库](/help/main/c-target/c-audiences/audiences.md)或[仅限该活动的受众](/help/main/c-target/creating-activity-only-audience.md)的两个配置文件属性。 使用诸如大于、小于或等于的运算符来定义受众，以动态比较两个不同轮廓属性的值。

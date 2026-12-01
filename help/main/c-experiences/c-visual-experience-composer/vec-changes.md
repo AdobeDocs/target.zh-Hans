@@ -3,6 +3,8 @@ keywords: 可视化体验编辑器；vec；wysiwyg
 description: 了解Adobe Target 25.2.1版本（2025年2月17日）中可视化体验编辑器(VEC)中引入的更改。
 title: 新可视化体验编辑器(VEC)中引入哪些更改？
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: 4c7a5657-93d9-4355-9d2b-c992b36bcb50
 TQID: 'https://experienceleague.adobe.com/PZaKHKs1-GPnR1U-E0d3YQVNWhinmt9ctjOSnIbNrE0'
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '938'
 ht-degree: 0%

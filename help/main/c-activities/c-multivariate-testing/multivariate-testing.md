@@ -3,6 +3,8 @@ keywords: 多变量测试；mvt；全因子；mvt或a/b；多变量a/b；流量�
 description: 了解如何在[!DNL Adobe Target]中使用[!UICONTROL 多变量测试] (MVT)来比较页面上元素中的选件组合，以确定哪个组合表现最佳。
 title: 什么是[!UICONTROL 多变量测试]？
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: c8b60011-cb3a-4e28-b84f-06910687b14b
 TQID: 'https://experienceleague.adobe.com/JKmjIHJuRxAXlhvUOrrmLMVLnJFhA3T4xkahgH-ozHE'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1382'
 ht-degree: 24%

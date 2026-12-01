@@ -3,6 +3,8 @@ keywords: 欢迎套件;target 欢迎套件;简介;简介;快速入门
 description: 用 Adobe Target 快速启动您的优化和个性化项目。 Adobe [!DNL Target]欢迎套件是一个很不错的起点。
 title: 如何开始使用 Target？
 feature: Overview
+role: User, Leader
+level: Beginner
 exl-id: c7943c6d-03c9-439c-9e1a-1ad805c18073
 TQID: 'https://experienceleague.adobe.com/trqV5-1-Fi8MRkvcnjDJPCgWnYXKP48JzzMpW8IpF44'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '387'
 ht-degree: 71%

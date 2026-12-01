@@ -1,8 +1,10 @@
 ---
 keywords: 自定义参数;Target 自定义参数;targetpageparams;定位 mbox 参数
-description: 了解如何将自定义参数传递给 [!DNL Adobe Target] 以用于受众。
+description: 了解如何将自定义参数传递给[!DNL Adobe Target]以用于受众。
 title: 我是否可以根据自定义参数定位访客？
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: f0669888-6b9e-4738-9ed4-0418ea56fffa
 TQID: https://experienceleague.adobe.com/IiMsTLXIYWfd8vXInIfyQtFZ4RDNTe28bPfvqFgi77U
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 507
+source-wordcount: '508'
 ht-degree: 39%
-
 ---
-
 # 自定义参数
 
 自定义参数是[!DNL Adobe Target]中的mbox参数。 如果您将任何mbox参数传递给mbox，或者使用`targetPageParams`函数，则这些参数将显示在此处，以供在受众中使用。

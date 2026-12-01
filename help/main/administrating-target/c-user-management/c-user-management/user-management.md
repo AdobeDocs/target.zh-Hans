@@ -4,6 +4,7 @@ description: 了解如何使用[!DNL Adobe Admin Console]管理[!DNL Adobe Targe
 title: 如何添加用户并管理[!DNL Target Standard]帐户的权限？
 feature: Administration & Configuration
 role: Admin
+level: Beginner, Intermediate
 exl-id: 535c28c7-179d-4edc-b140-880b9dfe1d59
 TQID: https://experienceleague.adobe.com/DdNQ81TpmyIRuPkmy4OIOq43CXwaMtm-uH2HtPjdx10
 product_v2:
@@ -33,7 +34,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '930'
 ht-degree: 57%
@@ -114,7 +115,7 @@ ht-degree: 57%
 
    [!UICONTROL 用户]选项卡显示该工作区中的所有用户。
 
-1. 使用[!UICONTROL 产品角色]列中每个用户的下拉列表选择所需的权限角色（[!UICONTROL 审批者]、[!UICONTROL 编辑者]、[!UICONTROL 观察者]或[!UICONTROL 发布者]）。
+1. 使用[!UICONTROL 产品角色]列中每个用户的下拉列表，Select所需的权限角色（[!UICONTROL 审批者]、[!UICONTROL 编辑者]、[!UICONTROL 观察者]或[!UICONTROL 发布者]）。
 
    | 角色 | 描述 |
    |--- |--- |

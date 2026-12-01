@@ -3,6 +3,8 @@ keywords: 受众;受众规则;创建受众;定位受众;报表受众;区段;自�
 description: 了解如何在[!DNL Adobe Target]中使用受众。
 title: 如何使用受众列表？
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: 7af7f101-f550-4fdc-bcd9-90e4107b0415
 TQID: https://experienceleague.adobe.com/nILXQc8jdwte7CL1S0v7NDmyeh72N8yeI-gwBP2wz8g
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '847'
 ht-degree: 27%
@@ -31,7 +33,7 @@ ht-degree: 27%
 
 不论在何处，只要可以使用定位，便会用到受众。 定位活动时，您具有以下选项：
 
-* 从[!UICONTROL 受众]列表中选择可重复使用的受众
+* 从[!UICONTROL 受众]列表中Select可重复使用的受众
 * [创建特定于活动的受众](/help/main/c-target/creating-activity-only-audience.md)并定位它
 * [合并多个受众](/help/main/c-target/combining-multiple-audiences.md#concept_A7386F1EA4394BD2AB72399C225981E5)以创建临时受众
 

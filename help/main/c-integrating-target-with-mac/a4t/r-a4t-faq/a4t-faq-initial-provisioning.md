@@ -3,6 +3,8 @@ keywords: FAQ;常见问题解答;Analytics for Target;A4T;配置;Adobe Experienc
 description: 查找有关为[!DNL Target] (A4T)配置Analytics的常见问题解答，该功能允许您为[!DNL Target]活动使用Analytics报表。
 title: 可在何处找到有关A4T初始配置的信息？
 feature: Analytics for Target (A4T)
+role: Admin, Developer
+level: Intermediate
 exl-id: 4b098444-3e5b-45e3-b635-1857c2c8d183
 TQID: 'https://experienceleague.adobe.com/O2NhhiytLUaXarno3zH4DHi4EechHxUCMr8QifbEltw'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '479'
 ht-degree: 57%

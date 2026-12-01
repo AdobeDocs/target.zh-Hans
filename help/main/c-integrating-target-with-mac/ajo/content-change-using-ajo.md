@@ -1,9 +1,11 @@
 ---
 keywords: 优化；个性化；adobe journey optimizer；ajo；用例；方案；内容更改/ab测试；配置文件属性；更改图像；交换图像
 description: 在Adobe Journey Optimizer中解锁有效A/B测试内容更改的密钥
-title: 通过 [!DNL Adobe Journey Optimizer]中的A/B测试更改内容
-badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#beta newtab=true" tooltip=" [!DNL Adobe Target] 中有哪些 Beta 功能。"
+title: 通过[!DNL Adobe Journey Optimizer]中的A/B测试更改内容
+badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#beta newtab=true" tooltip="[!DNL Adobe Target]中有哪些Beta功能。"
 feature: Integrations
+role: User
+level: Intermediate
 hide: true
 hidefromtoc: true
 exl-id: e5aed7cd-7701-4133-ac7c-98e528c8a763
@@ -27,13 +29,11 @@ topic_v2:
     internal-label: Personalization
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
     internal-label: Content strategy
-source-git-commit: 16fb7a1902ea76cab56a93fa141a32a3c6bc4467
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 954
+source-wordcount: '964'
 ht-degree: 1%
-
 ---
-
 # 通过[!DNL Adobe Journey Optimizer]中的A/B测试更改内容
 
 此使用案例可帮助您解锁密钥，以便在[!DNL Adobe Journey Optimizer]中有效A/B测试内容更改。
@@ -66,11 +66,11 @@ ht-degree: 1%
 
 1. 单击[!UICONTROL 营销活动]页面右上角的&#x200B;**[!UICONTROL 创建营销活动]**。
 
-1. 选择&#x200B;**[!UICONTROL 计划 — 营销]**（默认），然后单击&#x200B;**创建**&#x200B;以显示[!UICONTROL 营销活动]详细信息页面。
+1. Select **[!UICONTROL 已计划 — 营销]**（默认），然后单击&#x200B;**创建**&#x200B;以显示[!UICONTROL 营销活动]详细信息页面。
 
 1. 在&#x200B;**[!UICONTROL 属性]**&#x200B;部分中，为营销活动提供描述性名称和可选描述。
 
-1. （视情况而定）在&#x200B;**[!UICONTROL 受众]**&#x200B;部分中，单击&#x200B;**[!UICONTROL 选择受众]**，然后选择所需的受众。
+1. （视情况而定）在&#x200B;**[!UICONTROL 受众]**&#x200B;部分中，单击&#x200B;**[!UICONTROL Select受众]**，然后选择所需的受众。
 
    对于此用例，您可以为[!UICONTROL 所有访客]（默认）激活营销活动。
 
@@ -90,7 +90,7 @@ ht-degree: 1%
 
    通过内容试验，可更改消息内容、主题或发件人，以定义多种处理方式并确定适合受众的最佳组合。 有关详细信息，请参阅&#x200B;*Journey Optimizer文档*&#x200B;中的[创建内容试验](https://experienceleague.adobe.com/zh-hans/docs/journey-optimizer/using/content-management/content-experiment/content-experiment){target=_blank}。
 
-1. 选择一个成功量度并单击操作。
+1. Select作为成功量度并单击“操作”。
 
    单击“帮助”图标可获取更多信息和相关文章的链接。
 
@@ -145,5 +145,5 @@ ht-degree: 1%
 
 >[!MORELIKETHIS]
 >
->在&#x200B;*Journey Optimizer文档*&#x200B;中[使用Web设计器](https://experienceleague.adobe.com/zh-hans/docs/journey-optimizer/using/channels/web/author-web-pages/web-visual-editor){target=_blank}
+>在&#x200B;*Journey Optimizer文档中[使用Web设计器](https://experienceleague.adobe.com/zh-hans/docs/journey-optimizer/using/channels/web/author-web-pages/web-visual-editor){target=_blank}*
 >[在&#x200B;*Journey Optimizer教程*&#x200B;中创建营销活动](https://experienceleague.adobe.com/zh-hans/docs/journey-optimizer-learn/tutorials/create-campaigns/create-a-campaign){target=_blank}

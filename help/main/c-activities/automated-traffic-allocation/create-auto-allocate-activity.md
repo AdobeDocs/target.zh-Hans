@@ -3,6 +3,8 @@ keywords: 创建自动分配；A/B测试；自动分配活动；新建A/B活动�
 description: 了解如何使用[!UICONTROL 可视化体验编辑器] (VEC)创建[!UICONTROL 自动分配] A/B测试活动。
 title: 如何创建[!UICONTROL 自动分配]活动？
 feature: Auto-Allocate
+role: User
+level: Intermediate
 exl-id: 30bc95e0-4f5e-4d1f-bad2-7b20b8f3c7d2
 TQID: 'https://experienceleague.adobe.com/dInypDH72qyoj5UygbEt-BWpq1gZkbxJiSXSheNPO54'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 5f78680bff6489e51d7f0afb6db1c9360f5cb6d1
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1172'
 ht-degree: 10%

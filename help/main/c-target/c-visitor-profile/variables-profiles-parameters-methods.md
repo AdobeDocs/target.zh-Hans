@@ -1,8 +1,10 @@
 ---
 keywords: 变量;轮廓;参数;内置轮廓;方法;URL 变量;地域轮廓;第三方轮廓;mbox 变量;营销活动变量;客户属性
 description: 查看在Adobe Target中的配置文件脚本中有用的各种配置文件、变量和参数的列表。
-title: ' [!DNL Target]中使用了哪些配置文件、变量和参数？'
+title: '[!DNL Target]中使用了哪些配置文件、变量和参数？'
 feature: Audiences
+role: User, Developer
+level: Experienced
 exl-id: 96ef9a56-fe76-428e-a164-c01829fdf45d
 TQID: https://experienceleague.adobe.com/YMF4eXnu758kloK--c2mBzP-rwLBNRO2jLoV6s-P5JM
 product_v2:
@@ -25,13 +27,11 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 699
+source-wordcount: '699'
 ht-degree: 59%
-
 ---
-
 # 轮廓和变量一览表
 
 此页面列出了轮廓脚本中有用的轮廓、变量和参数。

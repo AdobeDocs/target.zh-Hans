@@ -1,8 +1,10 @@
 ---
 keywords: 定位;流量源;定位流量源;定位搜索引擎;搜索引擎;登陆页面;定位登陆页面;引荐登陆页面
-description: 了解如何在Adobe [!DNL Target] 中创建受众，以根据将访客引荐至您网站的搜索引擎或登陆页来定位访客。
+description: 了解如何在Adobe [!DNL Target]中创建受众，以根据将访客引荐至您网站的搜索引擎或登陆页面来定位访客。
 title: 我可以根据搜索引擎或反向链接网站定位访客吗？
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: 61902d29-36ea-4d9a-8650-f6f6690a545b
 TQID: https://experienceleague.adobe.com/rRGb2gG1f43Y3lapuZlQMdVYx7cc-fe1IMCjLS2km5I
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 267
+source-wordcount: '268'
 ht-degree: 51%
-
 ---
-
 # 流量源
 
 在[!DNL Adobe Target]中创建受众以根据将访客引荐至您网站的搜索引擎或登陆页来定位访客。

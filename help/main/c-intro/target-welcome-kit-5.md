@@ -3,6 +3,8 @@ keywords: 欢迎套件;target 欢迎套件;简介;简介;快速入门
 description: 使用 Adobe Target 可在何处找到关于测试和个性化活动的想法和灵感。
 title: 可在何处找到测试和个性化工作的灵感？
 feature: Overview
+role: User
+level: Beginner
 exl-id: ac4eb710-3f8b-417f-ad8a-ebe48771170d
 TQID: 'https://experienceleague.adobe.com/8pCTZy1NR9Pt-TEWZFDinlS66fxhlYybFe69QrpMyT4'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1077'
 ht-degree: 91%

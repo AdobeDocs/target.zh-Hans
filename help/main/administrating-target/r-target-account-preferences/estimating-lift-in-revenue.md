@@ -4,6 +4,7 @@ description: 如果每个访客都看到入选体验，并且测试期间的趋�
 title: 我预计收入增长情况如何？
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: a3c5e20e-f5d5-4b6f-b169-59d5916584ab
 TQID: 'https://experienceleague.adobe.com/eWWLgz5vRvlFKz5k52nASWHGRx4uzbxbPqcWD8sSzBE'
 product_v2:
@@ -22,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '536'
 ht-degree: 84%

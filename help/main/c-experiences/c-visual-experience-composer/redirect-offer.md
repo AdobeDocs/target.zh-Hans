@@ -3,6 +3,8 @@ keywords: 重定向；重定向url；发送到其他页面
 description: 了解当您希望将访客发送到其他页面而不是在同一页面上显示内容时，如何使用Adobe [!DNL Target]中的“重定向到URL”选项。
 title: 能否将页面重定向到其他URL？
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: bd448482-0079-4689-aa24-65ecbb31b8ae
 TQID: 'https://experienceleague.adobe.com/8Bh5z7SRWw3QqKQMHZck01GKVBtMufwLbw9JxLsSACU'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '433'
 ht-degree: 2%

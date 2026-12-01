@@ -3,6 +3,8 @@ keywords: Automated Personalization；ap；上传数据；离线数据；个性�
 description: 了解在[!DNL Adobe Target] [!UICONTROL Automated Personalization] (AP)和[!UICONTROL 自动定位]活动中构建个性化模型时如何上载离线数据。
 title: 如何为Personalization算法上传数据？
 feature: Automated Personalization, Auto-Target
+role: Developer, User
+level: Intermediate, Experienced
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
 exl-id: c750e0e5-8ebd-49a2-9705-05f593aaf0b9
 TQID: 'https://experienceleague.adobe.com/B1vwWrii4DfQzXftwcmgzbhBkDAZFo5mDRn3a7dULj0'
@@ -36,7 +38,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: ddd4fa83540294ee229b87f041bc2245ba9a3464
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '365'
 ht-degree: 7%

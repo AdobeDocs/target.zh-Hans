@@ -3,6 +3,8 @@ keywords: CSS 选择器;自定义代码;代码编辑器;移动设备 Web 体验�
 description: 了解如何使用Adobe [!DNL Target]中的“修改”面板查看页面修改和添加其他修改（CSS选择器、Mbox和自定义代码）。
 title: 可以对页面进行哪些修改？
 feature: Visual Experience Composer (VEC)
+role: User, Developer
+level: Experienced
 exl-id: 23456a4b-9457-4f05-989e-a7c39ce17cc2
 TQID: 'https://experienceleague.adobe.com/sOgNlejLNcnSwKf46-AHRXTLkM5Y6laB7QMLu5oYBUU'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '2194'
 ht-degree: 22%

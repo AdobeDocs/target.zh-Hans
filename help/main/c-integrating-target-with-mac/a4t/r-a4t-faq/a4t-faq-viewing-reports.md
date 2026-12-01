@@ -3,6 +3,8 @@ keywords: faq;常见问题解答;analytics for target;a4T;报表;报告;查看�
 description: 查找有关在使用Analytics for [!DNL Target] (A4T)时查看报表的常见问题解答。 A4T允许您对[!DNL Target]活动使用Analytics报表。
 title: 查找有关使用A4T查看报表的问题答案？
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate, Experienced
 exl-id: a02eeb34-3975-424b-a046-e51f10ae1823
 TQID: 'https://experienceleague.adobe.com/H1hpX9csogL5grp85Zn1HZleM9GF85W5LU-y-k9MSyc'
 product_v2:
@@ -23,7 +25,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '2716'
 ht-degree: 26%
@@ -241,6 +243,6 @@ A4T活动报表在停用后的展示次数来源可以是QA模式流量。 Targe
 1. 将&#x200B;**[!UICONTROL 活动展示次数]**&#x200B;列添加到[[!DNL Analytics Workspace]](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/home.html?lang=zh-Hans){target=_blank}报表。
 1. 在&#x200B;**[!UICONTROL 活动展示次数]**&#x200B;列上，单击[!UICONTROL 齿轮]图标。
 1. 单击&#x200B;**[!UICONTROL 使用非默认归因模型]**。
-1. 选择&#x200B;**[!UICONTROL 同一联系模型]** > **[!UICONTROL 应用]**。
+1. Select **[!UICONTROL 同一联系模型]** > **[!UICONTROL 应用]**。
 
 +++

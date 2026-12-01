@@ -4,6 +4,8 @@ description: 在[!UICONTROL Adobe Target]中浏览有关[!UICONTROL Automated Pe
 title: 如何查找有关[!UICONTROL Automated Personalization]活动的常见问题解答？
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
 feature: Automated Personalization
+role: User
+level: Intermediate, Experienced
 exl-id: 2bf62cc1-1781-4021-a400-2884e0bae893
 TQID: 'https://experienceleague.adobe.com/cYdFwvkJDlfGYdcxql9iWGwNiTed4Lb2kC7JdN7xgdo'
 product_v2:
@@ -30,7 +32,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 44c6bdd4ab818226e76477782d7e4238b49d5cdc
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '2088'
 ht-degree: 6%
@@ -102,7 +104,7 @@ ht-degree: 6%
 
 通过此功能，您可以根据活动中配置的流量分配百分比，将整个控制流量路由到该体验。 然后，您可以根据该体验的控制流量评估个性化流量的性能报表。
 
-有关详细信息，请参阅[选择控制体验](/help/main/c-activities/t-automated-personalization/experience-as-control.md)。
+有关详细信息，请参阅[Select控制体验](/help/main/c-activities/t-automated-personalization/experience-as-control.md)。
 
 +++
 

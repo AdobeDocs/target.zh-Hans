@@ -3,6 +3,8 @@ keywords: 自动流量分配；定位；自动分配；自动分配
 description: 了解[!DNL Adobe Target]中的[!UICONTROL 自动分配]活动如何在两个或更多体验中识别入选者，并自动为入选者重新分配更多流量。
 title: '[!UICONTROL 自动分配]活动能否获得更快的结果和更高的收入？'
 feature: Auto-Allocate
+role: User
+level: Beginner
 exl-id: 104ad88f-044b-4c2f-bdaf-f023fd1787a5
 TQID: 'https://experienceleague.adobe.com/aSxZ0Zp3cm0x-fVBXHWW4OiXd3Riz-tuhBiw0f8m4lk'
 product_v2:
@@ -17,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 878df20c7fb08c893239135c20f358b5606d0c6f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '580'
 ht-degree: 0%

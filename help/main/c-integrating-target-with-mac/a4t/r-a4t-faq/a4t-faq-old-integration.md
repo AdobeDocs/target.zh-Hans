@@ -3,6 +3,8 @@ keywords: FAQ；常见问题解答；Analytics for Target；A4T；SiteCatalyst�
 description: 查找有关旧版SiteCatalyst与Test&Target集成和使用Analytics for [!DNL Target] (A4T)的常见问题解答。
 title: 可在何处找到有关SiteCatalyst与Test&Target集成的常见问题解答？
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate
 exl-id: cd16b08b-e58e-4208-95b5-97c5eb441fb7
 TQID: 'https://experienceleague.adobe.com/mOxSRfT-QHQctFWFfIECidu639ybfGfGWPmFTf6jGLc'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '169'
 ht-degree: 39%

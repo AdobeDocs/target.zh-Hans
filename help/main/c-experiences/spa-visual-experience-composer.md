@@ -3,6 +3,8 @@ keywords: SPA VEC;React;Angular;react.js;SPA 可视化体验编辑器;SPA 体验
 description: 了解如何在Adobe [!DNL Target]中使用SPA VEC以DIY（自己动手）方式创建测试并对SPA上的内容进行个性化，而无需持续依赖开发。
 title: 如何使用单页应用程序可视化体验编辑器(SPA VEC)？
 feature: Visual Experience Composer (VEC)
+role: User, Developer
+level: Experienced
 exl-id: fd3dcfaa-e5c6-45a1-8229-9c206562e5b0
 TQID: 'https://experienceleague.adobe.com/SilMhoqEp7o5GvyO2vzBt83e8EmiULUvo14Y-E-PcJA'
 product_v2:
@@ -37,7 +39,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '3960'
 ht-degree: 55%

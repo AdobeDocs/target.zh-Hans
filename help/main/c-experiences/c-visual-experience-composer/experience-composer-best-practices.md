@@ -3,6 +3,8 @@ keywords: 可视化体验编辑器;可视化体验编辑器最佳实践;可视�
 description: 了解最佳实践，以使您的体验在使用[!UICONTROL 可视化体验编辑器] (VEC)时按预期工作。
 title: '[!UICONTROL 可视化体验编辑器]的最佳实践和限制是什么？'
 feature: Visual Experience Composer (VEC)
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: cf51bfec-d7fa-4ec1-a5dc-35edefefd3e4
 TQID: 'https://experienceleague.adobe.com/upZDSyuS9VqUmYskNXrlYazhwRHmZGBpSR-cR-qliRs'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '2420'
 ht-degree: 8%

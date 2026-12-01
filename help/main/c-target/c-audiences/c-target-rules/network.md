@@ -1,8 +1,10 @@
 ---
 keywords: 定位;网络;定位网络;ISP;域名;连接速度;定位 ISP;定位域名;定位连接速度
-description: 了解如何在 [!DNL Adobe Target] 中基于网络详细信息创建受众。
+description: 了解如何在[!DNL Adobe Target]中基于网络详细信息创建受众。
 title: 我可以根据网络选项定位访客吗？
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: 0a479d6d-ca17-43b8-9a42-8e68f31d4d54
 TQID: https://experienceleague.adobe.com/x6w2aeBu4enUJGJOFRIMidl2RaXRf-ZEwUErbB95yrY
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 507
+source-wordcount: '508'
 ht-degree: 69%
-
 ---
-
 # 网络
 
 您可以在[!DNL Adobe Target]中基于网络详细信息（如ISP、域名和连接速度）创建受众。

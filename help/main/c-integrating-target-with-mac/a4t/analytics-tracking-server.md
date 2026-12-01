@@ -3,6 +3,8 @@ keywords: analytics跟踪服务器；A4T；Adobe Experience Cloud Debugger；Ado
 description: 了解如何为使用Analytics for [!DNL Target] (A4T)的活动指定Analytics跟踪服务器（如果您使用的是较低版本的at.js）。
 title: 如何使用Analytics跟踪服务器？
 feature: Analytics for Target (A4T)
+role: User, Developer
+level: Intermediate
 exl-id: 8066d6a6-661e-428b-9d5c-18537a80fb43
 TQID: 'https://experienceleague.adobe.com/mJM5kZPQfnWodzwQ3qDKxu1e1Oq2Y53fA2LpSB4SVSc'
 product_v2:
@@ -23,7 +25,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '710'
 ht-degree: 17%
@@ -64,7 +66,7 @@ ht-degree: 17%
 
    >[!NOTE]
    >
-   >选择[!UICONTROL Analytics作为您的活动的报表Source]，以使[!UICONTROL 跟踪服务器]字段可用。
+   >将Select [!UICONTROL Analytics作为您的[!UICONTROL 跟踪服务器]字段的活动报表Source]可用。
 
 ## 使用浏览器的开发人员工具获取[!DNL Analytics]跟踪服务器
 
@@ -92,4 +94,4 @@ ht-degree: 17%
 
    >[!NOTE]
    >
-   >选择[!UICONTROL Analytics作为您的活动的报表Source]，以使[!UICONTROL 跟踪服务器]字段可用。
+   >将Select [!UICONTROL Analytics作为您的[!UICONTROL 跟踪服务器]字段的活动报表Source]可用。

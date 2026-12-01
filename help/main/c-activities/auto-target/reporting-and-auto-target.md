@@ -4,6 +4,8 @@ description: 了解如何在[!DNL Target]中解释[!UICONTROL 自动定位]活�
 title: 如何解释[!UICONTROL 自动定位]报告？
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
 feature: Auto-Target
+role: User
+level: Intermediate
 exl-id: df3f2d91-13f8-4acb-ba31-68f91500610b
 TQID: 'https://experienceleague.adobe.com/kULapGCJA-c5IUDhu-2opyah6rRuU4l91KetAJ-oHYs'
 product_v2:
@@ -26,7 +28,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 90943644c64269a8f34b79cf1b6dac35ffd57bb2
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '247'
 ht-degree: 5%

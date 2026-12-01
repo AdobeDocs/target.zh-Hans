@@ -3,6 +3,8 @@ keywords: ajo；adobe journey optimizer；adobe journey optimizer target集成�
 description: 将[!DNL Adobe Target Recommendations]与[!DNL Adobe Journey Optimizer]集成。
 title: 如何在使用[!DNL Adobe Journey Optimizer]的客户历程中使用[!DNL Target Recommendations]？
 feature: Integrations
+role: User
+level: Intermediate
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
 badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#beta newtab=true" tooltip="[!DNL Adobe Target]中有哪些Beta功能。"
 hide: true
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '647'
 ht-degree: 3%

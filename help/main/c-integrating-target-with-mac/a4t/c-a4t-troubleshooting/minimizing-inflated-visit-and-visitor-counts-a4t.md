@@ -3,6 +3,8 @@ keywords: 部分数据;部分数据;A4T;差异;analytics for target;孤立;虚�
 description: 了解如何在使用Analytics for [!DNL Target] (A4t)时将夸大访问数和访客数产生的影响降至最低。 了解“部分数据”是什么以及如何减少这种数据。
 title: 如何在 A4T 中将夸大的访问数和访客数降至最低？
 feature: Analytics for Target (A4T)
+role: Admin, Developer
+level: Intermediate, Experienced
 exl-id: 308711f7-e630-4f6b-8a6d-a1f36ed7902d
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -10,7 +12,7 @@ product_v2:
 feature_v2:
   - id: 891742a5-242d-5099-966a-ca76c17cd2d2
     internal-label: Analytics for Target (A4T)
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1366'
 ht-degree: 90%

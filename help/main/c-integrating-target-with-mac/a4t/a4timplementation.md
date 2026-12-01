@@ -3,6 +3,8 @@ keywords: A4T；Adobe Analytics；基于Analytics的活动；Analytics报表包�
 description: 按照在Adobe [!DNL Target]和Adobe Analytics解决方案中为[!DNL Target] (A4T)实施Analytics所需的步骤执行操作。
 title: 如何为[!DNL Target] (A4T)实施Analytics？
 feature: Analytics for Target (A4T)
+role: Admin, Developer
+level: Intermediate, Experienced
 exl-id: b5269b9e-01ef-449a-bb03-3dcc2cd68af7
 TQID: 'https://experienceleague.adobe.com/1e51ngQ1R8qogTPpEQ-mNo601s7zq2DGgKi62VhnfYA'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1195'
 ht-degree: 18%
@@ -58,9 +60,9 @@ ht-degree: 18%
 
 ### 步骤5：启用用于使用A4T的选项
 
-在[!DNL Target]用户界面中，单击&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL 可视化体验编辑器]**，然后选择&#x200B;**[!UICONTROL 为每个活动选择]**&#x200B;或&#x200B;**[!UICONTROL Adobe Analytics]**。
+在[!DNL Target] UI中，单击&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL 可视化体验编辑器]**，然后选择每个活动的&#x200B;**[!UICONTROL Select]**&#x200B;或&#x200B;**[!UICONTROL Adobe Analytics]**。
 
-* 创建每个活动时，**[!UICONTROL 为每个活动选择]**&#x200B;允许您在[!DNL Target]和[!DNL Analytics]之间进行选择。
+* 每个活动&#x200B;**[!UICONTROL Select]**&#x200B;允许您在创建每个活动时从[!DNL Target]到[!DNL Analytics]之间进行选择。
 * **[!UICONTROL Adobe Analytics]**&#x200B;将[!DNL Analytics]设置为您创建的所有活动的报表源。
 
 ## 适用于at.js实施的![at.js徽章](/help/main/assets/atjs.png)实施步骤{#section_73961BAD5BB4430A95E073DE5C026277}
@@ -213,9 +215,9 @@ Adobe建议您删除之前的集成，以简化实施并免除解决系统间差
 
 ### 步骤 10：启用可将 Analytics 用作 Target 报表源的选项
 
-在[!DNL Target]中，单击&#x200B;**[!UICONTROL 管理>报表]**，然后选择&#x200B;**[!UICONTROL 为每个活动选择]**&#x200B;或&#x200B;**[!UICONTROL Adobe Analytics]**&#x200B;以启用这些选项。
+在[!DNL Target]中，单击&#x200B;**[!UICONTROL 管理>报表]**，然后选择每个活动&#x200B;**[!UICONTROL Select]**&#x200B;或&#x200B;**[!UICONTROL Adobe Analytics]**&#x200B;以启用这些选项。
 
-* 创建每个活动时，**[!UICONTROL 为每个活动选择]**&#x200B;允许您在[!DNL Target]和[!DNL Analytics]之间进行选择。
+* 每个活动&#x200B;**[!UICONTROL Select]**&#x200B;允许您在创建每个活动时从[!DNL Target]到[!DNL Analytics]之间进行选择。
 * **[!UICONTROL Adobe Analytics]**&#x200B;将[!DNL Analytics]设置为您创建的所有活动的报表源。
 
 

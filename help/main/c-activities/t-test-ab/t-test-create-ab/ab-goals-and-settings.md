@@ -3,6 +3,8 @@ keywords: 活动设置;A/B 目标和设置;报表设置;目标量度;成功量�
 description: 了解如何使用[!UICONTROL 目标和设置]页面来定义A/B活动目标。
 title: 如何在[!DNL Target] A/B活动中指定目标和设置？
 feature: A/B Tests
+role: User
+level: Intermediate, Experienced
 exl-id: 6c970289-a897-46bc-a8d2-ba8c045abe12
 TQID: 'https://experienceleague.adobe.com/X3JDvfXDHM2rAOodEY5N9TVO-tBpz4vNDUvhOpC0XZ4'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ec6df29fa12dab229b89c061a9db3374e38c2152
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1732'
 ht-degree: 18%

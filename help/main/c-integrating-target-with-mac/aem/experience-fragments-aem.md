@@ -3,6 +3,8 @@ keywords: 体验;json;AEM;Adobe Experience Manager;导出到 Adobe Target;体验
 description: 了解如何在[!DNL Adobe Target]活动中使用[!DNL Adobe Experience Manager] [!UICONTROL 体验片段]。
 title: 如何使用[!DNL Adobe Experience Manager] (AEM) [!UICONTROL 体验片段]？
 feature: Integrations
+role: User, Admin
+level: Intermediate
 exl-id: 400d0cde-e435-4cac-9bf0-64a6cad98995
 TQID: https://experienceleague.adobe.com/-W1ELJx0ajes6BPEVIiS8q6ebmRLTTgIrxvGMUEWEaM
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1449'
 ht-degree: 28%
@@ -158,7 +160,7 @@ ht-degree: 28%
 
 **使用[!UICONTROL 基于表单的体验编辑器]使用[!UICONTROL 体验片段]：**
 
-1. 在[!DNL Target]中，在[基于表单的体验编辑器](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E)中创建或编辑体验时，在页面上选择要插入[!DNL AEM]内容的位置，单击&#x200B;**[!UICONTROL 更多详细信息]**&#x200B;图标（![更多详细信息图标](/help/main/assets/icons/MoreSmall.svg)），然后选择&#x200B;**[!UICONTROL 更改体验片段]**&#x200B;以显示[!UICONTROL 更改体验片段]对话框。
+1. 在[!DNL Target]中，在[基于表单的体验编辑器](/help/main/c-experiences/form-experience-composer.md#form-experience-composer)中创建或编辑体验时，在页面上选择要插入[!DNL AEM]内容的位置，单击&#x200B;**[!UICONTROL 更多详细信息]**&#x200B;图标（![更多详细信息图标](/help/main/assets/icons/MoreSmall.svg)），然后选择&#x200B;**[!UICONTROL 更改体验片段]**&#x200B;以显示[!UICONTROL 更改体验片段]对话框。
 
    ![体验片段列表图像](/help/main/c-integrating-target-with-mac/aem/assets/experience_fragment_list.png)
 

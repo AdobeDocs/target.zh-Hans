@@ -3,6 +3,8 @@ keywords: 点击跟踪;跟踪点击次数;点击次数;AppMeasurement
 description: 了解[!DNL Adobe Target]如何让您跟踪任何作为成功量度的元素上的点击次数。
 title: 点击跟踪是什么？
 feature: Success Metrics
+role: User
+level: Intermediate
 exl-id: 9181424b-179e-49fc-b760-b764a0c3458a
 TQID: 'https://experienceleague.adobe.com/Nk1MANDrtYMHmUQfcJi-gT-HoW1j--sikurxSloM2LU'
 product_v2:
@@ -23,7 +25,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1004'
 ht-degree: 40%

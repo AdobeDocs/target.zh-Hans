@@ -3,6 +3,8 @@ keywords: customer journey analytics；customer journey analytics for target；c
 description: 在[!DNL Adobe Customer Journey Analytics]中使用[!DNL Target]报告创建基于[!DNL Customer Journey Analytics]转化指标和受众区段的活动，并使用[!DNL Customer Journey Analytics]报告检查结果。
 title: 什么是[!DNL Adobe Customer Journey Analytics]中的[!DNL Target]报告？
 feature: Integrations
+role: User, Admin
+level: Intermediate, Experienced
 exl-id: 67b20bf6-ffbe-4220-9455-cb3886bb9227
 TQID: https://experienceleague.adobe.com/bEwtqdwOsXyDbBUdxZKMl3I3LLTgxdxURvXjrfco-WI
 product_v2:
@@ -35,7 +37,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ea519da13a7a2e5dad0ea5303980347489b824df
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1935'
 ht-degree: 20%
@@ -114,7 +116,7 @@ ht-degree: 20%
    >
    >[!DNL Target] 活动开始后，将无法更改报表源。
 
-1. 选择与您用于[!DNL Customer Journey Analytics]报告的数据匹配的[!DNL Adobe Experience Platform]沙盒。 在此下拉列表中，您只会看到您有权访问的沙盒。 如果列表中缺少您有权访问的一个或多个沙盒，请验证您是否有权访问该沙盒。 如果问题继续出现，请联系[客户关怀团队](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)。
+1. Select与用于[!DNL Customer Journey Analytics]报表的数据匹配的[!DNL Adobe Experience Platform]沙盒。 在此下拉列表中，您只会看到您有权访问的沙盒。 如果列表中缺少您有权访问的一个或多个沙盒，请验证您是否有权访问该沙盒。 如果问题继续出现，请联系[客户关怀团队](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)。
 
    ![选择沙盒选项](/help/main/c-integrating-target-with-mac/cja/assets/sandbox.png)
 

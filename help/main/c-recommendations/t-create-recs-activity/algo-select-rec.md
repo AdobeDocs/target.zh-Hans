@@ -2,7 +2,7 @@
 keywords: 推荐；推荐活动；标准；算法
 description: 了解如何选择要在Adobe [!DNL Target] Recommendations活动中使用的标准（用于确定要推荐的产品或内容的规则）。
 title: 如何为“推荐”活动使用Select标准？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
 feature: Recommendations
 role: User
 level: Intermediate

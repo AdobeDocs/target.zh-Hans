@@ -2,7 +2,7 @@
 keywords: 创建自定义标准；算法；标准；推荐标准；CSV；FTP；SFTP；上传CSV
 description: 了解如何上传CSV文件以自定义Adobe [!DNL Target]推荐中的推荐。
 title: 上传自定义标准
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
 feature: Recommendations
 role: User, Developer
 level: Experienced

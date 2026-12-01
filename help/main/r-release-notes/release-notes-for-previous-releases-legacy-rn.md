@@ -3,7 +3,7 @@ keywords: 发行说明；预发行说明；未来增强；未来修复；未来�
 description: 查看 Adobe Target 早期版本中包括的功能、增强和修补的列表。
 title: 早期版本中包括什么功能？
 feature: Release Notes
-source-git-commit: d3be5a0b3925c78cf468c89aa3fc3ee82c32b7c1
+source-git-commit: 1379069678c1705b3268c68de6c1999878eebd78
 workflow-type: tm+mt
 source-wordcount: '72491'
 ht-degree: 47%
@@ -2698,7 +2698,7 @@ For more information, see [Coworker skills for Adobe Target](/help/main/c-intro/
 | 功能 | 详细信息 |
 | --- | --- |
 | [JSON &#x200B;](/help/main/c-experiences/c-manage-content/create-json-offer.md)在 Automated Personalization (AP) 中提供支持 | 使用基于表单的体验编辑器在[!UICONTROL Automated Personalization] (AP)活动中添加了对JSON选件的支持。 (TGT-41460) |
-| [AEM 体验片段](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md) | 添加了区分导出到 [!DNL Target] 的 [!DNL Adobe Experience Manager] 片段 (AEM XF) 类型的功能。 [!DNL Target] 现在允许您按“HTML XF”和“JSON XF”过滤和搜索，而不是“体验片段”选项。 (TGT-44132) |
+| [AEM 体验片段](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md) | 添加了区分导出到 [!DNL Target] 的 [!DNL Adobe Experience Manager] 片段 (AEM XF) 类型的功能。 [!DNL Target] 现在允许您按“HTML XF”和“JSON XF”过滤和搜索，而不是“体验片段”选项。 (TGT-44132) |
 
 * 修复了在[!UICONTROL A/B测试]和包含推荐的[!UICONTROL 体验定位] (XT)活动中导致“500错误”的问题。 当 [!DNL Target] 无法从 [!DNL Target] UI 和 [!DNL Recommendations] 后端正确删除不再使用的条件对象时，会导致此问题。 (TGT-44383)
 * 已从[!UICONTROL 选件级别]报告中为[!UICONTROL Automated Personalization]活动显示的选件名称中删除位置。 此更改使报告更具可读性。 (TGT-44294)
@@ -2736,7 +2736,7 @@ For more information, see [Coworker skills for Adobe Target](/help/main/c-intro/
 
 | 功能 | 详细信息 |
 | --- | --- |
-| [!DNL Adobe Experience Manager] (AEM) 体验片段 | AEM 体验片段功能更新包括以下内容：<ul><li>添加了在[!UICONTROL 选件]列表中按类型（HTML或JSON）筛选AEM体验片段的功能。 (TGT-43121)</li><li>修复了允许客户在使用VEC时插入不受支持的JSON [!UICONTROL 体验片段]优惠的问题。 只有在使用[!UICONTROL 基于表单的体验]编辑器时，才能插入JSON选件。 (TGT-43846)</li></ul>有关详细信息，请参阅 AEM [体验片段](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md)。 |
+| [!DNL Adobe Experience Manager] (AEM) 体验片段 | AEM 体验片段功能更新包括以下内容：<ul><li>添加了在[!UICONTROL 选件]列表中按类型（HTML或JSON）筛选AEM体验片段的功能。 (TGT-43121)</li><li>修复了允许客户在使用VEC时插入不受支持的JSON [!UICONTROL 体验片段]优惠的问题。 只有在使用[!UICONTROL 基于表单的体验]编辑器时，才能插入JSON选件。 (TGT-43846)</li></ul>有关详细信息，请参阅 AEM [体验片段](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md)。 |
 | 适用于Google Chrome的新[!UICONTROL 可视化体验编辑器]扩展 | Chrome Web Store中提供了适用于Chrome的新[!DNL Adobe Target] [!UICONTROL 可视化体验编辑器] (VEC)扩展。<br>从2023年1月开始，当前的[!DNL Target] VEC Helper扩展将停止在Google Chrome中运行，因为Google不允许使用清单V2的扩展。 下载新的扩展程序，从新的一年开始，继续在 [!DNL Target] 中以视觉方式创作您的网站。<br>以下链接显示了 Chrome 网络商店中的两个扩展：<ul><li>[新扩展](https://chrome.google.com/webstore/detail/adobe-experience-cloud-vi/kgmjjkfjacffaebgpkpcllakjifppnca){target=_blank}</li><li>[旧的扩展](https://chrome.google.com/webstore/detail/adobe-target-vec-helper/ggjpideecfnbipkacplkhhaflkdjagak){target=_blank}</li></ul>有关更多信息，请参阅[可视化编辑帮助程序扩展](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md)。 |
 
 * 修复了导致受众规则信息无法在[!UICONTROL 受众细化]信息窗口中正确显示的问题。 (TGT-43917)
@@ -3009,7 +3009,7 @@ For more information, see [Coworker skills for Adobe Target](/help/main/c-intro/
 * 修复了 [!DNL Recommendations] 中的一个问题，该问题导致错误地将重复活动的促销中的实体 ID 更改应用于原始活动。 (TGT-41482)
 * 修复了一个问题，该问题导致“编辑标准”按钮无法在VEC中[!DNL Recommendations]活动的[!UICONTROL 体验]页面上正常显示。 (TGT-39512)
 * 修复了一个问题，该问题导致在复制到测试工作区时无法同步活动。 (TGT-40686)
-* 修复了一个问题，该问题导致在VEC中使用“[!UICONTROL 在此之后插入]”时无法修改带[体验片段](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md)的选择器。 (TGT-41802)
+* 修复了一个问题，该问题导致在VEC中使用“[!UICONTROL 在此之后插入]”时无法修改带[体验片段](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md)的选择器。 (TGT-41802)
 * 修复了一个问题，该问题导致无法将产品建议中的空 JSON 内容发送到后端。 [!DNL Target] 现在可发送 JSON 对象，即使该对象为空也是如此。 (TGT-41555)
 * 修复了一个问题，该问题导致当客户在查看报告时单击“在Analytics中查看[!UICONTROL ”]时，打开旧[!DNL Analytics]报告而非[!DNL Analysis Workspace]。 (TGT-41867)
 * 向客户尝试选择[!DNL Analytics]作为[!UICONTROL Automated Personalization]活动的报表源(A4T)时显示的UI消息中添加了附加说明。 该消息指出，“[!DNL Target]是[!UICONTROL Automated Personalization]活动唯一支持的源。” (TGT-41954)
@@ -3547,7 +3547,7 @@ Target Standard/Premium 20.1.1 版是一个维护版本，其中包括后端增�
 | 功能/增强 | 描述 |
 | --- | --- |
 | 可视化体验编辑器 (VEC) | **新 VEC 菜单选项**：单击 VEC 中的某个页面元素时，相应菜单会显示适用于该元素类型的选项。<ul><li>您现在可以使用[!UICONTROL 样式>背景]选项更改所选元素的背景图像和颜色。 (TGT-15001)</li></ul>查看[可视化体验选项](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options)中的&#x200B;*样式*。<br>**点击跟踪改进**：我们改进了VEC和单页应用程序(SPA) VEC中配置点击跟踪的过程。<ul><li>当选择要在点击跟踪中使用的元素时，所有可用元素的名称都会显示在右侧的“修改”面板中，从而允许快速、轻松地选择所需元素。</li><li>三步引导式活动工作流的[!UICONTROL 目标和设置]页面会显示一个数字，用于表示为点击跟踪选择的元素数量。 您可以将鼠标悬停在此数字上，以查看所有选定元素的名称。 (TGT-33878)</li></ul>请参阅[点击跟踪](/help/main/c-activities/r-success-metrics/click-tracking.md)。 |
-| 单页应用程序可视化体验编辑器 (SPA VEC) | **引导式工作流**：新的引导式工作流可帮助您了解应如何配置页面交付规则设置，以便为单页应用程序成功执行和运行活动。 (TGT-33718)<br>请参阅[单页应用程序(SPA)可视化体验编辑器](/help/main/c-experiences/spa-visual-experience-composer.md#page-delivery-settings)。<br>**克隆修改**：您现在可以使用SPA VEC定义修改，然后克隆该修改，以供在单页应用程序的其他视图中使用。 (TGT-33882)<br>请参阅[单页应用程序 (SPA) 可视化体验编辑器](/help/main/c-experiences/spa-visual-experience-composer.md)。 |
+| 单页应用程序可视化体验编辑器 (SPA VEC) | **引导式工作流**：新的引导式工作流可帮助您了解应如何配置页面交付规则设置，以便为单页应用程序成功执行和运行活动。 (TGT-33718)<br>请参阅[单页应用程序(SPA)可视化体验编辑器](/help/main/c-experiences/spa-advanced-topics.md#page-delivery-settings)。<br>**克隆修改**：您现在可以使用SPA VEC定义修改，然后克隆该修改，以供在单页应用程序的其他视图中使用。 (TGT-33882)<br>请参阅[单页应用程序 (SPA) 可视化体验编辑器](/help/main/c-experiences/spa-visual-experience-composer.md)。 |
 | ![Premium 徽章](/help/main/assets/premium.png) 自动个性化 (AP) 和自动锁定 | **将体验指定为控制**：在创建 AP 或自动锁定活动时，您可以选择要用作控制的体验。 通过此功能，您可以根据活动中配置的流量分配百分比，将整个控制流量路由到特定体验。 然后，您可以根据该体验的控制流量评估个性化流量的性能报表。 当前控制选项（随机提供的体验）将继续可用。 （TGT-32801、TGT-26572和TGT-26571）<br>查看[Select以控制Automated Personalization或自动定位活动](/help/main/c-activities/t-automated-personalization/experience-as-control.md)。<br>**Personalization Insights报表**：当访客在特定位置看到特定内容时，对营销人员友好的属性命名可提供更多有意义的信息。 （TGT-33421 和 TGT-34957）<br>请参阅[为 Target 个性化算法收集数据](/help/main/c-activities/t-automated-personalization/ap-data.md)。 |
 | ![Premium 徽章](/help/main/assets/premium.png) 推荐 | 在创建“最近查看的项目”逻辑时，您可以使用“推荐以前购买的项目”切换。 (TGT-34030)<br>有关详细信息，请参阅“创建标准”中的[最近查看的项目](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md#previously-purchased)。 |
 | Google Chrome SameSite Cookie 策略 | Google 近日宣布从 Chrome 76（计划于 2019 年 7 月 30 日发布）开始，开发人员必须明确指定哪些 Cookie 可以在各个网站中运行以及哪些 Cookie 可以跟踪用户。<br>当整个行业都在努力为消费者创建更加安全的 Web 时，Target 也不遗余力地为客户提供个性化体验，同时满足甚至超越访客的隐私保护期望。<br>请参阅 [Google Chrome SameSite Cookie 策略](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/privacy/google-chrome-samesite-cookie-policies.html?lang=zh-Hans){target=_blank}。 |
@@ -3666,7 +3666,7 @@ Target Standard/Premium 20.1.1 版是一个维护版本，其中包括后端增�
 | 功能/增强 | 描述 |
 | --- | --- |
 | 单页应用程序可视化体验编辑器 | 使用单页应用程序 (SPA) 的可视化体验编辑器 (VEC)，营销人员能够以 DIY（自己动手）方式创建测试并对 SPA 上的内容进行个性化，而无需持续依赖开发。 VEC 可用于在大多数常用框架上创建活动，例如 React 和 Angular。 (TGT-27916)<br>有关更多信息，请参阅[单页应用程序 (SPA) 可视化体验编辑器](/help/main/c-experiences/spa-visual-experience-composer.md)和[单页应用程序集成](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/target-atjs-single-page-application.html?lang=zh-Hans){target=_blank}。<br>除了上述文章之外，还有许多与 SPA 和 at.js 相关的主题，这些主题介绍了此功能以及其实施方式。 有关更多信息，请参阅[文档更改](/help/main/r-release-notes/doc-change.md)。 |
-| 可视化体验编辑器 | 可视化体验编辑器 (VEC) 包含以下增强功能，可让您更快、更高效地完成工作：<ul><li>现在，您可以在插入 [AEM 体验片段](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md)时使用 VEC 中的“此项前插入”和“此项后插入”选项。 请参阅[可视化体验编辑器选项](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md)。 (TGT-32385)</li><li>借助适用于 Google Chrome 的 [!DNL Adobe Target] VEC 助手浏览器扩展，您可以在 VEC 内可靠地加载网站，以快速创作和 QA Web 体验。 请参阅[可视化体验编辑器助手扩展](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/vec-helper-browser-extension.md)。 (TGT-32746)</li></ul> |
+| 可视化体验编辑器 | 可视化体验编辑器 (VEC) 包含以下增强功能，可让您更快、更高效地完成工作：<ul><li>现在，您可以在插入 [AEM 体验片段](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md)时使用 VEC 中的“此项前插入”和“此项后插入”选项。 请参阅[可视化体验编辑器选项](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md)。 (TGT-32385)</li><li>借助适用于 Google Chrome 的 [!DNL Adobe Target] VEC 助手浏览器扩展，您可以在 VEC 内可靠地加载网站，以快速创作和 QA Web 体验。 请参阅[可视化体验编辑器助手扩展](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/vec-helper-browser-extension.md)。 (TGT-32746)</li></ul> |
 | ![高级徽章](/help/main/assets/premium.png)<br>在[!UICONTROL A/B测试]和[!UICONTROL 体验定位]活动中的推荐 | 您现在可以在[!UICONTROL A/B测试]（包括[!UICONTROL 自动分配]和[!UICONTROL 自动定位]）和[!UICONTROL 体验定位] (XT)活动中包含推荐。 此功能提供了几项全新的功能，例如：<ul><li>可在同一活动中测试和锁定推荐和非推荐内容。</li><li>可轻松尝试在页面上放置推荐内容，包括为多个推荐排序。</li><li>使用[!UICONTROL 自动分配]自动将流量推送到性能最佳的推荐体验。</li><li>使用[!UICONTROL 自动定位]，根据访客的个人资料为其动态分配量身定制的推荐体验。</li></ul>要开始使用此功能，请使用VEC创建[!UICONTROL A/B测试]或[!UICONTROL 体验定位]活动，然后执行[!UICONTROL 此项前插入]、[!UICONTROL 此项后插入]或[!UICONTROL 替换为]操作以向体验添加推荐。 (RECS-6166)<br>有关更多信息，请参阅[推荐作为产品建议](/help/main/c-recommendations/recommendations-as-an-offer.md)。 |
 | ![Premium 徽章](/help/main/assets/premium.png)<br>Target API 中的企业权限支持 | 现在，[Adobe Target 管理员 API](https://developers.adobetarget.com/api/#admin-apis) 将充分利用 Target UI 中的相同企业权限功能。 从 **2019 年 2 月 21 日**&#x200B;开始，系统管理员能够以编程方式访问报表数据，以及在任何工作区内创建和管理活动、产品建议和受众。 以前，这些操作仅可在默认工作区中执行。 未来版本中将支持自动个性化 (AP) 活动。 |
 
@@ -4119,7 +4119,7 @@ target/r_release-notes-2018.xml
  <tbody> 
   <tr> 
    <td colname="col1"> <p>Adobe Experience Manager (AEM) 体验片段 </p> </td> 
-   <td colname="col2"> <p>通过在Target活动中使用在AEM中创建的体验片段，您可以将AEM的易用性和强大与Target中强大的自动智能(AI)和机器学习(ML)功能结合使用，从而测试和大规模个性化体验。&amp;nbsp；&amp;nbsp； </p> <p>AEM 可将您的所有内容和资产汇集到一个中心位置，以帮助实施您的个性化策略。 通过 AEM，您能够在一个位置轻松创建适用于桌面、平板电脑和移动设备的内容，而无需编写代码。 无需为每个设备创建页面，AEM会自动使用您的内容调整每个体验。 </p> <p> 通过Target，您可以根据包含行为、上下文和离线变量的基于规则和人工智能驱动的机器学习方法的组合，大规模提供个性化体验。&amp;nbsp；通过Target，您可以轻松设置和运行A/B和多变量活动，以确定最佳的选件、内容和体验。 </p> <p>现在，有些从事优化和个性化工作的专业人士正在使用 Target 促进其业务发展，对这类人士而言，体验片段代表了在将内容/体验创建器与管理器关联方面迈出了巨大的一步。 </p> <p>有关更多信息，请参阅 <a href="/help/main/c-experiences/c-manage-content/aem-experience-fragments.md#topic_1E1E4EA01F074349B2CF8785387B5FE8" format="dita" scope="local">AEM 体验片段</a>。 </p> </td> 
+   <td colname="col2"> <p>通过在Target活动中使用在AEM中创建的体验片段，您可以将AEM的易用性和强大与Target中强大的自动智能(AI)和机器学习(ML)功能结合使用，从而测试和大规模个性化体验。&amp;nbsp；&amp;nbsp； </p> <p>AEM 可将您的所有内容和资产汇集到一个中心位置，以帮助实施您的个性化策略。 通过 AEM，您能够在一个位置轻松创建适用于桌面、平板电脑和移动设备的内容，而无需编写代码。 无需为每个设备创建页面，AEM会自动使用您的内容调整每个体验。 </p> <p> 通过Target，您可以根据包含行为、上下文和离线变量的基于规则和人工智能驱动的机器学习方法的组合，大规模提供个性化体验。&amp;nbsp；通过Target，您可以轻松设置和运行A/B和多变量活动，以确定最佳的选件、内容和体验。 </p> <p>现在，有些从事优化和个性化工作的专业人士正在使用 Target 促进其业务发展，对这类人士而言，体验片段代表了在将内容/体验创建器与管理器关联方面迈出了巨大的一步。 </p> <p>有关更多信息，请参阅 <a href="/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md" format="dita" scope="local">AEM 体验片段</a>。 </p> </td> 
   </tr> 
   <tr> 
    <td colname="col1"> <p>报表 </p> </td> 
@@ -4295,7 +4295,7 @@ target/r_release-notes-2018.xml
  <tbody> 
   <tr> 
    <td colname="col1"> <p>at.js </p> </td> 
-   <td colname="col2"> <p>at.js 1.2.3 添加了对 JSON 选件的支持。 JSON 选件仅在使用基于表单的体验编辑器创建的活动中受支持。 目前只能通过直接 API 调用来使用 JSON 选件。 请参阅<a href="/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D" format="dita" scope="local">创建JSON选件</a>。 </p> </td> 
+   <td colname="col2"> <p>at.js 1.2.3 添加了对 JSON 选件的支持。 JSON 选件仅在使用基于表单的体验编辑器创建的活动中受支持。 目前只能通过直接 API 调用来使用 JSON 选件。 请参阅<a href="/help/main/c-experiences/c-manage-content/create-json-offer.md#create-json-offers" format="dita" scope="local">创建JSON选件</a>。 </p> </td> 
   </tr> 
   <tr> 
    <td colname="col1"> <p>其他更改 </p> </td> 
@@ -4341,7 +4341,7 @@ target/r_release-notes-2018.xml
    <td colname="col1"> <p>产品建议 </p> </td> 
    <td colname="col2"> <p> 
      <ul id="ul_BD0C5B260E7E4F139FBC1FBA286C0B81"> 
-      <li id="li_FCDBABE6C5034A3596F5BBF024245FB9"> <p>现在，Target 支持在选件库中创建 JSON 选件，以供在基于表单的体验编辑器中使用。 请参阅<a href="/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D" format="dita" scope="local">创建JSON选件</a>。 (TGT-27064) </p> </li> 
+      <li id="li_FCDBABE6C5034A3596F5BBF024245FB9"> <p>现在，Target 支持在选件库中创建 JSON 选件，以供在基于表单的体验编辑器中使用。 请参阅<a href="/help/main/c-experiences/c-manage-content/create-json-offer.md#create-json-offers" format="dita" scope="local">创建JSON选件</a>。 (TGT-27064) </p> </li> 
       <li id="li_5500AE7DCF4146E88E4619382CE8E836"> <p>现在，您可以在每个选件的定义弹出卡片中查看引用了代码选件的活动。 此功能不适用于图像选件。 查看<a href="/help/main/c-experiences/c-manage-content/manage-content.md#manage-offers" format="dita" scope="local">选件</a>。 (TGT-26277) </p> </li> 
      </ul> </p> </td> 
   </tr> 

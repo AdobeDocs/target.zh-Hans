@@ -1,7 +1,7 @@
 ---
 keywords: 重定向选件；创建重定向选件；添加html选件；在重定向中传递所有URL参数
-description: 了解如何创建重定向选件以无缝地引导浏览器浏览新页面。
-title: 如何创建重定向选件？
+description: 了解如何创建将访客发送到其他页面的重定向选件，以及如何在活动中应用这些选件。
+title: 创建重定向选件
 feature: Experiences and Offers
 role: User
 level: Intermediate
@@ -27,110 +27,126 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '1191'
-ht-degree: 24%
+source-wordcount: '1076'
+ht-degree: 1%
 ---
-# 创建重定向产品建议
+# 创建重定向选件 {#create-redirect-offers}
 
-了解如何创建重定向选件以无缝地引导浏览器浏览新页面。
+>[!BEGINSHADEBOX]
 
-您可能有两个完全不同的页面来进行测试，而非只更改页面中的部分内容。 在这种情况下，您的A/B测试将比较页面A与页面B。设置一个包含两个体验的[!UICONTROL A/B测试]活动：一个体验指向默认页面A，另一个体验重定向到页面B。该选件会配置为将访客重定向到其他页面。
+**在此页面上：**&#x200B;了解如何创建将访客发送到其他页面的重定向选件，以及如何在活动中应用它们。
+
+>[!ENDSHADEBOX]
+
+>[!IMPORTANT]
+>
+>在启动使用重定向选件的测试之前，请咨询实施顾问。
+
+重定向选件会将访客发送到其他页面，而不是更改页面中的内容片段。 它适合两个完全不同的页面的比较，其中A/B测试将页面A与页面B进行比较。[!UICONTROL A/B测试]活动有两个体验：一个指向默认页面A，另一个使用重定向选件将访客发送到页面B。
+
+重定向选件运行可重定向浏览器的JavaScript代码。 该代码使用`window.location.replace();`方法，因此从中对访客进行重定向的页面不会存储在浏览器历史记录中。 因此，访客仍然可以使用浏览器的返回按钮。 要传递登陆页面的反向链接值，请使用HTML选件，而不是重定向选件。
 
 >[!NOTE]
 >
-> * 可在[!UICONTROL 选件] > [!UICONTROL 代码选件]页面上或[基于Forms的体验编辑器](/help/main/c-experiences/form-experience-composer.md)中创建重定向选件。 无法在[!UICONTROL 可视化体验编辑器] (VEC)中创建或应用重定向选件。 内容被插入到[!DNL Target]请求位置，因此这些位置可能不适合全局[!DNL Target]请求。
+>* 可在&#x200B;**[!UICONTROL 选件]** > **[!UICONTROL 代码选件]**&#x200B;页面上或[基于表单的体验编辑器](/help/main/c-experiences/form-experience-composer.md)中创建重定向选件。 无法在[!UICONTROL 可视化体验编辑器] (VEC)中创建或应用这些内容，因为内容被插入到[!DNL Target]请求位置，这些位置很可能不适用于全局[!DNL Target]请求。
 >
->* 您不能在AJAX mbox (`mboxUpdate`)中使用重定向选件。
+>* 重定向选件不能在AJAX mbox (`mboxUpdate`)中使用。
 >
->* 对于使用[[!UICONTROL Analytics作为报表源]](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T)的活动中的重定向选件，您的实施必须满足某些最低要求。 除此之外，还有一些重要信息需要您知悉。 请参阅[重定向选件 — A4T常见问题解答](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md#concept_21BF213F10E1414A9DCD4A98AF207905)。
+>* 使用[**[!UICONTROL Analytics作为报表源]**](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T)的活动中的重定向选件需要满足最低要求的实施，并且需要其他重要信息。 请参阅[重定向选件 — A4T常见问题解答](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md)。
 >
->* 有关如何设置可重定向的体验的信息，请参阅[重定向到 URL](/help/main/c-experiences/c-visual-experience-composer/redirect-offer.md#redirect-to-url)。
+>* 要设置可重定向的体验，请参阅[重定向到URL](/help/main/c-experiences/c-visual-experience-composer/redirect-offer.md#redirect-to-url)。
 
-重定向产品建议执行 JavaScript 代码以重定向浏览器。 由于该产品建议使用了 `window.location.replace();` 方法，因此从中对访客进行重定向的页面不会存储到浏览器历史记录中。 此流程允许访客在其浏览器中使用返回按钮。
+
+## 重定向URL和选项 {#redirect-url-and-options}
+
+重定向选件的URL和选项定义访客的发送位置以及传递到目标页面的信息。 本页上的两个创建过程都使用它们。
+
+重定向URL必须是绝对URL。
 
 >[!NOTE]
 >
->如果要传递登陆页面的反向链接值，请使用HTML选件，而不是重定向选件。
+>如果重定向URL也使访客符合同一活动的条件，则重定向选件会导致无限循环。 要防止出现循环，请将查询参数添加到重定向URL（例如，`?redirect=true`），然后签入活动受众或模板规则中此参数不存在。 在重定向后，访客不会重新获得活动的资格。
 
-## 从[!UICONTROL 代码选件]页面创建重定向选件
+以下选项可自定义重定向选件：
+
+* **[!UICONTROL 包含所有URL参数]：**&#x200B;将上一页存在的所有URL参数传播到重定向页面。
+
+  例如，从男士页面重定向到男士衬衫类别页面可保留URL的动态参数，此参数可跟踪访客是通过电子邮件、横幅广告、搜索广告还是自然访问网站。 启用此选项后，当在URL框中只输入`https://www.mycompany.com/mensShirts.html`时，页面`https://www.mycompany.com/mens.html?emailId=123`上的重定向选件会自动变为`https://www.mycompany.com/mensShirts.html?emailId=123`。
+
+* **[!UICONTROL 传递mbox会话ID]：**&#x200B;在重定向中自动包含`sessionId`。 要重定向到其他域，必须使用此选项，但前提是测试来自电子邮件的点击或从一个域到另一个域的点击。 `sessionId`与访客的Cookie匹配，因此将继续跟踪该访客并显示相应的内容。
+
+  通过第一方和第三方Cookie设置，跨域时无需传递mbox会话ID。 ID会在第三方Cookie中持续存在，因此在URL中不是必需的。
+
+## 从[!UICONTROL 代码选件]页面创建重定向选件 {#create-from-code-offers}
+
+在[!UICONTROL 代码选件]页面上创建的重定向选件会将访客发送到不同的页面，例如在A/B测试中比较两个完全不同的页面。
 
 1. 单击&#x200B;**[!UICONTROL 选件]**，然后选择&#x200B;**[!UICONTROL 代码选件]**&#x200B;选项卡。
+
 1. 单击&#x200B;**[!UICONTROL 创建选件]** > **[!UICONTROL 重定向选件]**。
-1. 为选件提供一个描述性名称。
 
-   描述性名称可帮助您和他人在[!UICONTROL 资产]库中快速找到所需的选件。
+   在“创建选件”菜单打开且重定向选件高亮显示的情况下，![选件页面的代码选件选项卡](assets/offer_redirect_1.png)
 
-1. （视情况而定）如果您拥有[Target Premium帐户](/help/main/c-intro/intro.md#premium)，请选择所需的[工作区](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md##section_B82EB409B67C4D9D9D20CE30E48DB1DC)。
+1. 输入优惠的描述性名称。
 
-1. 为要重定向到的唯一内容或目标指定URL。 此URL必须是绝对URL。
+   描述性名称可帮助用户在[!UICONTROL Assets]库中快速找到选件。
 
-   >[!NOTE]
-   >
-   >如果重定向 URL 也使用户符合同一活动的参加条件，则重定向产品建议会引发无限循环。 要防止出现这种情况，请将查询参数添加到重定向URL（例如，`?redirect=true`）。 然后，在活动受众或模板规则中，检查此查询参数是否不存在。 这可确保用户在重定向之后不会被重新授予该活动的资格。
+1. （视情况而定）对于[[!DNL Target Premium] 帐户](/help/main/c-intro/intro.md#premium)，请选择[工作区](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC)。
 
-1. 选择以下所需选项以自定义您的重定向产品建议：
+1. 输入要重定向到的内容或目标的绝对URL。
 
-   * **[!UICONTROL 包含所有URL参数]：**&#x200B;如果您希望将上一页中存在的所有URL参数都传播到重定向页面，请启用此选项。
+1. Select用于自定义重定向选件的选项。 请参阅[重定向URL和选项](#redirect-url-and-options)。
 
-     例如，您希望将顾客直接从男士服装页面重定向到男士衬衫类别页面。 您还希望传递URL中的动态参数，因为此方法可跟踪用户是通过电子邮件、横幅广告、搜索广告还是自然方式访问您的网站。 启用此选项后，当您在URL框中输入的是`https://www.mycompany.com/mensShirts.html`时，页面`https://www.mycompany.com/mens.html?emailId=123`上的重定向选件将自动变为`https://www.mycompany.com/mensShirts.html?emailId=123`。
-
-   * **[!UICONTROL 传递mbox会话ID]：**&#x200B;需要重定向到其他域。 如果要自动将`sessionId`包含在重定向中，请滑动切换开关以启用此选项。 只有在测试来自电子邮件的点击或从一个域到另一个域的点击时才需要此选项。 `sessionId` 与访客的 Cookie 相匹配，以便能够继续跟踪访客并显示相应的内容。
-
-     如果您使用第一方和第三方Cookie设置，则跨域时无需传递mbox会话ID。 第三方 Cookie 中会一直保留此 ID，因此不必在 URL 中传递此 ID。
+   ![使用“名称”、“Workspace”和“重定向URL”字段创建“重定向选件”对话框，并突出显示“包含所有URL参数”和“传递mbox会话ID”切换](assets/offer_redirect_2.png)
 
 1. 单击&#x200B;**[!UICONTROL 创建]**。
 
->[!IMPORTANT]
->
->请在启动这些测试之前咨询您的实施顾问。
+## 在[!UICONTROL 基于表单的体验编辑器]中创建重定向选件 {#create-from-form-composer}
 
-## 使用[!UICONTROL 基于表单的体验编辑器]创建重定向选件
+在[基于表单的体验编辑器](/help/main/c-experiences/form-experience-composer.md)中内置活动时，也可以创建重定向选件，以将该活动中某个位置的访客发送到其他页面。
 
-1. 使用基于[表单的体验编辑器](/help/main/c-experiences/form-experience-composer.md)创建活动时，请选择要显示&#x200B;**[!UICONTROL 内容]**&#x200B;部分的位置。
-1. 单击&#x200B;**[!UICONTROL 内容]**&#x200B;下拉列表，单击&#x200B;**[!UICONTROL 列表]**&#x200B;图标（![列表](/help/main/assets/icons/MoreSmallList.svg)），然后单击&#x200B;**[!UICONTROL 更改重定向选件]**。
+1. 创建活动时，选择要显示&#x200B;**[!UICONTROL Content]**&#x200B;部分的位置。
+
+1. 单击&#x200B;**[!UICONTROL 内容]**&#x200B;下拉列表，单击&#x200B;**[!UICONTROL 更多操作]**&#x200B;图标（![更多操作图标](/help/main/assets/icons/MoreSmallList.svg)），然后单击&#x200B;**[!UICONTROL 更改重定向选件]**。
+
+   在基于表单的体验编辑器中某个位置的![内容菜单，其中突出显示更改重定向选件](assets/offer_redirect_3.png)
+
 1. 单击&#x200B;**[!UICONTROL 创建选件]** > **[!UICONTROL 重定向选件]**。
-1. 为选件提供一个描述性名称。
 
-   描述性名称可帮助您和他人在[!UICONTROL 资产]库中快速找到所需的选件。
+   ![在“创建选件”菜单打开并突出显示重定向选件时，更改重定向选件对话框](assets/offer_redirect_4.png)
 
-1. 为要重定向到的唯一内容或目标指定URL。 此URL必须是绝对URL。
+1. 输入优惠的描述性名称。
 
-   >[!NOTE]
-   >
-   >如果重定向 URL 也使用户符合同一活动的参加条件，则重定向产品建议会引发无限循环。 要防止出现这种情况，请将查询参数添加到重定向URL（例如，`?redirect=true`）。 然后，在活动受众或模板规则中，检查此查询参数是否不存在。 这可确保用户在重定向之后不会被重新授予该活动的资格。
+   描述性名称可帮助用户在[!UICONTROL Assets]库中快速找到选件。
 
-1. 选择以下所需选项以自定义您的重定向产品建议：
+1. 输入要重定向到的内容或目标的绝对URL。
 
-   * **[!UICONTROL 包含所有URL参数]：**&#x200B;如果要将上一页中存在的所有URL参数都传播到重定向页面，请滑动切换开关以启用此选项。
+1. Select用于自定义重定向选件的选项。 请参阅[重定向URL和选项](#redirect-url-and-options)。
 
-     例如，您希望将顾客直接从男士服装页面重定向到男士衬衫类别页面。 您还希望传递URL中的动态参数，因为此方法可跟踪用户是通过电子邮件、横幅广告、搜索广告还是自然方式访问您的网站。 启用此选项后，当您在URL框中输入的是`https://www.mycompany.com/mensShirts.html`时，页面`https://www.mycompany.com/mens.html?emailId=123`上的重定向选件将自动变为`https://www.mycompany.com/mensShirts.html?emailId=123`。
-
-   * **[!UICONTROL 传递mbox会话ID]：**&#x200B;需要重定向到其他域。 如果要自动将`sessionId`包含在重定向中，请滑动切换开关以启用此选项。 只有在测试来自电子邮件的点击或从一个域到另一个域的点击时才需要此选项。 `sessionId` 与访客的 Cookie 相匹配，以便能够继续跟踪访客并显示相应的内容。
-
-     如果您使用第一方和第三方Cookie设置，则跨域时无需传递mbox会话ID。 第三方 Cookie 中会一直保留此 ID，因此不必在 URL 中传递此 ID。
+   ![使用“名称”、“Workspace”和“重定向URL”字段创建“重定向选件”对话框，并突出显示“包含所有URL参数”和“传递mbox会话ID”切换](assets/offer_redirect_2.png)
 
 1. 单击&#x200B;**[!UICONTROL 创建]**。
 
->[!IMPORTANT]
->
->请在启动这些测试之前咨询您的实施顾问。
+## 在活动中使用重定向选件 {#use-redirect-offers}
 
-## 在活动中使用重定向选件
-
-使用基于[[!UICONTROL 表单的体验编辑器]](/help/main/c-experiences/form-experience-composer.md)应用重定向选件。 您当前无法使用[!UICONTROL 可视化体验编辑器] (VEC)应用重定向选件。
-
-[!DNL Adobe Target] [!UICONTROL 基于表单的体验编辑器]是非可视化体验和选件创建界面，当[!UICONTROL 可视化体验编辑器]不可用或不实用时，它有助于创建在[!UICONTROL A/B测试]、[!UICONTROL 体验定位] (XT)、[!UICONTROL Automated Personalization] (AP)和[!UICONTROL 推荐]活动中使用的体验。 例如，您可以使用基于表单的[!UICONTROL 体验编辑器]创建使用重定向选件的体验。
+重定向选件与[[!UICONTROL 基于表单的体验编辑器]](/help/main/c-experiences/form-experience-composer.md)一起应用，该编辑器是一个用于创建体验和选件的非可视化界面。 当[!UICONTROL 可视化体验编辑器]不可用或不实用时，该编辑器在[!UICONTROL A/B测试]、[!UICONTROL 体验定位] (XT)、[!UICONTROL Automated Personalization] (AP)和[!UICONTROL 推荐]活动中非常有用，例如创建使用重定向选件的体验。 当前无法在[!UICONTROL 可视化体验编辑器] (VEC)中应用重定向选件。
 
 1. 在[!UICONTROL 基于表单的体验编辑器]中创建或编辑活动。
 
    有关详细的分步说明，请参阅[基于表单的体验编辑器](/help/main/c-experiences/form-experience-composer.md)。
 
-1. 指定所需位置并根据需要添加任何受众细化。
+1. 指定位置并添加任何必要的受众细化。
 
-1. 单击&#x200B;**[!UICONTROL 内容]**&#x200B;下拉列表，单击&#x200B;**[!UICONTROL 列表]**&#x200B;图标（![列表](/help/main/assets/icons/MoreSmallList.svg)），然后单击&#x200B;**[!UICONTROL 更改重定向选件]**。
-1. 从[!UICONTROL Select重定向选件]对话框中Select所需的重定向选件，然后单击&#x200B;**[!UICONTROL 添加]**。
+1. 单击&#x200B;**[!UICONTROL 内容]**&#x200B;下拉列表，单击&#x200B;**[!UICONTROL 更多操作]**&#x200B;图标（![更多操作图标](/help/main/assets/icons/MoreSmallList.svg)），然后单击&#x200B;**[!UICONTROL 更改重定向选件]**。
+
+   在基于表单的体验编辑器中某个位置的![内容菜单，其中突出显示更改重定向选件](assets/offer_redirect_3.png)
+
+1. 在&#x200B;**[!UICONTROL 更改重定向选件]**&#x200B;对话框中Select重定向选件，然后单击&#x200B;**[!UICONTROL 添加]**。
+
+   ![选择一个重定向选件并按“添加”按钮，更改重定向选件对话框](assets/offer_redirect_5.png)
+
 1. 配置完活动。
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-offer-redirect.md}}

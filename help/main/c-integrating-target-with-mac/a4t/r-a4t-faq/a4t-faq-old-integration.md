@@ -1,7 +1,7 @@
 ---
 keywords: FAQ；常见问题解答；Analytics for Target；A4T；SiteCatalyst；营销活动>方法；Test&Target；集成
 description: 查找有关旧版SiteCatalyst与Test&Target集成和使用Analytics for [!DNL Target] (A4T)的常见问题解答。
-title: 可在何处找到有关SiteCatalyst与Test&Target集成的常见问题解答？
+title: 旧版 SiteCatalyst 与 Test&Target 集成 - A4T 常见问题解答
 feature: Analytics for Target (A4T)
 role: User
 level: Intermediate
@@ -20,22 +20,26 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
-source-wordcount: '169'
-ht-degree: 39%
+source-wordcount: '155'
+ht-degree: 12%
 ---
-# 旧版 SiteCatalyst 与 Test&amp;Target 集成 - A4T 常见问题解答
+# 旧版 SiteCatalyst 与 Test&amp;Target 集成 - A4T 常见问题解答 {#a4t-faq-old-integration}
 
-本主题包含有关旧版SiteCatalyst与Test&amp;Target集成以及使用[!DNL Adobe Analytics]作为[!DNL Adobe Target]报表源(A4T)的常见问题解答。
+>[!BEGINSHADEBOX]
 
-## 我为何会在 Analytics 中看到“活动”报表和“营销活动>方法”报表？ {#section_ECF18A7E759A4E7F93553DB187A677E9}
+**在此页面上：**&#x200B;了解为什么活动报告和营销活动>方法报告都会出现在[!DNL Analytics]中，以及如何关闭旧版报告。
 
-+++回答
-SiteCatalyst 与 Test&amp;Target 集成（旧版集成）不同于 Analytics for Target (A4T) 集成。
+>[!ENDSHADEBOX]
 
-“活动”报表适用于较新的 A4T 集成。
+SiteCatalyst到Test&amp;Target的集成（旧集成）和[!DNL Analytics for Target] (A4T)是不同的集成。 每个报表在[!DNL Adobe Analytics]中都有自己的报表。
 
-“Campaign>脚本”报表适用于旧版SiteCatelyst与Test&amp;Target集成。 如果您想要关闭此报表，请联系客户关怀团队。 他们会立即关闭此报表。 报表处于隐藏状态，但如果必须重新启用基础数据，则基础数据仍然可用。
+| 报表 | 集成 |
+|---|---|
+| 活动 | 较新的A4T集成。 |
+| Campaign>指导方针 | 旧版SiteCatalyst与Test&amp;Target集成。 |
 
-+++
+## 关闭营销活动>处方报表
+
+联系客户关怀以关闭Campaign >方法报表。 客户关怀团队可以立即关闭报表。 报表处于隐藏状态，但如果必须重新启用报表，则基础数据仍然可用。

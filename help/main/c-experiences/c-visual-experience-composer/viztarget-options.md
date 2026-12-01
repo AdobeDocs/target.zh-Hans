@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
 source-wordcount: '2045'
 ht-degree: 3%
@@ -226,7 +226,7 @@ VEC将其操作分组到菜单选项中，以加快工作：
 * 配置文本的属性（粗体、斜体、下划线或删除线）（ ![选择文本属性图标](/help/main/assets/icons/Text.svg) ）。
 * 配置文本的对齐方式（左对齐、居中对齐、右对齐或两端对齐）（ ![文本对齐方式图标](/help/main/assets/icons/TextAlignCenter.svg) ）。
 * 插入链接（![插入链接图标](/help/main/assets/icons/Link.svg) ）。
-* 将内容替换为HTML选件[体验片段](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md)或[推荐](/help/main/c-recommendations/recommendations-as-an-offer.md)。
+* 将内容替换为HTML选件[体验片段](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md)或[推荐](/help/main/c-recommendations/recommendations-as-an-offer.md)。
 * 编辑HTML （![插入HTML图标](/help/main/assets/icons/Code.svg) ）。
 * 添加个性化（ ![添加Personalization图标](/help/main/assets/icons/PersonalizationField.svg) ）。
 * 删除文本（ ![删除图标](/help/main/assets/icons/Delete.svg) ）。

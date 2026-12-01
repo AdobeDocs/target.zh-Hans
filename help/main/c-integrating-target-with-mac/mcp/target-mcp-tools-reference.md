@@ -23,18 +23,24 @@ level_v2:
     internal-label: Intermediate
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: e40476928a33591d0812ff466314bc714cfe131b
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '3804'
+source-wordcount: '3829'
 ht-degree: 14%
 ---
 # [!DNL Adobe Target] MCP服务器工具参考 {#target-mcp-tools-reference}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解[!DNL Adobe Target] MCP服务器公开哪些工具，以及每个工具的参数、返回值和示例提示。
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
 >[!DNL Adobe Target] MCP服务器可用于&#x200B;**公共Beta**&#x200B;中的所有客户。 当前在&#x200B;**Claude Web**、**Claude Desktop**、**Claude Code**、**Cursor**&#x200B;和&#x200B;**ChatGPT**&#x200B;中支持它。
 
-此页面是[!DNL Adobe Target] MCP服务器公开的所有工具的完整引用。 对于每个工具，您将找到描述、参数详细信息、返回值以及自然语言提示示例。 有关设置说明和用例，请参阅[入门](target-mcp-get-started.md)和[用例和演练](target-mcp-use-cases.md)。
+此参考描述了[!DNL Adobe Target] MCP服务器公开的所有工具。 每个工具都有说明、参数、返回值以及示例自然语言提示。 有关设置说明和用例，请参阅[入门](target-mcp-get-started.md)和[用例和演练](target-mcp-use-cases.md)。
 
 >[!IMPORTANT]
 >
@@ -46,10 +52,10 @@ ht-degree: 14%
 
 ## 先决条件 {#tools-prerequisites}
 
-您的[!DNL Adobe Target]角色决定了您可用的工具：
+用户的[!DNL Adobe Target]角色确定哪些工具可用：
 
 * **观察者**&#x200B;角色或更高版本：访问所有只读工具
-* **编辑者**&#x200B;角色或更高版本：访问读取工具以及写入工具（创建、更新）
+* **编辑者**&#x200B;角色或更高版本：访问读取工具和写入工具（创建、更新）
 * **审批者**&#x200B;角色：访问所有工具，包括激活和停用
 
 有关完整的设置说明，请参阅[开始使用](target-mcp-get-started.md)。
@@ -183,7 +189,7 @@ ht-degree: 14%
 
 更新现有的A/B测试、体验定位或Automated Personalization活动。
 
-使用读 — 修改 — 写模式：获取当前状态，合并更改，验证并发送更新。 支持A/B测试、体验定位和Automated Personalization活动；自动分配、多变量测试和推荐活动均为只读。 A/B测试和体验定位仅支持结构化`goal`、`audience_ids`和`additional_metrics`参数；Automated Personalization活动接受纯字段合并更新。
+使用读 — 修改 — 写模式：获取当前状态，合并请求的更改，验证并发送更新。 支持A/B测试、体验定位和Automated Personalization活动；自动分配、多变量测试和推荐活动均为只读。 A/B测试和体验定位仅支持结构化`goal`、`audience_ids`和`additional_metrics`参数；Automated Personalization活动接受纯字段合并更新。
 
 | 参数 | 类型 | 必需 | 描述 |
 |---|---|---|---|
@@ -514,7 +520,7 @@ ht-degree: 14%
 
 **工具：** `list_target_mboxes`
 
-列出您[!DNL Target]租户中的所有mbox。
+列出[!DNL Target]租户中的所有mbox。
 
 | 参数 | 类型 | 必需 | 描述 |
 |---|---|---|---|
@@ -590,7 +596,7 @@ ht-degree: 14%
 | 参数 | 类型 | 必需 | 描述 |
 |---|---|---|---|
 | `activity_id` | 整数 | 是 | 活动的唯一标识符 |
-| `report_interval` | 字符串 | 否 | 报告的时段（例如`last7days`、`last30days`或自定义日期范围） |
+| `report_interval` | 字符串 | 否 | 报告的时段（例如，`last7days`、`last30days`或自定义日期范围） |
 
 **返回：**&#x200B;体验级别的量度（访客数、转化率、转化率）、提升度计算、统计置信水平和收入量度（如果已配置）。
 
@@ -623,7 +629,7 @@ ht-degree: 14%
 
 按名称搜索活动并获取其性能报表。
 
-当您知道活动名称但不知道其ID时，此变量将非常有用。
+当活动名称已知但ID未知时，此变量将非常有用。
 
 | 参数 | 类型 | 必需 | 描述 |
 |---|---|---|---|
@@ -647,7 +653,7 @@ ht-degree: 14%
 | 参数 | 类型 | 必需 | 描述 |
 |---|---|---|---|
 | `activity_id` | 整数 | 是 | [!DNL Target]活动的唯一标识符 |
-| `report_interval` | 字符串 | 否 | 报告的时段（例如`last7days`、`last30days`或自定义日期范围） |
+| `report_interval` | 字符串 | 否 | 报告的时段（例如，`last7days`、`last30days`或自定义日期范围） |
 
 **返回：**&#x200B;活动的分析端量度，包括直接源自[!DNL Adobe Analytics]的访客计数、转化、收入和体验提升。
 
@@ -789,10 +795,10 @@ ht-degree: 14%
 | `name` | 字符串 | 是（创建） | 条件的唯一名称 |
 | `criteriaTitle` | 字符串 | 否 | 通过`$criteria.title`显示设计中使用的标题 |
 | `description` | 字符串 | 否 | 条件的描述 |
-| `key` | 字符串 | 是（创建/更新，大多数类型） | 推荐键（例如`CURRENT`、`LAST_VIEWED`、`LAST_PURCHASED`、`MOST_VIEWED`、`PROFILE_ATTRIBUTE`） |
-| `type` | 字符串 | 是（创建/更新，大多数类型） | 推荐逻辑（例如`VIEWED_BOUGHT`、`BOUGHT_CF`、`VIEWED_CF`、`SITE_AFFINITY`、`SIMILARITY`） |
+| `key` | 字符串 | 是（创建/更新，大多数类型） | 推荐键（例如，`CURRENT`，`LAST_VIEWED`，`LAST_PURCHASED`，`MOST_VIEWED`，`PROFILE_ATTRIBUTE`） |
+| `type` | 字符串 | 是（创建/更新，大多数类型） | 推荐逻辑（例如，`VIEWED_BOUGHT`，`BOUGHT_CF`，`VIEWED_CF`，`SITE_AFFINITY`，`SIMILARITY`） |
 | `configuration` | 对象 | 是（创建/更新） | 包含规则、属性权重、价格筛选器和其他特定于家庭的设置 |
-| `daysCount` | 字符串 | 不同 | 考虑的历史时间范围（例如`ONE_DAY`到`TWO_MONTHS`） |
+| `daysCount` | 字符串 | 不同 | 考虑的历史时间范围（例如，`ONE_DAY`到`TWO_MONTHS`） |
 
 `list_target_criteria`和`get_target_criteria`返回最小的跨系列标准元数据(`id`、`name`、`criteriaTitle`、`criteriaGroup`)。 将`list_target_criteria_by_type` / `get_target_criteria_by_type`（或`create_target_criteria` / `update_target_criteria`）与`criteria_type`结合使用，以使用完整、特定于类型的配置。 每个系列的字段要求不同 — 请参阅[!DNL Adobe] [推荐API引用](https://developer.adobe.com/target/administer/recommendations-api/){target="_blank"}以了解完整的每种类型架构。
 
@@ -895,7 +901,7 @@ ht-degree: 14%
 
 | 参数 | 类型 | 必需 | 描述 |
 |---|---|---|---|
-| `catalog_entity_id` | 字符串 | 是（获取） | 目录实体ID（例如SKU） |
+| `catalog_entity_id` | 字符串 | 是（获取） | 目录实体ID（例如，SKU） |
 | `environment_id` | 字符串 | 否 | 要在其中查找实体的环境 |
 | `query` | 对象 | 是（搜索） | `meta`块（需要`environmentId`，可选`displayFields`）加上`query`块（`simple`或`compound`）；简单查询使用`queryFields`、`operator` (`eq`、`lt`、`gt`、`le`、`ge`、`contains`)和`matchValue` |
 
@@ -925,7 +931,7 @@ ht-degree: 14%
 
 ## 相关资源 {#tools-related}
 
-* [使用MCP客户端](target-mcp.md)
+* [概述](target-mcp.md)
 * [[!DNL Adobe Target]管理员API引用](https://developers.adobe.com/target/administer/admin-api/){target="_blank"}
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-mcp-target-mcp-tools-reference.md}}

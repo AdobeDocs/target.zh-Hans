@@ -1,7 +1,7 @@
 ---
 keywords: a4t；A4T；Analytics作为Target报表源；Analytics for Target
 description: 了解如何在[!DNL Target]中创建使用[!DNL Analytics]作为报表源(A4T)的[!UICONTROL 自动分配]和[!UICONTROL 自动定位]活动。
-title: A4T是否支持[!UICONTROL 自动分配]和[!UICONTROL 自动定位]活动？
+title: 对[!UICONTROL 自动分配]和[!UICONTROL 自动定位]活动的A4T支持
 feature: Analytics for Target (A4T)
 role: User
 level: Intermediate, Experienced
@@ -37,64 +37,58 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
+source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
 workflow-type: tm+mt
-source-wordcount: '1511'
-ht-degree: 6%
+source-wordcount: '1391'
+ht-degree: 4%
 ---
-# 对[!UICONTROL 自动分配]和[!UICONTROL 自动定位]活动的A4T支持
+# 对[!UICONTROL 自动分配]和[!UICONTROL 自动定位]活动的A4T支持 {#a4t-auto-allocate-auto-target}
 
-[!DNL Adobe Target]到 — [!DNL Adobe Analytics]的集成，称为[Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T)，支持[!UICONTROL 自动分配]和[!UICONTROL 自动定位]活动。
+>[!BEGINSHADEBOX]
 
-通过A4T集成，您可以：
+**在此页面上：**&#x200B;了解如何设置将[!DNL Analytics]用作报表源(A4T)的[!UICONTROL 自动分配]和[!UICONTROL 自动定位]活动、支持哪些目标量度以及适用的限制。
 
-* 使用[自动分配](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md)多臂赌博机功能将流量引导至入选体验。
-* 使用[自动定位](/help/main/c-activities/auto-target/auto-target-to-optimize.md)集成机器学习算法为每个访客选择最佳体验。 [!UICONTROL 自动定位]会根据每个用户的配置文件、行为和上下文选择最佳体验，同时使用[!DNL Adobe Analytics]目标量度和[!DNL Adobe Analytics]的丰富报告和分析功能。
+>[!ENDSHADEBOX]
 
-确保您已实施[用于A/B测试和体验定位活动的A4T](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md)。 如果您使用`analyticsLogging = client_side`，则还必须将`sessionId`值传递给[!DNL Analytics]。 有关详细信息，请参阅&#x200B;*Adobe Target开发人员指南*&#x200B;中的[Analytics for Target (A4T)报表](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html?lang=zh-Hans){target=_blank}。
+[!DNL Adobe Target]到 — [!DNL Adobe Analytics]的集成，称为[Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T)，支持[!UICONTROL 自动分配]和[!UICONTROL 自动定位]活动。 通过A4T集成，可以执行以下操作：
 
-若要开始，请执行以下操作：
+* [自动分配](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md)多臂赌博机功能可将流量引导到入选体验。
+* [自动定位](/help/main/c-activities/auto-target/auto-target-to-optimize.md)集成机器学习算法为每个访客选择最佳体验。 [!UICONTROL 自动定位]根据每个用户的个人资料、行为和上下文选择最佳体验，同时使用[!DNL Adobe Analytics]目标量度和[!DNL Adobe Analytics]的报告和分析功能。
 
-1. 在[创建[!UICONTROL A/B测试]活动](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md)时，在&#x200B;**[!UICONTROL 定位]**&#x200B;页面上单击&#x200B;**[!UICONTROL 流量分配]**&#x200B;控件，然后在右窗格中选择所需的流量分配方法。
+## 开始之前 {#before-you-begin}
+
+A4T必须为[实现才能与A/B测试和体验定位活动](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md)一起使用。 当使用`analyticsLogging = client_side`时，`sessionId`值还必须传递给[!DNL Analytics]。 有关详细信息，请参阅&#x200B;*Adobe Target开发人员指南*&#x200B;中的[Analytics for Target (A4T)报表](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html?lang=zh-Hans){target=_blank}。
+
+## 设置活动 {#set-up-activity}
+
+以下步骤创建使用[!DNL Analytics]作为报表源的[!UICONTROL 自动分配]或[!UICONTROL 自动定位]活动。
+
+1. 在[创建&#x200B;**[!UICONTROL A/B测试]**&#x200B;活动](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md)时，请单击&#x200B;**[!UICONTROL 定位]**&#x200B;页面上的&#x200B;**[!UICONTROL 流量分配]**&#x200B;控件，然后在右窗格中选择&#x200B;**[!UICONTROL 自动分配到最佳体验]**&#x200B;或&#x200B;**[!UICONTROL 自动定位以提供个性化体验]**。
 
    ![流量分配方法设置](/help/main/c-activities/assets/auto-target.png)
 
-   可以使用以下流量分配方法：
+   有关这些方法的更多信息，请参阅[[!UICONTROL 自动分配]概述](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md#auto-allocate-overview)和[自动定位概述](/help/main/c-activities/auto-target/auto-target-to-optimize.md)。 有关分步说明，请参阅[创建自动分配活动](/help/main/c-activities/automated-traffic-allocation/create-auto-allocate-activity.md)和[创建自动定位活动](/help/main/c-activities/auto-target/create-auto-target.md)。
 
-   * **[!UICONTROL 手动（默认）]**：指定您希望看到每个体验的参加者所占的百分比。 您可以将百分比平分到所有体验，或者也可以为每个体验指定较高或较低的百分比。 所有体验的百分比总和必须等于 100%。
-
-   * **[!UICONTROL 自动分配到最佳体验]**：将大多数活动参加者自动定向到具有更高性能的体验。 为继续探索各体验并识别性能趋势的变化，某些访客会分配到所有体验。 有关详细信息，请参阅[[!UICONTROL 自动分配]概述](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md#auto-allocate-overview)。
-
-   * **[!UICONTROL 自动定位以提供个性化体验]**： [!DNL Target]使用先进的机器学习技术，确定多个高性能、由营销人员定义的体验，然后根据访客各自的客户配置文件和过去类似访客的行为，为其提供量身定制的体验，从而个性化内容并促进转化。 有关详细信息，请参阅[自动定位概述](/help/main/c-activities/auto-target/auto-target-to-optimize.md)。
-
-   有关更多信息和分步说明，请参阅[创建自动分配活动](/help/main/c-activities/automated-traffic-allocation/create-auto-allocate-activity.md)和[创建自动定位活动](/help/main/c-activities/auto-target/create-auto-target.md)。
-
-1. 在&#x200B;**[!UICONTROL 目标和设置]**&#x200B;页面上为&#x200B;**[!UICONTROL 报告Source]**&#x200B;的Select **[!UICONTROL Adobe Analytics]**，选择与您所需的优化目标对应的公司和报告包。
+1. 在&#x200B;**[!UICONTROL 目标和设置]**&#x200B;页面上，为&#x200B;**[!UICONTROL 报表Source]**&#x200B;选择&#x200B;**[!UICONTROL Adobe Analytics]**，然后选择与优化目标对应的公司和报表包。
 
    在“目标和设置”页面上![报告Source部分](/help/main/c-integrating-target-with-mac/a4t/assets/a4t-select.png)
 
 1. 指定跟踪服务器和沙盒。
 
-1. 选择一个[!UICONTROL 主要目标]指标。
+1. 选择一个&#x200B;**[!UICONTROL 主要目标]**&#x200B;指标。 有关度量类型，请参阅[支持的目标度量](#supported)。
 
-   * 要使用[!DNL Adobe Target]指定优化目标，请选择&#x200B;**[!UICONTROL 转化]** 。
-   * 选择&#x200B;**[!UICONTROL 使用Analytics量度]**，然后从[!DNL Analytics]中选择一个量度以用作优化目标。 您可以使用现成的[!DNL Analytics]转化量度或[!DNL Analytics]自定义事件。
+   * 要使用[!DNL Adobe Target]指定优化目标，请选择&#x200B;**[!UICONTROL 转化]**。
+   * 要使用[!DNL Analytics]量度作为优化目标，请选择&#x200B;**[!UICONTROL 使用Analytics量度]**，然后从[!DNL Analytics]中选择一个量度。 可以使用现成的[!DNL Analytics]转化量度或[!DNL Analytics]自定义事件。
 
-   有关详细信息，请参阅下面的[支持的目标指标](#supported)。
+1. 保存并激活活动。
 
-1. 保存并激活您的活动。
+   [!UICONTROL 自动分配]使用所选的量度优化活动，促使访客获得最大化目标量度的体验。 [!UICONTROL 自动定位]使用所选的量度优化活动，从而推动访客获得个性化的最佳体验。
 
-   [!UICONTROL 自动分配]使用您选择的量度优化活动，促使访客获得最大化目标量度的体验。
-
-   或
-
-   [!UICONTROL 自动定位]使用您选择的量度来优化活动，从而推动访客获得个性化的最佳体验。
-
-1. 使用&#x200B;**[!UICONTROL 报表]**&#x200B;选项卡可查看您选择的[!DNL Adobe Analytics]指标的活动报表。 单击&#x200B;**[!UICONTROL 在Analytics中查看]**&#x200B;以深入分析并进一步细分您的报表数据。
+1. 使用&#x200B;**[!UICONTROL 报告]**&#x200B;选项卡可查看所选的[!DNL Adobe Analytics]度量生成的活动报告。 单击&#x200B;**[!UICONTROL 在Analytics中查看]**&#x200B;以进一步分析数据并对报告数据进行分段。
 
 ## 支持的目标量度 {#supported}
 
-[!UICONTROL 自动分配]和[!UICONTROL 自动定位]的[!UICONTROL A4T]允许您选择以下任何量度类型作为优化的主要目标量度：
+[!UICONTROL 自动分配]和[!UICONTROL 自动定位]的[!UICONTROL A4T]允许以下任何量度类型作为优化的主要目标量度：
 
 * [!DNL Adobe Target]转化量度
 * [!DNL Adobe Analytics]转化量度
@@ -102,19 +96,22 @@ ht-degree: 6%
 
 >[!NOTE]
 >
->选择[!UICONTROL 使用Analytics量度]后，选择[!UICONTROL 最大化独特访客转化率]以查看可用的[!DNL Adobe Analytics]转化量度，选择[!UICONTROL 最大化每位访客的量度值]以探索[!DNL Adobe Analytics]个自定义事件。
+>选择&#x200B;**[!UICONTROL 使用Analytics量度]**&#x200B;后，选择&#x200B;**[!UICONTROL 最大化独特访客转化率]**&#x200B;以查看可用的[!DNL Adobe Analytics]转化量度，选择&#x200B;**[!UICONTROL 最大化每位访客的量度值]**&#x200B;以探索[!DNL Adobe Analytics]自定义事件。
 
-在为[!UICONTROL 自动分配]和[!UICONTROL 自动定位]活动使用[!UICONTROL A4T]时，[!DNL Target]允许您选择基于二项式事件的量度或基于连续事件的量度。
+当[!UICONTROL A4T]用于[!UICONTROL 自动分配]和[!UICONTROL 自动定位]活动时，[!DNL Target]允许基于二项式事件或连续事件的量度。
 
-* **基于二项式事件的量度**：二项式事件不会发生。 二项式事件包括点击、转化、排序等。 这些事件类型有时也称为伯努利事件、二元事件或离散事件。
+| 量度类型 | 描述 | 示例 |
+|---|---|---|
+| 基于二项式事件的量度 | 二项式事件不会发生，也不会发生。 这些事件也称为伯努利事件、二元事件或离散事件。 | 点击、转化、订单 |
+| 基于连续事件的量度 | 这些量度也称为非二项式或非伯努利量度。 | 收入、订购的产品数、会话持续时间、会话中的页面查看次数 |
 
-* **基于连续事件的量度**。 连续量度包括收入、订购的产品数量、会话持续时间、会话中的页面查看次数等。 这些类型的事件有时也称为非二项式或非伯努利量度。
+### 不支持的指标 {#unsupported-metrics}
 
 >[!IMPORTANT]
 >
->自[!DNL Adobe Target Standard/Premium] 22.15.1版本（2023年3月8日和9日）起，[!DNL Target]将继续支持其量度现在不受支持的现有活动（如下表所列）。 但是，在2023年9月9日之后，现有活动将不再支持这些量度，并将停止所有使用不受支持的量度的活动，以强制现有活动迁移到新行为。
+>自[!DNL Adobe Target Standard/Premium] 22.15.1版本（2023年3月8日和9日）起，[!DNL Target]将继续支持其量度现在不受支持的现有活动（如下表所列）。 2023年9月9日之后，现有活动中不再支持这些量度，并且所有使用不受支持量度的活动都将停止，以强制将现有活动迁移到新行为。
 
-### 对[!UICONTROL 自动分配]活动的影响
++++ 对[!UICONTROL 自动分配]活动的影响
 
 | 量度名称 | 不再支持： |
 | --- | --- |
@@ -129,7 +126,9 @@ ht-degree: 6%
 | [!UICONTROL 个访客] | 转化率，最大化量度值 |
 | [!UICONTROL 次访问] | 最大化量度值 |
 
-### 对[!UICONTROL 自动定位]活动的影响
++++
+
++++ 对[!UICONTROL 自动定位]活动的影响
 
 | 量度名称 | 不再支持： |
 | --- | --- |
@@ -138,48 +137,69 @@ ht-degree: 6%
 | [!UICONTROL 个访客] | 转化率，最大化量度值 |
 | [!UICONTROL 次访问] | 最大化量度值 |
 
-## 限制和注释
++++
+
+## 限制和注释 {#limitations}
 
 某些限制和注释同时适用于[!UICONTROL 自动分配]和[!UICONTROL 自动定位]活动。 其他限制和注释适用于一种活动类型或另一种活动类型。
 
 ### 自动分配和自动定位 {#both}
 
-* 使用[!DNL Adobe Analytics]作为[!UICONTROL 自动分配]或[!UICONTROL 自动定位]的报告源时，您应始终在[!DNL Analytics]中查看报告。
-* 激活活动后，无法将报表源从[!DNL Analytics]更改为[!DNL Target]，反之亦然。
-* 尽管不支持将计算量度作为主要目标量度，但通常可以通过选择自定义事件作为主要目标量度来实现预期结果。 例如，如果要优化某个量度（例如“每位访客的表单完成次数”），请选择与“表单完成次数”对应的自定义事件作为主要目标量度。 [!DNL Target]基于每次访问自动标准化转化量度，以解决流量分配不均衡的问题，因此无需使用计算量度来执行标准化。
+* 当[!DNL Adobe Analytics]是[!UICONTROL 自动分配]或[!UICONTROL 自动定位]的报告源时，应始终在[!DNL Analytics]中查看报告。
+* 在激活活动后，无法将报表源从[!DNL Analytics]更改为[!DNL Target]，反之亦然。
+* 不支持将计算量度作为主要目标量度，但通常可以通过选择自定义事件作为主要目标量度来实现预期结果。 例如，要优化诸如“每位访客的表单完成次数”之类的量度，请选择与“表单完成次数”对应的自定义事件作为主要目标量度。 [!DNL Target]基于每次访问自动标准化转化量度，以解决流量分配不均衡的问题，因此无需计算量度即可执行标准化。
 
 ### 自动分配 {#aa}
 
-* **训练频率**： [!UICONTROL 自动分配]模型继续像往常一样每小时训练一次。
-* **归因模型**： [!DNL Target]对使用A4T的[!UICONTROL 自动分配]活动使用[!DNL Adobe Analytics]默认归因模型。
-* **置信度**： [!UICONTROL 自动分配]活动使用的置信度公式与[!DNL Adobe Analytics] [!UICONTROL A4T]面板中默认显示的公式不同。 [如此处](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md)所述，[!UICONTROL 自动分配]使用比常规[!UICONTROL A/B测试]活动更保守的置信区间。 这些保守的置信水平可补偿对数据的重复评估（窥视）。 因此，与[!UICONTROL 自动分配]算法使用的置信区间相比，[!DNL Adobe Analytics]中的默认报表显示的置信区间更窄。 但是，您可以根据向哪个体验发送了更多独特访客，来确定哪个体验受到算法青睐。
-* **获胜者状态**：当前，[!DNL Analysis Workspace]中的[!UICONTROL A4T]面板中不存在[“还没有获胜者”和“获胜者”徽章](/help/main/c-activities/automated-traffic-allocation/determine-winner.md)。 如果在[!DNL Target]中查看了同一报告，则这些徽章也将不可用。 使用A4T的[!UICONTROL 自动分配]活动的[!DNL Target]报表中显示的入选者“星级”徽章应当被忽略。 此徽章反映的是常规置信度计算，而不是[!UICONTROL 自动分配]使用的计算。
++++ 训练频率
+
+[!UICONTROL 自动分配]模型继续像往常一样每小时训练一次。
+
++++
+
++++ 归因模型
+
+[!DNL Target]对使用A4T的[!UICONTROL 自动分配]活动使用[!DNL Adobe Analytics]默认归因模型。
+
++++
+
++++ 置信度
+
+[!UICONTROL 自动分配]活动使用的置信度公式与[!DNL Adobe Analytics] [!UICONTROL A4T]面板中默认显示的公式不同。 [如此处](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md)所述，[!UICONTROL 自动分配]使用比常规[!UICONTROL A/B测试]活动更保守的置信区间。 这些保守的置信水平可补偿对数据的重复评估（窥视）。 因此，[!DNL Adobe Analytics]中的默认报表显示的置信区间比[!UICONTROL 自动分配]算法使用的区间窄。 算法支持的体验仍然可以从接收更多独特访客的体验中确定。
+
++++
+
++++ 入选者状态
+
+当前，[!DNL Analysis Workspace]中的[!UICONTROL A4T]面板中不存在[“还没有入选者”和“入选者”徽章](/help/main/c-activities/automated-traffic-allocation/determine-winner.md)。 在[!DNL Target]中查看同一报告时，这些徽章也不可用。 使用A4T的[!UICONTROL 自动分配]活动的[!DNL Target]报表中显示的入选者“星级”徽章应当被忽略。 此徽章反映的是常规置信度计算，而不是[!UICONTROL 自动分配]使用的计算。
+
++++
 
 ### 自动锁定 {#at}
 
-* [!UICONTROL 自动定位]模型继续像往常一样每24小时训练一次。 但是，来自[!DNL Analytics]的转化事件数据将再延迟6到24小时。 此延迟意味着[!DNL Target]的流量分配将跟踪[!DNL Analytics]中记录的最新事件。 在活动最初激活后的前48小时内，此延迟具有最大的影响。 该活动的性能在五天后更密切地反映[!DNL Analytics]转化行为。
++++ 训练频率和数据延迟
 
-  考虑对大多数流量发生在活动生命周期前五天的短期活动使用[!UICONTROL 自动分配]，而不是[!UICONTROL 自动定位]。
+[!UICONTROL 自动定位]模型继续像往常一样每24小时训练一次。 但是，来自[!DNL Analytics]的转化事件数据将额外延迟6到24小时。 因此，[!DNL Target]的流量分配将跟踪[!DNL Analytics]中记录的最新事件。 在活动最初激活后的前48小时内，此延迟具有最大的影响。 经过五天后，该活动的性能会更密切地反映[!DNL Analytics]转化行为。
 
-* 使用[!DNL Analytics]作为[!UICONTROL 自动定位]活动的数据源时，会话在六小时后结束。 六小时后发生的转化不计算在内。
+考虑对大多数流量发生在活动前五天的短期活动使用[!UICONTROL 自动分配]而不是[!UICONTROL 自动定位]。
+
++++
+
++++ 会话时长
+
+当[!DNL Analytics]是[!UICONTROL 自动定位]活动的数据源时，会话在六小时后结束。 六小时后发生的转化不计算在内。
 
 有关详细信息，请参阅&#x200B;*Analytics工具指南*&#x200B;中的[归因模型和回顾窗口](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/attribution/models.html?lang=zh-Hans)。
 
-## 教程
++++
 
-尽管[!DNL Adobe Analytics] [!UICONTROL Analysis Workspace]提供了丰富的分析功能，但是仍需要对默认[!UICONTROL Analytics for Target]面板进行一些修改，才能正确解释[!UICONTROL 自动分配]和[!UICONTROL 自动定位]活动。 由于实验活动（手动A/B和[!UICONTROL 自动分配]）与个性化活动（[!UICONTROL 自动定位]）之间存在差异，因此需要做出这些修改。
+## 教程 {#tutorials}
 
-### 在[!DNL Analysis Workspace]中为[!UICONTROL 自动分配]活动设置A4T报表
+[!DNL Adobe Analytics] [!UICONTROL Analysis Workspace]提供了广泛的分析功能，但是需要对默认[!UICONTROL Analytics for Target]面板进行一些修改才能正确解释[!UICONTROL 自动分配]和[!UICONTROL 自动定位]活动。 由于试验活动（手动A/B和[!UICONTROL 自动分配]）与个性化活动（[!UICONTROL 自动定位]）之间存在差异，因此需要进行修改。 以下每个教程都介绍了用于分析[!DNL Analysis Workspace]中的活动的建议修改。
 
-本教程将指导您完成为分析[!DNL Analysis Workspace]中的[!UICONTROL 自动分配]活动而建议的修改。
-
-有关详细信息，请参阅&#x200B;*Adobe Target教程*&#x200B;中的[如何在Analysis Workspace中为自动分配活动设置A4T报表](https://experienceleague.adobe.com/docs/target-learn/tutorials/integrations/set-up-a4t-reports-in-analysis-workspace-for-auto-allocate-activities.html?lang=zh-Hans){target=_blank}。
-
-### 在[!DNL Analysis Workspace]中为[!UICONTROL 自动定位]活动设置A4T报表
-
-本教程将指导您完成为分析[!DNL Analysis Workspace]中的[!UICONTROL 自动定位]活动而建议的修改。
-
-有关详细信息，请参阅&#x200B;*Analysis Workspace教程*&#x200B;中的[如何在Adobe Target中为自动定位活动设置A4T报告](https://experienceleague.adobe.com/docs/target-learn/tutorials/integrations/set-up-a4t-reports-in-analysis-workspace-for-auto-target-activities.html?lang=zh-Hans){target=_blank}。
-
+| 活动类型 | 教程 |
+|---|---|
+| [!UICONTROL 自动分配] | [如何在Analysis Workspace中为自动分配活动设置A4T报告](https://experienceleague.adobe.com/docs/target-learn/tutorials/integrations/set-up-a4t-reports-in-analysis-workspace-for-auto-allocate-activities.html?lang=zh-Hans){target=_blank}（在&#x200B;*Adobe Target教程*&#x200B;中） |
+| [!UICONTROL Auto-Target（自动定位）] | [如何在Analysis Workspace中为自动定位活动设置A4T报告](https://experienceleague.adobe.com/docs/target-learn/tutorials/integrations/set-up-a4t-reports-in-analysis-workspace-for-auto-target-activities.html?lang=zh-Hans){target=_blank}（在&#x200B;*Adobe Target教程*&#x200B;中） |
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-a4t-at-aa.md}}

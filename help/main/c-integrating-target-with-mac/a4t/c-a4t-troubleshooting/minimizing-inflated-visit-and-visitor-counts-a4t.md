@@ -12,7 +12,7 @@ product_v2:
 feature_v2:
   - id: 891742a5-242d-5099-966a-ca76c17cd2d2
     internal-label: Analytics for Target (A4T)
-source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
 source-wordcount: '1366'
 ht-degree: 90%
@@ -49,8 +49,8 @@ Adobe 有一些客户遇到了 [!DNL Analytics] 中的部分数据比例较高�
 * **未对齐报表包 ID（实施）：**&#x200B;在活动设置期间指定的报表包与交付测试的页面上的报表包不匹配。 数据在 [!DNL Analytics] 服务器上无法达到协调一致，因此看上去像是部分数据。
 * **页面加载缓慢：**&#x200B;在页面顶部进行 [!DNL Target] 调用，而一般在页面底部进行 [!DNL Analytics] 调用。 如果页面加载缓慢，则访客在 [!DNL Target] 调用触发之后、但 [!DNL Analytics] 调用触发之前离开页面的可能性就会提高。 在连接速度一般较慢的移动网站上，页面加载缓慢特别容易产生问题。
 * **页面错误：**&#x200B;如果存在JavaScript错误或每个接触点未触发的其他情况（Experience Cloud ID服务、Target和Analytics），则产生部分数据。
-* **[!DNL Target] 活动中的重定向产品建议：**&#x200B;对于使用 A4T 的活动中的重定向产品建议，您的实施必须满足某些最低要求。 此外，您还必须了解一些重要信息。 有关更多信息，请参阅[重定向产品建议 - A4T 常见问题解答](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md#section_FA9384C2AA9D41EDBCE263FFFD1D9B58)。
-* **旧版库：**&#x200B;在过去的一年中，Adobe 对 JavaScript 库（[!DNL appMeasurement.js]、`at.js` 和 `visitorAPI.js`）作出了若干改进以确保尽可能高效地发送数据。 要详细了解实施要求，请参阅[在实施之前](/help/main/c-integrating-target-with-mac/a4t/before-implement.md#concept_046BC89C03044417A30B63CE34C22543)。
+* **[!DNL Target] 活动中的重定向产品建议：**&#x200B;对于使用 A4T 的活动中的重定向产品建议，您的实施必须满足某些最低要求。 此外，您还必须了解一些重要信息。 有关更多信息，请参阅[重定向产品建议 - A4T 常见问题解答](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md#a4t-faq-redirect-offers)。
+* **旧版库：**&#x200B;在过去的一年中，Adobe 对 JavaScript 库（[!DNL appMeasurement.js]、`at.js` 和 `visitorAPI.js`）作出了若干改进以确保尽可能高效地发送数据。 要详细了解实施要求，请参阅[在实施之前](/help/main/c-integrating-target-with-mac/a4t/before-implement.md#before-implement-a4t)。
 
 ## 减少部分数据的最佳实践是什么？ {#section_065C38501527451C8058278054A1818D}
 

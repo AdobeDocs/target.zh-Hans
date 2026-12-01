@@ -23,18 +23,24 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: e40476928a33591d0812ff466314bc714cfe131b
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '743'
+source-wordcount: '771'
 ht-degree: 0%
 ---
 # 开始使用[!DNL Adobe Target] MCP服务器 {#target-mcp-get-started}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何将[!DNL Adobe Target] MCP服务器连接到AI助手、验证连接以及解决常见连接问题。
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
 >[!DNL Adobe Target] MCP服务器可用于&#x200B;**公共Beta**&#x200B;中的所有客户。 当前在&#x200B;**Claude Web**、**Claude Desktop**、**Claude Code**、**Cursor**&#x200B;和&#x200B;**ChatGPT**&#x200B;中支持它。
 
-此页面将指导您完成将[!DNL Adobe Target] MCP服务器连接到AI助手并验证设置所需的一切。
+将[!DNL Adobe Target] MCP服务器连接到AI助手可使[!DNL Target]工具在该助手中可用，以便通过提示来检查和管理活动、受众和选件。
 
 >[!IMPORTANT]
 >
@@ -46,31 +52,33 @@ ht-degree: 0%
 
 ## 先决条件 {#mcp-prerequisites}
 
-在将[!DNL Adobe Target] MCP服务器连接到MCP客户端之前，请确保：
+在[!DNL Adobe Target] MCP服务器连接到MCP客户端之前，必须满足以下条件：
 
-* 您拥有一个Adobe Experience Platform组织的有效[!DNL Adobe Target]许可证（Adobe Experience Cloud订阅）。
-* 您有一个受支持的MCP兼容应用程序（当前为Claude Web 、 Claude Desktop 、 Claude Code 、 Cursor或ChatGPT ）。
-* 您在Adobe Admin Console中配置了[!DNL Adobe Target]权限。 所需的角色取决于您要执行的操作：
+* Adobe Experience Platform组织的有效[!DNL Adobe Target]许可证（Adobe Experience Cloud订阅）。
+* 支持MCP兼容的应用程序（当前为Claude Web 、 Claude Desktop 、 Claude Code 、 Cursor或ChatGPT ）。
+* 在Adobe Admin Console中配置了[!DNL Adobe Target]权限。 所需的角色取决于要执行的操作：
   * **观察者**&#x200B;角色或更高版本：访问所有只读工具（检查、报告、审核）
-  * **编辑者**&#x200B;角色或更高版本：访问读取工具以及写入工具（创建、更新）
+  * **编辑者**&#x200B;角色或更高版本：访问读取工具和写入工具（创建、更新）
   * **审批者**&#x200B;角色：访问所有工具，包括激活和停用
 
 ## 连接[!DNL Adobe Target] MCP服务器 {#mcp-connect}
 
+每个MCP客户端都使用相同的URL注册服务器，第一次使用工具即完成身份验证。
+
 >[!NOTE]
 >
->[!DNL Adobe Target] MCP服务器使用OAuth 2.0进行身份验证。 首次使用Target MCP工具时，您会被重定向到Adobe Experience Cloud以登录、选择您的组织并授予所请求的权限。 不需要静态凭据。
+>[!DNL Adobe Target] MCP服务器使用OAuth 2.0进行身份验证。 首次使用[!DNL Target] MCP工具时，浏览器将重定向到Adobe Experience Cloud以登录、选择组织并授予所请求的权限。 不需要静态凭据。
 
 **从Claude Desktop或Claude Web连接：**
 
-1. 打开MCP客户端设置并添加新的MCP服务器。
+1. 打开MCP客户端的设置并添加MCP服务器。
 1. 输入服务器URL： `https://targetmcp.adobe.io/mcp`
-1. 出现提示时，请使用您的Adobe Experience Cloud凭据完成Adobe IMS OAuth登录。
-1. 一旦通过身份验证，所有工具即可立即使用。 尝试“列出所有活动的Target活动”以验证连接。
+1. 出现提示时，使用Adobe Experience Cloud凭据完成Adobe IMS OAuth登录。
+1. 验证后，所有工具均可用。 要验证连接，请尝试提示“列出所有活动的Target活动”。
 
 **从克劳德代码连接：**
 
-将以下代码添加到您的克劳德代码MCP配置中：
+将以下内容添加到Claude代码的MCP配置中：
 
 ```json
 {
@@ -82,29 +90,25 @@ ht-degree: 0%
 }
 ```
 
-在首次使用出现提示时，完成OAuth浏览器流程。
+在首次使用时，在出现提示时完成OAuth浏览器流程。
 
 **从游标连接：**
 
-1. 打开&#x200B;**Cursor**&#x200B;并导航到&#x200B;**设置** → **MCP** → **添加新全局MCP服务器**。
+1. 打开&#x200B;**Cursor**&#x200B;并导航到&#x200B;**设置** > **MCP** > **添加新的全局MCP服务器**。
 1. 添加以下配置：
 
-```json
-{
-  "mcpServers": {
-    "target": {
-      "type": "streamable-http",
-      "url": "https://targetmcp.adobe.io/mcp"
-    }
-  }
-}
-```
+   ```json
+   {
+     "mcpServers": {
+       "target": {
+         "type": "streamable-http",
+         "url": "https://targetmcp.adobe.io/mcp"
+       }
+     }
+   }
+   ```
 
-1. 保存配置。 [!DNL Target] MCP服务器将显示在可用的MCP服务器中。
-
->[!TIP]
->
->如果显示了来自错误组织的活动或数据，请完全注销Adobe Experience Cloud，重新连接MCP服务器，并在重新身份验证期间仔细选择正确的组织。
+1. 保存配置。 然后，[!DNL Target] MCP服务器出现在可用的MCP服务器中。
 
 ## 故障排除 {#mcp-troubleshooting}
 
@@ -113,7 +117,7 @@ ht-degree: 0%
 1. 完全注销Adobe Experience Cloud。
 1. 清除adobe.com域的浏览器Cookie。
 1. 重试身份验证流程。
-1. 确保在出现提示时选择正确的组织。
+1. 出现提示时，Select是正确的组织。
 +++
 
 +++出现来自错误组织的活动或数据
@@ -125,8 +129,8 @@ ht-degree: 0%
 
 +++工具返回错误消息
 
-1. 验证您是否在[!DNL Adobe Target]中拥有您尝试的操作所需的角色（请参阅[先决条件](#mcp-prerequisites)）。 只读工具需要Observer或更高版本；写入工具需要Editor或更高版本；激活和停用需要审批者。
-1. 检查引用的资源（活动、选件、受众）是否存在于您的组织中。
+1. 验证用户是否具有操作所需的[!DNL Adobe Target]角色（请参阅[先决条件](#mcp-prerequisites)）。 只读工具需要Observer或更高版本，写入工具需要Editor或更高版本，激活和停用需要审批者。
+1. 检查组织中是否存在引用的资源（活动、选件、受众）。
 1. 确认活动ID和其他标识符正确无误。
 +++
 
@@ -134,22 +138,22 @@ ht-degree: 0%
 
 1. 验证互联网连接。
 1. 检查在客户端配置中是否正确输入了MCP服务器URL。
-1. 请尝试在MCP客户端设置中删除并重新添加服务器。
+1. 删除服务器，然后在MCP客户端设置中再次添加该服务器。
 +++
 
 ## 安全性和权限 {#mcp-security}
 
-[!DNL Adobe Target] MCP服务器只能访问您的Adobe用户帐户有权查看或修改的数据。 所有操作都尊重您的[!DNL Target]角色分配和工作区权限。
+[!DNL Adobe Target] MCP服务器只能访问Adobe用户帐户有权查看或修改的数据。 所有操作都遵循该用户的[!DNL Target]角色分配和工作区权限。
 
 服务器请求以下OAuth作用域：
 
-* `AdobeID` — 基本Adobe标识
-* `openid` — OpenID Connect身份验证
-* `additional_info.projectedProductContext` — 租户发现
-* `read_organizations` — 组织级别的操作
-* `additional_info.roles` — 基于角色的访问控制
+* `AdobeID`：基本Adobe标识
+* `openid`： OpenID Connect身份验证
+* `additional_info.projectedProductContext`：租户发现
+* `read_organizations`：组织级别的操作
+* `additional_info.roles`：基于角色的访问控制
 
-OAuth令牌会在每个请求中根据Adobe IMS进行验证，不会由MCP服务器永久存储，并且所有通信都使用HTTPS。
+OAuth令牌将在每个请求中根据Adobe IMS进行验证，并且不会由MCP服务器永久存储。 所有通信都使用HTTPS。
 
 ## 相关资源 {#mcp-get-started-related}
 

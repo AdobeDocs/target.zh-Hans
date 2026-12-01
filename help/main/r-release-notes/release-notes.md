@@ -29,113 +29,95 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b608d181c660201f2c373ec8a1ac6e95be1be96c
+source-git-commit: dea59f06248d922b1b38be8dda89b985d8d05f13
 workflow-type: tm+mt
-source-wordcount: '703'
-ht-degree: 39%
+source-wordcount: '673'
+ht-degree: 24%
 ---
 # [!DNL Target]发行说明（当前版本）
 
 浏览[!DNL Adobe Target]中的最新功能、增强功能和修复。 这些发行说明还涵盖了[!DNL Target] API、SDK、[!DNL Adobe Experience Platform Web SDK]、at.js和其他平台组件（如果适用）的更新。
 
-（括号中的问题编号供 [!DNL Adobe] 内部使用。）
+问题编号（如TGT-12345）供[!DNL Adobe]内部使用。
 
 ## [!DNL Target Standard/Premium] 26.11.1（2026年11月12日）
 
-**[!UICONTROL 活动]**
-
-+++查看详细信息
-
-* **[!DNL Coworker]个入口点已添加到活动列表**。 如果您的组织有权访问[!DNL Coworker]，则[!UICONTROL 活动]列表现在包含每个活动的&#x200B;**[!UICONTROL 查看我的实时测试]**&#x200B;按钮和&#x200B;**[!UICONTROL 咨询同事]**&#x200B;菜单。 使用这些按钮可让[!DNL Coworker]查看您的实时活动或回答有关特定活动的问题。 (TGT-56536)
-  [了解详情](../c-activities/activities.md#coworker)
-+++
-
+<table>
+<thead>
+<tr>
+<th><strong>已添加到活动列表的同事入口点</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<!-- Image placeholder: add a screenshot or GIF of the Coworker entry points in the Activities list here, for example <p><img src="assets/do-not-localize/coworker-entry-points.gif"></p> -->
+<p>如果您的组织有权访问[!DNL Coworker]，则<strong>活动</strong>列表现在包含每个活动的<strong>查看我的实时测试</strong>按钮和<strong>咨询同事</strong>菜单。 使用这些按钮可让[!DNL Coworker]查看您的实时活动或回答有关特定活动的问题。</p>
+<p>有关详细信息，请参阅<a href="../c-activities/activities.md#coworker">活动列表</a>。</p>
+<p>问题参考：TGT-56536</p>
+</td>
+</tr>
+</tbody>
+</table>
 
 ## [!DNL Target Standard/Premium] 26.10.2（2026年10月15日）
 
-**[!UICONTROL 活动]**
+<table>
+<thead>
+<tr>
+<th><strong>Adobe Target中增加了Safari支持</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<!-- Image placeholder: add a screenshot or GIF of the Safari overlay in the VEC here, for example <p><img src="assets/do-not-localize/safari-support.gif"></p> -->
+<p>[!DNL Target] [!DNL Safari]浏览器现在支持。 请注意，[!DNL Safari]不支持可视化体验编辑器和[!DNL Enhanced Experience Composer]。 因此，[!DNL VEC]中现在会显示一个叠加，以通知用户必须切换到[!DNL Chrome]才能使用编辑器。</p>
+<p>有关详细信息，请参阅<a href="../c-experiences/c-visual-experience-composer/visual-experience-composer.md#browser-requirements">浏览器要求</a>。</p>
+<p>问题参考：TGT-55853</p>
+</td>
+</tr>
+</tbody>
+</table>
 
-+++查看详细信息
-
-* **活动概述**&#x200B;中显示的目标设置不正确。 修复了活动的&#x200B;**[!UICONTROL 概述]**&#x200B;页面中显示的目标设置不正确的问题。 例如，`https://`已添加到页面URL，并且未显示&#x200B;**[!UICONTROL URL包含]**&#x200B;条件，即使实际目标配置正确也是如此。 (TGT-56326)
-
-+++
-
-**[!UICONTROL 推荐]**
-
-+++查看详细信息
-
-* **在实时活动中更新促销活动后显示的备用推荐**。 修复了在实时[!DNL Recommendations]活动中编辑促销活动导致[!DNL Target]创建新促销和推荐单位的问题，即使其定义未发生任何更改也是如此。 (TGT-56369)
-
-+++
-
-**[!UICONTROL 报表]**
-
-+++查看详细信息
-
-* **报告预设在两周后删除**。 修复了用户在大约两周后为活动保存的报表预设会自动删除的问题。 (TGT-56374)
-
-+++
-
-**[!UICONTROL 可视化体验编辑器] (VEC)**
-
-+++查看详细信息
-
-* **Safari支持已添加到[!DNL Adobe Target]**。 [!DNL Safari]浏览器现在支持[!DNL Target]。 请注意，[!DNL Safari]不支持可视化体验编辑器和[!DNL Enhanced Experience Composer]。 因此，[!DNL VEC]中现在会显示一个叠加，以通知用户必须切换到[!DNL Chrome]才能使用编辑器。 (TGT-55853)
-  [了解详情](../c-experiences/c-visual-experience-composer/visual-experience-composer.md#browser-requirements)
-+++
-
+| 面积 | 更改 | 问题 |
+|---|---|---|
+| [!UICONTROL 活动] | **活动概述中显示的目标设置不正确**<br>&#x200B;修复了活动的&#x200B;**[!UICONTROL 概述]**&#x200B;页面中显示的目标设置不正确的问题。 例如，`https://`已添加到页面URL，并且未显示&#x200B;**[!UICONTROL URL包含]**&#x200B;条件，即使实际目标配置正确也是如此。 | TGT-56326 |
+| [!UICONTROL 推荐] | **在实时活动中更新促销后显示的备用推荐**<br>&#x200B;修复了在实时[!DNL Recommendations]活动中编辑促销导致[!DNL Target]创建新促销和推荐单位的问题，即使其定义未发生任何更改也是如此。 | TGT-56369 |
+| [!UICONTROL 报表] | **两周后删除报表预设**<br>&#x200B;修复了用户为活动保存的报表预设在大约两周后自动删除的问题。 | TGT-56374 |
 
 ## [!DNL Target Standard/Premium] 26.10.1（2026年10月13日）
 
-**[!UICONTROL 目标分析]**
-
-+++查看详细信息
-
-* **A4T报告失败，出现“出现错误”错误**。 修复了使用新添加的报表包的[!DNL A4T]活动在[!DNL Target]报表中显示“出现错误”而不是结果的问题。 单击Analytics中的&#x200B;**[!UICONTROL 查看]**&#x200B;也会显示“不兼容的报表包”消息，其中缺少[!DNL Analytics for Target]分类信息。 (TGT-56389)
-
-+++
-
-**[!UICONTROL 可视化体验编辑器] (VEC)**
-
-+++查看详细信息
-
-* 显示&#x200B;**原始HTML，而不是通过mbox**&#x200B;交付的[!DNL Experience Fragments]的选件名称。 修复了通过mbox传递[!DNL Experience Fragment]时，**[!UICONTROL 修改]**&#x200B;面板显示原始HTML/代码而不是选件名称的问题。 (TGT-56241)
-
-+++
+| 面积 | 更改 | 问题 |
+|---|---|---|
+| [!UICONTROL 目标分析] | **A4T报告失败并出现“出现错误”错误**<br>&#x200B;修复了使用新添加的报告包的[!DNL A4T]活动在[!DNL Target]报告中显示“出现错误”而不是结果的问题。 单击Analytics中的&#x200B;**[!UICONTROL 查看]**&#x200B;也会显示“不兼容的报表包”消息，其中缺少[!DNL Analytics for Target]分类信息。 | TGT-56389 |
+| [!UICONTROL 可视化体验编辑器] (VEC) | **显示原始HTML而不是通过mbox交付的[!DNL Experience Fragments]的选件名称**<br>&#x200B;修复了通过mbox交付[!DNL Experience Fragment]时，**[!UICONTROL 修改]**&#x200B;面板显示原始HTML/代码而不是选件名称的问题。 | TGT-56241 |
 
 ## 您需要了解的时间性更新 {#time-sensitive}
 
-[!BADGE 重要]{type=Informative}
-
-对于与[!DNL Adobe Target]和您的实施相关的时效性更新，[!DNL Adobe]通过[!UICONTROL Experience League]提供详细的发行说明和文档。 以下是一些与您的实施相关的关键功能亮点：
+>[!IMPORTANT]
+>
+>对于与[!DNL Adobe Target]和您的实施相关的时效性更新，[!DNL Adobe]通过[!UICONTROL Experience League]提供详细的发行说明和文档。 查看与您的实施相关的以下主要亮点。
 
 ### [!DNL Target] UI版本切换弃用
 
 有关详细信息，请参阅[[!DNL Target] UI更新常见问题解答](/help/main/c-intro/updated-ui-faq.md)。
 
-## 其他发行说明和版本详细信息
+## 其他资源
 
 | 资源 | 详细信息 |
-|--- |--- |
+|---|---|
 | [发行说明：Adobe Target Platform Experience Web SDK](https://experienceleague.adobe.com/docs/experience-platform/edge/release-notes.html?lang=zh-Hans) | 有关 Platform Web SDK 各个版本中的更改的详细信息。 |
 | [at.js 版本详细信息](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html){target=_blank} | 有关 [!DNL Adobe Target] at.js JavaScript 库每个版本中的更改的详细信息。 |
-
-## 文档更改、以往的发行说明和 Experience Cloud 发行说明
-
-除了针对每个发行的说明外，以下资源还提供更多其他信息：
-
-| 资源 | 详细信息 |
-|--- |--- |
-| [文档更改](/help/main/r-release-notes/doc-change.md) | 查看这些发行说明中未包括的关于本指南的更新的详细信息。 |
-| [以前版本的发行说明](/help/main/r-release-notes/release-notes-for-previous-releases.md)。 | 查看与以前版本的 Target Standard 和 Target Premium 中的新增功能和增强功能相关的信息。 |
-| [Adobe Experience Cloud发行说明](https://experienceleague.adobe.com/docs/release-notes/experience-cloud/current.html?lang=zh-Hans){target=_blank} | 查看 Adobe Experience Cloud 解决方案的最新发行说明。 |
+| [文档更改](/help/main/r-release-notes/doc-change.md) | 这些发行说明中未包含有关本指南更新的详细信息。 |
+| [以前版本的发行说明](/help/main/r-release-notes/release-notes-for-previous-releases.md) | 有关Target Standard和Target Premium早期版本中的新增功能和增强功能的信息。 |
+| [Adobe Experience Cloud发行说明](https://experienceleague.adobe.com/docs/release-notes/experience-cloud/current.html?lang=zh-Hans){target=_blank} | Adobe Experience Cloud解决方案的最新发行说明。 |
 
 ## 预发行信息 {#section_5D588F0415A2435B851A4D0113ACA3A0}
 
-您可以通过以下资源了解下一个 Target 版本即将包含的功能。
+您可以通过以下资源了解下一个[!DNL Target]版本即将包含的功能。
 
 | 资源 | 详细信息 |
-|--- |--- |
+|---|---|
 | [Adobe 优先产品更新](https://www.adobe.com/cn/subscription/priority-product-update.html){target=_blank} | 提前收到有关 [!DNL Target] 和其他 [!DNL Adobe Experience Cloud] 解决方案的即将发行产品增强功能的通知。 |
-| [Target 发行说明 - 预发行版本](/help/main/r-release-notes/target-release-notes.md){target=_blank} | 有关当月的 Target 版本的信息，包括预发行信息。 |
+| [Target 发行说明 - 预发行版本](/help/main/r-release-notes/target-release-notes.md){target=_blank} | 有关当月[!DNL Target]版本的信息，包括预发行信息。 |

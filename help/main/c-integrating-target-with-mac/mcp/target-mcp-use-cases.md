@@ -5,7 +5,6 @@ title: Adobe Target MCP服务器 — 用例和演练
 description: 探索Adobe Target MCP服务器的常见用例和分步提示演练。
 feature: Integrations
 topic: Experimentation, Personalization, Artificial Intelligence
-badge: label="Beta" type="Informative"
 role: User, Developer
 level: Beginner, Intermediate
 product_v2:
@@ -24,9 +23,9 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: e40476928a33591d0812ff466314bc714cfe131b
 workflow-type: tm+mt
-source-wordcount: '896'
+source-wordcount: '895'
 ht-degree: 0%
 ---
 # [!DNL Adobe Target] MCP服务器 — 用例和演练 {#target-mcp-use-cases}
@@ -144,3 +143,5 @@ AI助手使用`update_activity_schedule`工具将新的开始日期和结束日�
 * [MCP服务器工具参考](target-mcp-tools-reference.md)
 * [模型上下文协议文档](https://modelcontextprotocol.io/introduction){target="_blank"}
 * [[!DNL Adobe Target]管理员API引用](https://developers.adobe.com/target/administer/admin-api/){target="_blank"}
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-mcp-target-mcp-use-cases.md}}

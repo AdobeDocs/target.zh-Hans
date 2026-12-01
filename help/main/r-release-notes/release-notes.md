@@ -29,23 +29,23 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 32d9f9b0ebb37f558bce5ea327eba5c7388cfd20
+source-git-commit: dea59f06248d922b1b38be8dda89b985d8d05f13
 workflow-type: tm+mt
-source-wordcount: '689'
+source-wordcount: '673'
 ht-degree: 24%
 ---
 # [!DNL Target]发行说明（当前版本）
 
 浏览[!DNL Adobe Target]中的最新功能、增强功能和修复。 这些发行说明还涵盖了[!DNL Target] API、SDK、[!DNL Adobe Experience Platform Web SDK]、at.js和其他平台组件（如果适用）的更新。
 
-[!BADGE 新]{type=Positive}标记了新功能或增强功能。 问题编号（如TGT-12345）供[!DNL Adobe]内部使用。
+问题编号（如TGT-12345）供[!DNL Adobe]内部使用。
 
 ## [!DNL Target Standard/Premium] 26.11.1（2026年11月12日）
 
 <table>
 <thead>
 <tr>
-<th>[!BADGE New]{type=Positive} <strong>辅助进程入口点已添加到活动列表</strong><br/></th>
+<th><strong>已添加到活动列表的同事入口点</strong><br/></th>
 </tr>
 </thead>
 <tbody>
@@ -65,7 +65,7 @@ ht-degree: 24%
 <table>
 <thead>
 <tr>
-<th>已向Adobe Target</strong><br/>添加[!BADGE New]{type=Positive} <strong>Safari支持</th>
+<th><strong>Adobe Target中增加了Safari支持</strong><br/></th>
 </tr>
 </thead>
 <tbody>
@@ -80,7 +80,7 @@ ht-degree: 24%
 </tbody>
 </table>
 
-| 面积 | 修复了“未定义”错误地 | 问题 |
+| 面积 | 更改 | 问题 |
 |---|---|---|
 | [!UICONTROL 活动] | **活动概述中显示的目标设置不正确**<br>&#x200B;修复了活动的&#x200B;**[!UICONTROL 概述]**&#x200B;页面中显示的目标设置不正确的问题。 例如，`https://`已添加到页面URL，并且未显示&#x200B;**[!UICONTROL URL包含]**&#x200B;条件，即使实际目标配置正确也是如此。 | TGT-56326 |
 | [!UICONTROL 推荐] | **在实时活动中更新促销后显示的备用推荐**<br>&#x200B;修复了在实时[!DNL Recommendations]活动中编辑促销导致[!DNL Target]创建新促销和推荐单位的问题，即使其定义未发生任何更改也是如此。 | TGT-56369 |
@@ -88,7 +88,7 @@ ht-degree: 24%
 
 ## [!DNL Target Standard/Premium] 26.10.1（2026年10月13日）
 
-| 面积 | 修复了“未定义”错误地 | 问题 |
+| 面积 | 更改 | 问题 |
 |---|---|---|
 | [!UICONTROL 目标分析] | **A4T报告失败并出现“出现错误”错误**<br>&#x200B;修复了使用新添加的报告包的[!DNL A4T]活动在[!DNL Target]报告中显示“出现错误”而不是结果的问题。 单击Analytics中的&#x200B;**[!UICONTROL 查看]**&#x200B;也会显示“不兼容的报表包”消息，其中缺少[!DNL Analytics for Target]分类信息。 | TGT-56389 |
 | [!UICONTROL 可视化体验编辑器] (VEC) | **显示原始HTML而不是通过mbox交付的[!DNL Experience Fragments]的选件名称**<br>&#x200B;修复了通过mbox交付[!DNL Experience Fragment]时，**[!UICONTROL 修改]**&#x200B;面板显示原始HTML/代码而不是选件名称的问题。 | TGT-56241 |

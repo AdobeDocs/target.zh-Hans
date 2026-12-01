@@ -73,9 +73,9 @@ topic_v2:
     internal-label: Privacy
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 32d9f9b0ebb37f558bce5ea327eba5c7388cfd20
+source-git-commit: dea59f06248d922b1b38be8dda89b985d8d05f13
 workflow-type: tm+mt
-source-wordcount: '6542'
+source-wordcount: '6530'
 ht-degree: 4%
 ---
 # 以前版本的发行说明
@@ -94,12 +94,10 @@ ht-degree: 4%
 
 ## [!DNL Target Standard/Premium] 26.9.8（2026年9月30日）
 
-### 功能
-
 <table>
 <thead>
 <tr>
-<th>[!BADGE New]{type=Positive} <strong>样本量计算器</strong><br/></th>
+<th><strong>样本量计算器</strong><br/></th>
 </tr>
 </thead>
 <tbody>
@@ -116,7 +114,7 @@ ht-degree: 4%
 <table>
 <thead>
 <tr>
-<th>[!BADGE New]{type=Positive} <strong>AI Insights</strong><br/></th>
+<th><strong>AI Insights</strong><br/></th>
 </tr>
 </thead>
 <tbody>
@@ -130,7 +128,6 @@ ht-degree: 4%
 </tbody>
 </table>
 
-### 改进功能
 
 | 面积 | 更改 | 问题 |
 |---|---|---|
@@ -152,12 +149,10 @@ ht-degree: 4%
 
 ## [!DNL Target Standard/Premium] 26.9.5（2026年9月21日）
 
-### 功能
-
 <table>
 <thead>
 <tr>
-<th>[!BADGE New]{type=Positive} <strong>内容预隐藏</strong><br/></th>
+<th>[！BADGE New]{type=Positive} <strong>内容预隐藏</strong><br/></th>
 </tr>
 </thead>
 <tbody>
@@ -170,8 +165,6 @@ ht-degree: 4%
 </tr>
 </tbody>
 </table>
-
-### 改进功能
 
 | 面积 | 更改 | 问题 |
 |---|---|---|
@@ -187,7 +180,7 @@ ht-degree: 4%
 
 | 面积 | 更改 | 问题 |
 |---|---|---|
-| [!UICONTROL 报表] | 对于使用&#x200B;**[!UICONTROL 最大访问转化率]**&#x200B;优化目标的[!DNL A4T Auto-Target]个活动，在某些[!DNL A4T Auto-Target]个报表中缺少&#x200B;**提升度和[!UICONTROL 置信度]值**<br>，默认的&#x200B;**[!UICONTROL 我的主要量度]**&#x200B;报表量度未正确解析，将&#x200B;**[!UICONTROL 提升度]**&#x200B;和&#x200B;**[!UICONTROL 置信度]**&#x200B;留空。 | TGT-56137 |
+| [!UICONTROL 报表] | 对于使用&#x200B;**[!UICONTROL 最大访问转化率]**&#x200B;优化目标的[!DNL A4T Auto-Target]个活动，在某些[!DNL A4T Auto-Target]个报表中缺少&#x200B;**提升度]和[!UICONTROL 置信度]值**<br>，默认的&#x200B;**[!UICONTROL 我的主要量度]**&#x200B;报表量度未正确解析，将&#x200B;**[!UICONTROL 提升度]**&#x200B;和&#x200B;**[!UICONTROL 置信度]**&#x200B;留空。[!UICONTROL  | TGT-56137 |
 | [!UICONTROL 目标分析] | **[!UICONTROL 对于没有[!DNL Analytics]访问权限的实时活动，报告Source]字段现在为只读**<br>&#x200B;以前，当实时活动的所有者无权访问[!DNL Adobe Analytics]时，**[!UICONTROL 报告Source]**&#x200B;字段及其相关字段保持可编辑状态。 | TGT-56089 |
 
 ## [!DNL Target Standard/Premium] 26.9.2（2026年9月8日）
@@ -207,7 +200,7 @@ ht-degree: 4%
 <table>
 <thead>
 <tr>
-<th>[!BADGE New]{type=Positive} <strong>[!DNL Adobe Target] MCP服务器 — 推荐工具（公共Beta）</strong><br/></th>
+<th>[！BADGE New]{type=Positive} <strong>[!DNL Adobe Target] MCP服务器 — 推荐工具（公共Beta）</strong><br/></th>
 </tr>
 </thead>
 <tbody>
@@ -342,10 +335,10 @@ ht-degree: 4%
 |---|---|---|
 | 活动 | **[!UICONTROL 活动概述]**<br>上的活动URL不完整修复了[!UICONTROL 活动概述]未显示活动的完整URL的问题。 | TGT-54029 |
 | 活动 | **活动报表中的未本地化日期格式**<br>&#x200B;修复了从&#x200B;**[!UICONTROL 预设日期范围]**&#x200B;下拉列表中选择&#x200B;**最近X天**&#x200B;选项时，**[!UICONTROL 报表]**&#x200B;选项卡上的日期格式未本地化的问题。 | TGT-51637 |
-| 活动 | **无法在[!UICONTROL 位置]**<br>保存包含某些GB18030字符的基于表单的活动&#x200B;**[!UICONTROL &#x200B;位置&#x200B;]**&#x200B;字段包含特定GB18030字符时，无法保存基于表单的活动。 | TGT-46980 |
+| 活动 | **无法在[!UICONTROL 位置]**<br>保存包含某些GB18030字符的基于表单的活动**[!UICONTROL &#x200B;位置&#x200B;]**字段包含特定GB18030字符时，无法保存基于表单的活动。 | TGT-46980 |
 | [!UICONTROL 受众] | 创建简体和繁体中文受众流中的&#x200B;**未本地化的日历**<br>&#x200B;修复了在创建受众流中，**[!UICONTROL 时间范围]**&#x200B;属性的&#x200B;**[!UICONTROL 开始]**&#x200B;和&#x200B;**[!UICONTROL 结束]**&#x200B;字段中的日历未以简体中文(CHS)和繁体中文(CHT)区域设置进行本地化的问题。 | TGT-50619 |
 | [!UICONTROL 可视化体验编辑器] (VEC) | **已更新活动生成器中的未本地化工具提示**<br>&#x200B;修复了在已更新的[!UICONTROL 可视化体验编辑器]活动生成器中&#x200B;**[!UICONTROL 细化]**&#x200B;和&#x200B;**[!UICONTROL 内容]**&#x200B;信息工具提示未本地化的本地化问题。 | TGT-53721 |
-| [!UICONTROL 可视化体验编辑器] (VEC) | **未本地化的[!UICONTROL 体验受众中的[!UICONTROL 所有访客]]**<br>修复了左边栏中&#x200B;**[!UICONTROL &#x200B;体验受众&#x200B;]**&#x200B;的&#x200B;**[!UICONTROL &#x200B;所有访客&#x200B;]**&#x200B;字符串未在[!UICONTROL 可视化体验编辑器]中进行本地化的问题。 | TGT-50086 |
+| [!UICONTROL 可视化体验编辑器] (VEC) | **未本地化的[!UICONTROL 体验受众中的[!UICONTROL 所有访客]]**<br>修复了左边栏中**[!UICONTROL &#x200B;体验受众&#x200B;]**的**[!UICONTROL &#x200B;所有访客&#x200B;]**字符串未在[!UICONTROL 可视化体验编辑器]中进行本地化的问题。 | TGT-50086 |
 | [!UICONTROL 报表] | **在[!UICONTROL 创建预设]窗口中未本地化的日期格式**<br>&#x200B;修复了&#x200B;**[!UICONTROL 创建预设]**&#x200B;窗口的&#x200B;**[!UICONTROL 日期范围]**&#x200B;字段中的日期格式未本地化的问题。 | TGT-49239 |
 | 本地化 | **GB18030字符在多个区域显示**<br>&#x200B;修复了以下问题：**[!UICONTROL 受众]** UI、**[!UICONTROL 管理]** > **[!UICONTROL 属性]**、移动视区配置和吐司通知中某些专用使用区域字符错误地显示为字母。 | TGT-49622、TGT-49623、TGT-49624和TGT-49625 |
 
@@ -354,12 +347,12 @@ ht-degree: 4%
 | 面积 | 更改 | 问题 |
 |---|---|---|
 | 管理 | **允许的URL的Regex验证**<br>&#x200B;修复了在&#x200B;**[!UICONTROL 允许的URL]**&#x200B;字段中输入无效正则表达式而没有正确验证的问题。 | TGT-55095 |
-| 受众 | [!UICONTROL 编辑受众]对话框&#x200B;**<br>中的&#x200B;**&#x200B;按钮修复了&#x200B;**&#x200B;[!UICONTROL 编辑受众]**&#x200B;对话框中的按钮不再正确呈现的问题。 | TGT-54638 |
+| 受众 | [!UICONTROL 编辑受众]对话框&#x200B;**<br>中的**&#x200B;按钮修复了&#x200B;**[!UICONTROL 编辑受众]**&#x200B;对话框中的按钮不再正确呈现的问题。 | TGT-54638 |
 
 <table>
 <thead>
 <tr>
-<th>[!BADGE New]{type=Positive} <strong>[!DNL Adobe Target] MCP服务器（公共Beta）</strong><br/></th>
+<th>[！BADGE New]{type=Positive} <strong>[!DNL Adobe Target] MCP服务器（公共Beta）</strong><br/></th>
 </tr>
 </thead>
 <tbody>
@@ -439,9 +432,9 @@ ht-degree: 4%
 | 活动 | **[!UICONTROL 自动个性化]活动**<br>&#x200B;修复了阻止用户可靠地创建、编辑或管理自动个性化活动的界面和活动加载问题，这些问题会阻止活动设置并延迟个性化用例。 | TGT-54421 |
 | 受众 | **从活动创建受众时显示的受众名称和描述**<br>&#x200B;修复了在活动流中创建或编辑受众时，受众&#x200B;**[!UICONTROL 名称]**&#x200B;和&#x200B;**[!UICONTROL 描述]**&#x200B;字段与直接在&#x200B;**[!UICONTROL 受众]**&#x200B;下创建受众相比不够清晰的问题。 | TGT-54837 |
 | 分析 | **[!UICONTROL 实时活动]计入分析**<br>&#x200B;修复了以下问题：分析仪表板上的&#x200B;**[!UICONTROL 实时活动]**&#x200B;指标所报告的总活动数可能高于&#x200B;**[!UICONTROL 所有活动]**&#x200B;中显示为实时的活动数。 | TGT-54788 |
-| 推荐 | [!UICONTROL 全局排除项]**<br>中的&#x200B;**长ID列表修复了在更新后的界面中，**&#x200B;[!UICONTROL &#x200B;全局排除项&#x200B;]**中粘贴或输入长ID列表时，与旧版相比，可能会截断而导致排除项列表不完整的问题。 | TGT-54422 |
+| 推荐 | [!UICONTROL 全局排除项]**<br>中的&#x200B;**长ID列表修复了在更新后的界面中，**[!UICONTROL &#x200B;全局排除项&#x200B;]**中粘贴或输入长ID列表时，与旧版相比，可能会截断而导致排除项列表不完整的问题。 | TGT-54422 |
 | [!UICONTROL 可视化体验编辑器] (VEC) | **可视化体验编辑器中的[!UICONTROL 增强型体验编辑器(EEC)状态指示器]**<br>EEC指示器指示是否已启用增强型体验编辑器。 其演示文稿已修订，不再类似于交互式切换，因为它仅用作非交互式状态显示。 | TGT-54828 |
-| [!UICONTROL 可视化体验编辑器] (VEC) | **可视化体验编辑器中的[!UICONTROL 可折叠的左边栏]**<br>现在可在活动打开进行编辑时折叠左边栏。 这改进了对于包含多个受众和页面的活动（包括在较小的显示器上）的&#x200B;**[!UICONTROL &#x200B;组件&#x200B;]**&#x200B;和&#x200B;**[!UICONTROL &#x200B;属性&#x200B;]**&#x200B;的访问权限。 | TGT-54269 |
+| [!UICONTROL 可视化体验编辑器] (VEC) | **可视化体验编辑器中的[!UICONTROL 可折叠的左边栏]**<br>现在可在活动打开进行编辑时折叠左边栏。 这改进了对于包含多个受众和页面的活动（包括在较小的显示器上）的**[!UICONTROL &#x200B;组件&#x200B;]**和**[!UICONTROL &#x200B;属性&#x200B;]**的访问权限。 | TGT-54269 |
 
 ## [!DNL Target Standard/Premium] 26.3.7（2026年3月26日）
 
@@ -460,7 +453,7 @@ ht-degree: 4%
 | 面积 | 更改 | 问题 |
 |---|---|---|
 | [!UICONTROL 可视化体验编辑器] (VEC) | **在可视化体验编辑器Web编辑器中可见的设计/浏览模式选择**<br>&#x200B;此修复程序解决了以下问题：设计、浏览和预览模式之间的切换可正常工作，但界面中未明确指示活动模式。 所选模式现在会突出显示，以便您查看所处的模式。 | TGT-54790 |
-| [!UICONTROL 可视化体验编辑器] (VEC) | 除非允许本地网络访问，否则可视化体验编辑器(Chrome)**<br>Chrome中的&#x200B;**&#x200B;专用网络URL可能会阻止专用网络上的页面。 &#x200B;** [!UICONTROL 可视化体验编辑器]**&#x200B;现在会请求在框架Experience Cloud中使用的权限，这样Chrome可以显示允许提示而不是静默失败。 在允许访问后，如果您的环境支持VEC，则可以在VEC中加载内部URL。 | TGT-54346 |
+| [!UICONTROL 可视化体验编辑器] (VEC) | 除非允许本地网络访问，否则可视化体验编辑器(Chrome)**<br>Chrome中的**&#x200B;专用网络URL可能会阻止专用网络上的页面。 **[!UICONTROL 可视化体验编辑器]**&#x200B;现在会请求在框架Experience Cloud中使用的权限，这样Chrome可以显示允许提示而不是静默失败。 在允许访问后，如果您的环境支持VEC，则可以在VEC中加载内部URL。 | TGT-54346 |
 
 ## [!DNL Target Standard/Premium] 26.3.2（2026年3月10日）
 
@@ -498,7 +491,7 @@ ht-degree: 4%
 <table>
 <thead>
 <tr>
-<th>[!BADGE New]{type=Positive} <strong>Adobe Target Insights仪表板</strong><br/></th>
+<th>[！BADGE New]{type=Positive} <strong>Adobe Target Insights仪表板</strong><br/></th>
 </tr>
 </thead>
 <tbody>

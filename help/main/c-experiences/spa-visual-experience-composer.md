@@ -151,7 +151,7 @@ SPA VEC不支持自动定位，但自动定位A/B活动仍可以在安装了at.j
 
 ## 培训视频：在 Adobe Target 中使用 SPA VEC
 
->[!VIDEO](https://video.tv.adobe.com/v/26249)
+>[!VIDEO](https://video.tv.adobe.com/v/34758?captions=chi_hans)
 
 有关详细信息，请参阅[在Adobe Target中使用Visual Experience Composer for Single Page Application (SPA VEC)](https://helpx.adobe.com/target/kt/using/visual-experience-composer-for-single-page-applications-feature-video-use.html)。
 

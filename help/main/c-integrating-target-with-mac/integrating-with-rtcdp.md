@@ -147,7 +147,7 @@ Real-Time CDP 轮廓属性可以共享给 [!DNL Target]，用于 HTML 产品建�
 
 有关详细信息，请参阅[使用Real-Time CDP和Adobe Target进行下一次点击个性化](https://experienceleague.adobe.com/docs/platform-learn/tutorials/experience-cloud/next-hit-personalization.html?lang=zh-Hans){target=_blank}。
 
->[!VIDEO](https://video.tv.adobe.com/v/340091?quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/342975?captions=chi_hans&quality=12&learn=on)
 
 +++
 
@@ -155,7 +155,7 @@ Real-Time CDP 轮廓属性可以共享给 [!DNL Target]，用于 HTML 产品建�
 
 本视频说明如何在[!DNL Real-Time Customer Data Platform]中配置[!DNL Adobe Target]目标以开始从[!DNL Real-Time CDP]向[!DNL Target]发送区段和配置文件属性。
 
->[!VIDEO](https://video.tv.adobe.com/v/3418799/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3449803/?captions=chi_hans&learn=on)
 
 +++
 
@@ -163,7 +163,7 @@ Real-Time CDP 轮廓属性可以共享给 [!DNL Target]，用于 HTML 产品建�
 
 本视频说明如何激活从[!DNL Adobe Real-Time Customer Data Platform]到[!DNL Adobe Target]的区段和配置文件属性，以在网站、移动应用程序和其他数字属性中显示实时个性化内容。
 
->[!VIDEO](https://video.tv.adobe.com/v/3419036/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3447365/?captions=chi_hans&learn=on)
 
 +++
 
@@ -171,7 +171,7 @@ Real-Time CDP 轮廓属性可以共享给 [!DNL Target]，用于 HTML 产品建�
 
 本视频说明如何在[!DNL Adobe Target]中使用[!DNL Real-Time Customer Data Platform]区段在网站和移动应用程序上提供个性化体验。
 
->[!VIDEO](https://video.tv.adobe.com/v/3419149/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3446837/?captions=chi_hans&learn=on)
 
 +++
 
@@ -179,7 +179,7 @@ Real-Time CDP 轮廓属性可以共享给 [!DNL Target]，用于 HTML 产品建�
 
 本视频说明如何使用[!DNL Adobe Target]中的[!DNL Adobe Real-Time Customer Data Platform]配置文件属性在网站和移动应用程序上提供个性化体验。
 
->[!VIDEO](https://video.tv.adobe.com/v/3419318/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3451903/?captions=chi_hans&learn=on)
 
 +++
 

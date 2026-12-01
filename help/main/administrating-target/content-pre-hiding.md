@@ -14,9 +14,9 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 97bd22453250c6025600854059d3d948781c4c63
 workflow-type: tm+mt
-source-wordcount: '591'
+source-wordcount: '594'
 ht-degree: 1%
 ---
 # 用于个性化体验的内容预隐藏
@@ -33,7 +33,7 @@ ht-degree: 1%
 
 1. [!DNL Target]通过实时[!UICONTROL 可视化体验编辑器]和[!UICONTROL 增强型体验编辑器]活动构建规则集。 规则集列出了投放可能更改的选择器和区域。
 
-   请注意，不支持[!UICONTROL 基于表单的编辑器]活动。
+   不支持[!UICONTROL 基于表单的编辑器]活动、自定义代码和重定向体验。
 
 1. 库将从Adobe CDN中提取该规则集，并仅在个性化内容仍在加载时预隐藏匹配元素。
 
@@ -57,7 +57,7 @@ ht-degree: 1%
 
 1. 单击&#x200B;**[!UICONTROL 保存]**。 这会将闪烁管理设置应用于您的实例。
 
-1. 启用后，单击&#x200B;**[!UICONTROL 下载]**，然后将该文件添加到页面`<head>`，使其在[!DNL at.js]或[!DNL Web SDK]之前加载。 有关完整的实施说明，请参阅[内容预隐藏SDK](https://experienceleague.adobe.com/zh-hans/docs/target-dev/developer/client-side/prehide-sdk)。
+1. 启用后，单击&#x200B;**[!UICONTROL 下载]**，然后将该文件添加到页面`<head>`，使其在[!DNL at.js]或[!DNL Web SDK]之前加载。 有关完整的实施说明，请参阅[内容预隐藏SDK](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/prehide-sdk)。
 
    ![](assets/content-pre-hiding-2.png)
 
@@ -86,3 +86,5 @@ ht-degree: 1%
 在保存并在活动上线或被停用后，会更新规则集，以便预隐藏与实际交付的内容保持一致，而无需编辑每个启动项的页面代码。
 
 在访客端，库会在每次页面加载时从Adobe CDN中检索该规则集，并仅在需要时预隐藏匹配元素，直到个性化内容准备就绪为止。
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-content-pre-hiding.md}}

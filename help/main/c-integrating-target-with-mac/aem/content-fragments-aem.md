@@ -43,7 +43,7 @@ ht-degree: 13%
 
 ## 要求 {#requirements}
 
-此功能需要[!DNL Adobe Experience Manager as a Cloud Service]客户帐户，因此必须使用[[!DNL AEM] as a Cloud Service](https://experienceleague.adobe.com/docs/experience-manager-cloud-service.html){target=_blank}。 客户代表可以帮助确保满足使用此功能的要求。
+此功能需要[!DNL Adobe Experience Manager as a Cloud Service]客户帐户，因此必须使用[[!DNL AEM] as a Cloud Service](https://experienceleague.adobe.com/docs/experience-manager-cloud-service.html?lang=zh-Hans){target=_blank}。 客户代表可以帮助确保满足使用此功能的要求。
 
 联系[Adobe Target客户关怀](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)以启用集成并获取身份验证详细信息。
 
@@ -53,8 +53,8 @@ ht-degree: 13%
 
 | 任务 | 文档 |
 |---|---|
-| 正在将[!UICONTROL 内容片段]导出到[!DNL Target] | [将内容片段导出到Adobe Target](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/integrations/content-fragments-target.html){target=_blank} |
-| 设计、创建、管理和发布[!UICONTROL 内容片段] | [[!UICONTROL 内容片段]](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/authoring/fundamentals/content-fragments.html?lang=zh-Hans){target=_blank}和[正在处理内容片段](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/administering/content-fragments/content-fragments.html){target=_blank} |
+| 正在将[!UICONTROL 内容片段]导出到[!DNL Target] | [将内容片段导出到Adobe Target](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/integrations/content-fragments-target.html?lang=zh-Hans){target=_blank} |
+| 设计、创建、管理和发布[!UICONTROL 内容片段] | [[!UICONTROL 内容片段]](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/authoring/fundamentals/content-fragments.html?lang=zh-Hans){target=_blank}和[正在处理内容片段](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/administering/content-fragments/content-fragments.html?lang=zh-Hans){target=_blank} |
 
 ## 在[!DNL Target]活动中使用[!UICONTROL 内容片段] {#section_17CE4BE6B2B74CCEBAE0C68DEB84ABB9}
 

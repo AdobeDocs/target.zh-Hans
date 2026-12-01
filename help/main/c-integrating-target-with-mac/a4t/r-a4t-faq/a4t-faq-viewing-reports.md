@@ -78,7 +78,7 @@ ht-degree: 14%
 
 1. 在[!DNL Target] UI中，单击&#x200B;**[!UICONTROL 在Analytics中查看]**。
 
-1. 将&#x200B;**[!UICONTROL 活动展示次数]**&#x200B;列添加到[[!DNL Analytics Workspace]](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/home.html){target=_blank}报表。
+1. 将&#x200B;**[!UICONTROL 活动展示次数]**&#x200B;列添加到[[!DNL Analytics Workspace]](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/home.html?lang=zh-Hans){target=_blank}报表。
 
 1. 在&#x200B;**[!UICONTROL 活动展示次数]**&#x200B;列上，单击&#x200B;**[!UICONTROL 齿轮]**&#x200B;图标。
 
@@ -113,7 +113,7 @@ ht-degree: 14%
 
 [!DNL Reports & Analytics]将同接触归因模型应用于“活动展示次数”和“活动转化次数”，而[!DNL Analysis Workspace]显示原始量度，由于[!DNL Target]维度的持久性，这些量度可能会虚增。
 
-要计算[!DNL Analysis Workspace]中准确的&#x200B;**[!UICONTROL 活动展示次数]**&#x200B;和&#x200B;**[!UICONTROL 活动转化次数]**&#x200B;量度，请确保这两个量度都应用了&#x200B;**[!UICONTROL 同一接触]**&#x200B;归因模型。 可以通过单击列设置齿轮，启用&#x200B;**[!UICONTROL 非默认归因模型]**，然后选择&#x200B;**[!UICONTROL 同一联系]**&#x200B;来应用模型。 有关归因的详细信息，请参阅&#x200B;*Attribution IQ工具指南*&#x200B;中的[Analytics概述](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/attribution.html)。
+要计算[!DNL Analysis Workspace]中准确的&#x200B;**[!UICONTROL 活动展示次数]**&#x200B;和&#x200B;**[!UICONTROL 活动转化次数]**&#x200B;量度，请确保这两个量度都应用了&#x200B;**[!UICONTROL 同一接触]**&#x200B;归因模型。 可以通过单击列设置齿轮，启用&#x200B;**[!UICONTROL 非默认归因模型]**，然后选择&#x200B;**[!UICONTROL 同一联系]**&#x200B;来应用模型。 有关归因的详细信息，请参阅&#x200B;*Attribution IQ工具指南*&#x200B;中的[Analytics概述](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/attribution.html?lang=zh-Hans)。
 
 +++
 
@@ -200,7 +200,7 @@ ht-degree: 14%
 
 这两种体验在转换之前均被看到，因此它们都会获得订单的“点数”。 但是，系统中只发生了一个订单，总数反映了这一点。 对于[!DNL Target]报表，不会将[!DNL Target]活动与另一个活动进行比较，以查看哪个活动更成功，因此用户看到的所有活动获得点数并不重要。 比较单个活动中两个项目的结果。 用户不可能在同一活动中看到不同的体验，因此订单信用交叉污染并不重要。
 
-有关详细信息，请参阅&#x200B;*Analytics管理员指南*&#x200B;中的[转化变量(eVar)](https://experienceleague.adobe.com/docs/analytics/admin/admin-tools/conversion-variables/conversion-var-admin.html)。
+有关详细信息，请参阅&#x200B;*Analytics管理员指南*&#x200B;中的[转化变量(eVar)](https://experienceleague.adobe.com/docs/analytics/admin/admin-tools/conversion-variables/conversion-var-admin.html?lang=zh-Hans)。
 
 +++
 

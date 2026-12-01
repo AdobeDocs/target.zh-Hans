@@ -50,12 +50,12 @@ ht-degree: 10%
 
 >[!ENDSHADEBOX]
 
-[Adobe Customer Journey Analytics](https://experienceleague.adobe.com/en/docs/customer-journey-analytics){target=_blank}与[!DNL Target]之间的集成为优化程序提供了强大的分析和节省时间的工具。
+[Adobe Customer Journey Analytics](https://experienceleague.adobe.com/zh-hans/docs/customer-journey-analytics){target=_blank}与[!DNL Target]之间的集成为优化程序提供了强大的分析和节省时间的工具。
 
 将 [!DNL Customer Journey Analytics] 用作 [!DNL Target] 的报告源主要有以下好处：
 
 * 营销人员可以随时将 [!DNL Customer Journey Analytics] 成功量度动态应用到 [!DNL Target] 活动报表。 在运行活动之前什么都不需要指定。
-* 营销人员可以利用[!DNL Customer Journey Analytics]功能（如[试验面板](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/panels/experimentation){target=_blank}）来进一步分析其网站个性化。
+* 营销人员可以利用[!DNL Customer Journey Analytics]功能（如[试验面板](https://experienceleague.adobe.com/zh-hans/docs/analytics-platform/using/cja-workspace/panels/experimentation){target=_blank}）来进一步分析其网站个性化。
 * 营销人员可以拥有[!DNL Adobe Journey Optimizer]和[!DNL Target]的单个报表源。 两个个性化产品都可以连接到[!DNL Customer Journey Analytics]，以便更全面地查看Web个性化。
 
 >[!IMPORTANT]
@@ -70,10 +70,10 @@ ht-degree: 10%
 |---|---|
 | 访问 | 用户和公司都必须有权访问[!DNL Customer Journey Analytics]和[!DNL Target]。 要获得任一解决方案的访问权限，请联系组织的管理员或客户代表。 |
 | [!DNL Target]角色 | 需要[!DNL Target]中的&#x200B;**[!UICONTROL 审批者]**&#x200B;或&#x200B;**[!UICONTROL 编辑者]**&#x200B;角色才能创建具有[!DNL Customer Journey Analytics]报告的[!DNL Target]活动。 有关[Target Standard](/help/main/c-intro/intro.md#section_ACD5EFF17AAB4E979CBEFA0145CCD905)帐户，请参阅[指定角色和权限](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions)。 有关[Target Premium](/help/main/c-intro/intro.md#premium)帐户，请参阅[角色和权限](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#roles-permissions)。 |
-| [!DNL Adobe Experience Platform]角色 | 用户必须属于[!DNL Adobe Experience Platform]中的角色，才能设置将[!DNL Customer Journey Analytics]作为报表源的[!DNL Target]活动。 有关详细信息，请参阅[在 [!DNL Adobe Experience Platform]](https://experienceleague.adobe.com/en/docs/platform-learn/getting-started-for-data-architects-and-data-engineers/configure-permissions#add-a-role-in-adobe-experience-platform-requires-a-system-administrator-or-product-admin){target=_blank}中添加角色 |
-| 实施 | 首选实现方法通过[[!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank}实现[[!DNL Adobe Experience Platform]](https://experienceleague.adobe.com/en/docs/experience-platform){target=_blank}和[!DNL Target]。 |
+| [!DNL Adobe Experience Platform]角色 | 用户必须属于[!DNL Adobe Experience Platform]中的角色，才能设置将[!DNL Customer Journey Analytics]作为报表源的[!DNL Target]活动。 有关详细信息，请参阅[在 [!DNL Adobe Experience Platform]](https://experienceleague.adobe.com/zh-hans/docs/platform-learn/getting-started-for-data-architects-and-data-engineers/configure-permissions#add-a-role-in-adobe-experience-platform-requires-a-system-administrator-or-product-admin){target=_blank}中添加角色 |
+| 实施 | 首选实现方法通过[[!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/zh-hans/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank}实现[[!DNL Adobe Experience Platform]](https://experienceleague.adobe.com/zh-hans/docs/experience-platform){target=_blank}和[!DNL Target]。 |
 
-如果当前未实现[!DNL Adobe Experience Platform Web SDK]，则可以创建[[!DNL Adobe Analytics] 源连接](https://experienceleague.adobe.com/en/docs/experience-platform/sources/ui-tutorials/create/adobe-applications/analytics)将数据导入[!DNL Adobe Experience Platform]。 使用此方法时，必须在与[!DNL Customer Journey Analytics]一起使用的[!DNL Adobe Experience Platform]沙盒中选择[!DNL Analytics]报表包。
+如果当前未实现[!DNL Adobe Experience Platform Web SDK]，则可以创建[[!DNL Adobe Analytics] 源连接](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/sources/ui-tutorials/create/adobe-applications/analytics)将数据导入[!DNL Adobe Experience Platform]。 使用此方法时，必须在与[!DNL Customer Journey Analytics]一起使用的[!DNL Adobe Experience Platform]沙盒中选择[!DNL Analytics]报表包。
 
 “报告设置”对话框中的![沙盒选项](/help/main/c-integrating-target-with-mac/cja/assets/aep-sandbox.png)
 
@@ -83,7 +83,7 @@ ht-degree: 10%
 
 ## 支持的活动类型 {#supported-activities}
 
-使用[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank}或[at.js](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/overview){target=_blank} JavaScript库时，支持以下活动类型：
+使用[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/zh-hans/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank}或[at.js](https://experienceleague.adobe.com/zh-hans/docs/target-dev/developer/client-side/at-js-implementation/overview){target=_blank} JavaScript库时，支持以下活动类型：
 
 | 活动类型 | 受支持? | 是否支持数据视图？ |
 |--- |--- |--- |
@@ -105,7 +105,7 @@ ht-degree: 10%
 * 使用一个报表源或另一个。 单个活动的数据无法收集到多个报表源。
 * 将[!DNL Customer Journey Analytics]设置为报表源时，系统会提示输入报表的沙盒。 对于具有手动流量拆分或&#x200B;**[!UICONTROL 自动分配]**&#x200B;的A/B活动，还可以在[!DNL Target]中选择数据视图和[!DNL Customer Journey Analytics]量度。 这些选择选项不适用于&#x200B;**[!UICONTROL 体验定位]**、**[!UICONTROL 多变量测试]**&#x200B;或&#x200B;**[!UICONTROL 推荐]**&#x200B;活动。 在配置期间，仅显示用户有权访问的沙盒和数据视图。
 * 任何现有[!DNL Target]活动继续使用[!DNL Target]数据收集，不受启用此集成的影响。
-* 有关时间的任何问题，请参阅[延迟注意事项](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-overview/cja-faq#latency){target=_blank}。
+* 有关时间的任何问题，请参阅[延迟注意事项](https://experienceleague.adobe.com/zh-hans/docs/analytics-platform/using/cja-overview/cja-faq#latency){target=_blank}。
 
 ## 创建使用 [!DNL Customer Journey Analytics] 作为报表源的活动 {#create-an-activity-that-uses-customer-journey-analytics-as-the-reporting-source}
 
@@ -131,7 +131,7 @@ ht-degree: 10%
 
    **[!UICONTROL 自动分配]**&#x200B;活动需要数据视图。 对于使用手动流量拆分的A/B活动，它是可选的。
 
-   有关详细信息，请参阅[数据视图](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/data-views)。
+   有关详细信息，请参阅[数据视图](https://experienceleague.adobe.com/zh-hans/docs/analytics-platform/using/cja-dataviews/data-views)。
 
 1. 指定目标量度。 选择下列选项之一：
 
@@ -153,7 +153,7 @@ ht-degree: 10%
 
    ![在[!DNL Customer Journey Analytics]](/help/main/c-integrating-target-with-mac/cja/assets/create-connection.png)中创建新连接链接
 
-1. 使用正确的信息配置[连接和数据设置](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-connections/overview){target=_blank}，包括为活动选择的相同[!DNL Adobe Experience Platform]沙盒。
+1. 使用正确的信息配置[连接和数据设置](https://experienceleague.adobe.com/zh-hans/docs/analytics-platform/using/cja-connections/overview){target=_blank}，包括为活动选择的相同[!DNL Adobe Experience Platform]沙盒。
 
 1. 添加配置数据流时使用的事件数据集。
 
@@ -163,7 +163,7 @@ ht-degree: 10%
 
 1. 配置事件数据集。
 
-   有关详细信息，请参阅[添加和配置数据集](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-connections/create-connection#add-dataset){target=_blank}。
+   有关详细信息，请参阅[添加和配置数据集](https://experienceleague.adobe.com/zh-hans/docs/analytics-platform/using/cja-connections/create-connection#add-dataset){target=_blank}。
 
 1. 将查找数据集的&#x200B;**[!UICONTROL Key]**&#x200B;字段配置为“key”，并将&#x200B;**[!UICONTROL Matching]**&#x200B;键字段配置为以下路径：
 
@@ -181,7 +181,7 @@ ht-degree: 10%
 
 1. 设置数据视图，并确保它指向已创建的连接。
 
-   有关详细信息，请参阅[创建或编辑数据视图](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/create-dataview){target=_blank}。
+   有关详细信息，请参阅[创建或编辑数据视图](https://experienceleague.adobe.com/zh-hans/docs/analytics-platform/using/cja-dataviews/create-dataview){target=_blank}。
 
 1. 若要在[!DNL Customer Journey Analytics]中正确查看[!DNL Target]数据，请从查找数据集中添加以下字段作为维度（包括&#x200B;**[!UICONTROL 体验ID]**&#x200B;和&#x200B;**[!UICONTROL 活动ID]**）：
 
@@ -196,7 +196,7 @@ ht-degree: 10%
 
    如果未配置持久性，[!DNL Customer Journey Analytics]仅链接与[!DNL Target]体验在同一事件中发生的量度。 例如，如果访客在主页上看到[!DNL Target]体验，则该访客在以后页面购买所产生的收入量度不会归因于[!DNL Target]活动。
 
-   有关持久性的详细信息，请参阅[持久性](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/component-settings/persistence){target=_blank}。
+   有关持久性的详细信息，请参阅[持久性](https://experienceleague.adobe.com/zh-hans/docs/analytics-platform/using/cja-dataviews/component-settings/persistence){target=_blank}。
 
 1. 要在&#x200B;**[!UICONTROL 试验]**&#x200B;面板中使用[!DNL Target]维度，请设置以下上下文标签：
 
@@ -217,7 +217,7 @@ ht-degree: 10%
 
 1. 在[!DNL Customer Journey Analytics]中，创建一个试验面板，然后从&#x200B;**[!UICONTROL 试验]**&#x200B;下拉菜单中选择该活动。
 
-   有关详细信息，请参阅[试验面板](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/panels/experimentation?lang=en#use){target=_blank}。
+   有关详细信息，请参阅[试验面板](https://experienceleague.adobe.com/zh-hans/docs/analytics-platform/using/cja-workspace/panels/experimentation?lang=en#use){target=_blank}。
 
    Customer Journey Analytics中的![试验性面板](/help/main/c-integrating-target-with-mac/cja/assets/experimentation-panel.png)
 
@@ -227,10 +227,10 @@ ht-degree: 10%
 
 1. 单击&#x200B;**[!UICONTROL 生成]**。
 
-   **[!UICONTROL 试验]**&#x200B;面板返回丰富的数据和可视化图表集，有助于了解试验的执行情况。 有关详细信息，请参阅[[!UICONTROL 面板输出]](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/panels/experimentation#panel-output){target=_blank}。
+   **[!UICONTROL 试验]**&#x200B;面板返回丰富的数据和可视化图表集，有助于了解试验的执行情况。 有关详细信息，请参阅[[!UICONTROL 面板输出]](https://experienceleague.adobe.com/zh-hans/docs/analytics-platform/using/cja-workspace/panels/experimentation#panel-output){target=_blank}。
 
    ![正在试验](/help/main/c-integrating-target-with-mac/cja/assets/experimentation.png)
 
-如果&#x200B;**[!UICONTROL 试验]**&#x200B;面板对成功量度显示0，**[!UICONTROL 转化]**，**[!UICONTROL 提升]**&#x200B;和&#x200B;**[!UICONTROL 置信度]**&#x200B;列，则成功量度可能不会在与[!DNL Target]活动相同的事件中发生。 查看是否为[!DNL Target]维度启用了[持久性](#set-up-data-views)，以及它是否适用于用例。 有关详细信息，请参阅[持久性](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/component-settings/persistence){target=_blank}。
+如果&#x200B;**[!UICONTROL 试验]**&#x200B;面板对成功量度显示0，**[!UICONTROL 转化]**，**[!UICONTROL 提升]**&#x200B;和&#x200B;**[!UICONTROL 置信度]**&#x200B;列，则成功量度可能不会在与[!DNL Target]活动相同的事件中发生。 查看是否为[!DNL Target]维度启用了[持久性](#set-up-data-views)，以及它是否适用于用例。 有关详细信息，请参阅[持久性](https://experienceleague.adobe.com/zh-hans/docs/analytics-platform/using/cja-dataviews/component-settings/persistence){target=_blank}。
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-cja-target-reporting-in-cja.md}}

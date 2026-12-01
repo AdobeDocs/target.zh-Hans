@@ -76,6 +76,6 @@ ht-degree: 12%
 
 [!DNL Adobe Experience Manager] [!UICONTROL 体验片段]和[!UICONTROL 内容片段]表面上可能相似，但每个片段类型在不同的用例中起着关键的作用。
 
-有关[!UICONTROL 体验片段]和[!UICONTROL 内容片段]如何相似和不同，以及何时以及如何使用它们的详细信息，请参阅[了解[!UICONTROL 内容片段]和[!UICONTROL 体验片段]](https://experienceleague.adobe.com/docs/experience-manager-learn/sites/content-fragments/understand-content-fragments-and-experience-fragments.html){target=_blank}。
+有关[!UICONTROL 体验片段]和[!UICONTROL 内容片段]如何相似和不同，以及何时以及如何使用它们的详细信息，请参阅[了解[!UICONTROL 内容片段]和[!UICONTROL 体验片段]](https://experienceleague.adobe.com/docs/experience-manager-learn/sites/content-fragments/understand-content-fragments-and-experience-fragments.html?lang=zh-Hans){target=_blank}。
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-aem-aem-experience-and-content-fragments.md}}

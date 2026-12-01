@@ -64,7 +64,7 @@ ht-degree: 8%
 
 1. 从创建活动的页面中，打开[!DNL Adobe Experience Platform Debugger]。
 
-   如果未安装调试器，请参阅[Adobe Experience Platform Debugger概述](https://experienceleague.adobe.com/docs/platform-learn/data-collection/debugger/overview.html)。
+   如果未安装调试器，请参阅[Adobe Experience Platform Debugger概述](https://experienceleague.adobe.com/docs/platform-learn/data-collection/debugger/overview.html?lang=zh-Hans)。
 
 1. 在左侧导航菜单中单击&#x200B;**[!UICONTROL Analytics]**。 在调试器的&#x200B;**[!UICONTROL 主机名]**&#x200B;部分找到[!DNL Analytics]跟踪服务器。
 

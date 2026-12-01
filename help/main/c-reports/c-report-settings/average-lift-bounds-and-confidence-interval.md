@@ -12,7 +12,7 @@ product_v2:
 feature_v2:
   - id: e8a43148-398f-56c7-9433-6564f96999c2
     internal-label: Reports
-source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
+source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
 workflow-type: tm+mt
 source-wordcount: '914'
 ht-degree: 59%
@@ -23,7 +23,7 @@ ht-degree: 59%
 
 >[!NOTE]
 >
->此功能仅在[!UICONTROL 表]视图中查看报表时可用。 此功能不可用于使用 [Analytics 作为报表源 (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE) 的活动。
+>此功能仅在[!UICONTROL 表]视图中查看报表时可用。 此功能不可用于使用 [Analytics 作为报表源 (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t) 的活动。
 
 ## 解释数据 {#section_62C0D7E76F3D49A7B3C371C82AEF27D5}
 
@@ -67,7 +67,7 @@ ht-degree: 59%
 
 还需要额外进行一些计算，才能得出计算提升度范围所需的输入值：
 
-* **t值：** 95%置信水平的临界统计量是1.96。 您可以在此处[&#128279;](https://en.wikipedia.org/wiki/T-statistic)了解有关t值的更多信息。
+* **t值：** 95%置信水平的临界统计量是1.96。 您可以在此处](https://en.wikipedia.org/wiki/T-statistic)了解有关[t值的更多信息。
 * **提升度方差：**&#x200B;需要知道体验 N 成功量度的标准误差和控制体验成功量度的标准误差，才能确定提升度方差；可使用下列公式计算此值（下列公式中的成功量度为转化）。
 
   ![提升度方差图像](assets/lift_variance.png)

@@ -1,7 +1,7 @@
 ---
 keywords: 区段；受众；aam；audience manager；adobe audience manager；集成；集成
 description: 了解如何使用Target/Audience Manager集成将Audience Manager (AAM)区段发送到Adobe Target。
-title: 如何将[!DNL Target]与Adobe Audience Manager (AAM)集成？
+title: 将Target与Adobe Audience Manager (AAM)集成
 feature: Integrations
 role: User, Admin
 level: Beginner, Intermediate
@@ -22,18 +22,23 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
-source-wordcount: '77'
+source-wordcount: '87'
 ht-degree: 0%
 ---
-# 将[!DNL Target]与[!DNL Adobe Audience Manager]集成(AAM)
+# 将[!DNL Target]与[!DNL Adobe Audience Manager]集成(AAM) {#audience-manager-target-integration}
 
-[!DNL Target]/[!DNL Audience Manager]集成允许您将[!DNL Audience Manager]区段发送到[!DNL Target]。
+>[!BEGINSHADEBOX]
 
-有关详细信息，请参阅&#x200B;*[!DNL Audience Manager]用户指南*&#x200B;中的[集成 [!DNL Audience Manager] 与 [!DNL Target]](https://experienceleague.adobe.com/docs/audience-manager/user-guide/implementation-integration-guides/integration-other-solutions/aam-target-integration.html?lang=zh-Hans)。
+**在此页面上：**&#x200B;了解[!DNL Target]/[!DNL Audience Manager]集成如何将[!DNL Audience Manager]区段发送到[!DNL Target]，并观看有关集成的视频。
 
-## 视频：将[!DNL Target]与[!DNL Adobe Audience Manager]集成(3:06)
+>[!ENDSHADEBOX]
 
->[!VIDEO](https://video.tv.adobe.com/v/3421741?captions=chi_hans)
+[!DNL Target]/[!DNL Audience Manager]集成允许将[!DNL Audience Manager]区段发送到[!DNL Target]。
 
+有关详细信息，请参阅[集成 [!DNL Audience Manager] 与 [!DNL Target]](https://experienceleague.adobe.com/docs/audience-manager/user-guide/implementation-integration-guides/integration-other-solutions/aam-target-integration.html)。
+
+## 视频：将[!DNL Target]与[!DNL Adobe Audience Manager]集成(3:06) {#video}
+
+>[!VIDEO](https://video.tv.adobe.com/v/35151)

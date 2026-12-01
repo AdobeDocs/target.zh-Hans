@@ -19,9 +19,9 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '257'
+source-wordcount: '266'
 ht-degree: 0%
 ---
 # 上传或删除图像选件 {#upload-image-offers}
@@ -43,7 +43,7 @@ ht-degree: 0%
 1. 浏览到要添加的图像并选择它，然后单击&#x200B;**[!UICONTROL 打开]**。
 1. 如有必要，请编辑映像的文件名，然后单击&#x200B;**[!UICONTROL 上传]**。
 
-## 删除图像选件或文件夹
+## 删除图像选件或文件夹 {#delete-image-offers}
 
 删除操作会从库中移除图像选件或文件夹。 要删除图像选件或文件夹，请执行以下操作：
 
@@ -54,5 +54,7 @@ ht-degree: 0%
    * 在[!UICONTROL 列表视图]中，单击列表左侧的缩略图。
 
 1. 单击&#x200B;**[!UICONTROL 删除]**&#x200B;图标（![删除图标](/help/main/assets/icons/DeleteOutline.svg)）。
+
+在删除文件夹之前，请参阅删除项目](/help/main/c-experiences/c-manage-content/assets-working.md#delete)时的[注意事项。
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-assets-upload.md}}

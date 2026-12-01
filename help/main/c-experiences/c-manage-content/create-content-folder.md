@@ -19,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
 source-wordcount: '321'
 ht-degree: 4%
@@ -43,7 +43,7 @@ ht-degree: 4%
 1. 单击&#x200B;**[!UICONTROL 选件]** > **[!UICONTROL 代码选件]**。
 1. 单击&#x200B;**[!UICONTROL 创建文件夹]**。
 
-![“产品建议”页面](assets/offers-1.png)
+   ![“产品建议”页面](assets/offers-1.png)
 
 1. 输入描述文件夹的名称。
 1. （视情况而定）当帐户为[Target Premium](/help/main/c-intro/intro.md#premium)且使用[工作区](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC)时，请选择文件夹的工作区。

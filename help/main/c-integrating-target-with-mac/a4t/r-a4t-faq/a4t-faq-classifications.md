@@ -1,7 +1,7 @@
 ---
 keywords: FAQ；常见问题解答；Analytics for Target；A4T；分类；分类导入程序；post-tnt-action；事件代码
 description: 查找有关分类和使用[!UICONTROL Analytics for Target] (A4T)的问题的答案。
-title: 可在何处找到有关使用A4T进行分类的信息？
+title: 分类 - A4T 常见问题解答
 feature: Analytics for Target (A4T)
 role: User
 level: Intermediate, Experienced
@@ -20,44 +20,51 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
-source-wordcount: '336'
-ht-degree: 25%
+source-wordcount: '343'
+ht-degree: 7%
 ---
-# 分类 - A4T 常见问题解答
+# 分类 - A4T 常见问题解答 {#a4t-faq-classifications}
 
-本主题包含有关分类和使用[!DNL Analytics]作为[!DNL Target] (A4T)的报表源的常见问题解答。
+>[!BEGINSHADEBOX]
 
-## 使用[!UICONTROL 分类导入器]下载分类后，如何将post-tnt-action值与活动名称相匹配？ {#section_6045DAC488B248418F430E663C38D001}
+**在此页面上：**&#x200B;了解如何使用[!DNL Target] (A4T)的[!DNL Analytics]分类将`post_tnt_action`值与活动名称匹配。
 
-+++回答
-您可以从管理员工具的[分类导入程序](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/c-working-with-saint.html?lang=zh-Hans)中下载 A4T/TNT 字符串的分类。 该变量在导出列表中称为“TNT”。 下载的数据包含活动和体验等内容的友好名称。
+>[!ENDSHADEBOX]
+
+使用[!UICONTROL 分类导入器]下载分类后，`post_tnt_action`值可与活动名称匹配。 本页说明了TNT字符串的格式以及如何进行说明。
+
+## 下载分类
+
+可以从管理工具[分类导入器](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/c-working-with-saint.html)下载A4T/TNT字符串的分类。 该变量在导出列表中称为“TNT”。 下载的数据包括活动、体验等的友好名称。
 
 此查找文件对于接收[!DNL Adobe]的点击流数据馈送的客户非常有用。 该文件为 `post_tnt` 和 `post_tnt_action` 列提供了友好名称。
 
-对于标准[!UICONTROL A/B测试]和[!UICONTROL 体验定位] (XT)活动，TNT字符串的格式为：
+## TNT字符串格式 {#tnt-string-format}
 
-```
-activityID:experienceID:targettype|event
-```
+TNT字符串的格式取决于活动类型。
 
-对于[!UICONTROL 自动分配]和[!UICONTROL 自动定位]活动，TNT字符串的格式为：
+| 活动类型 | 格式 |
+|---|---|
+| 标准&#x200B;**[!UICONTROL A/B测试]**&#x200B;和&#x200B;**[!UICONTROL 体验定位]** (XT) | `activityID:experienceID:targettype\|event` |
+| **[!UICONTROL 自动分配]**&#x200B;和&#x200B;**[!UICONTROL 自动定位]** | `activityId:experienceId:targettype:algorithmId\|event` |
 
-```
-activityId:experienceId:targettype:algorithmId|event
-```
+`targettype`和`algorithmId`值是[!UICONTROL 自动分配]和[!UICONTROL 自动定位]活动使用的内部标识符。
 
-* `targettype` = `targettype`和`algorithmId`是[!UICONTROL 自动分配]和[!UICONTROL 自动定位]活动使用的内部标识符。
-* 若 event 为 0，则表示访客参加了体验。
-* 若 event 为 1，则表示访客访问了体验。
-* 若 event 为 2，则表示进行了活动展示。
-* 事件= 3-32766表示Analytics成功量度ID。
-* 若 event 为 32767，则表示进行了活动转化。
-* 事件–1或65535表示从活动或体验中删除用户。 这种情况经常在访客转化时发生。 访客已从体验中释放，现在可以有资格体验任何其他体验。
+`event`值是以下值之一：
 
-您可以使用[浏览器导入](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/browser-import.html?lang=zh-Hans)或[FTP导入](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/import-file.html?lang=zh-Hans)，经常从UI导入分类文件。 您也可以联系工程服务部门，以便在获取点击流数据信息源的同时一起获取该文件作为查询表。
+| 事件 | 含义 |
+|---|---|
+| 0 | 体验入口。 |
+| 1 | 体验访问。 |
+| 2 | 活动展示。 |
+| 3-32766 | [!DNL Analytics]成功量度ID。 |
+| 32767 | 活动转换。 |
+| -1或65535 | 将从活动或体验中删除用户。 这种情况经常在访客转化时发生。 访客已从体验中释放，现在可以有资格体验任何其他体验。 |
 
-+++
+## 导入分类文件
+
+可以使用[浏览器导入](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/browser-import.html?lang=en)或[FTP导入](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/import-file.html?lang=en)，经常从UI导入分类文件。 也可以联系工程技术服务部门，以便在获取点击流数据馈送的同时获取该文件作为查询表。
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-classifications.md}}

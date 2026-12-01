@@ -1,7 +1,7 @@
 ---
 keywords: Analytics作为报表源；a4t；A4T；要求
 description: 了解如何使用Analytics for [!DNL Target] (A4T)配置在Adobe [!DNL Target]中创建基于Adobe Analytics的活动所需的用户帐户要求。
-title: A4T需要哪些用户权限要求？
+title: 用户权限要求
 feature: Analytics for Target (A4T)
 role: Admin
 level: Intermediate
@@ -27,56 +27,55 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
+source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
 workflow-type: tm+mt
-source-wordcount: '308'
-ht-degree: 31%
+source-wordcount: '375'
+ht-degree: 6%
 ---
-# 用户权限要求
+# 用户权限要求 {#a4t-permissions}
 
-有关在 [!DNL Adobe Target] (A4T) 中创建基于 [!DNL Adobe Analytics] 的活动的用户帐户要求信息。
+>[!BEGINSHADEBOX]
 
-您需要具有一个 [!DNL Analytics] 用户帐户和一个 [!DNL Target] 用户帐户，才能在定义 [!DNL Analytics] 活动时选择报表包。
+**在此页面上：**&#x200B;了解在[!DNL Adobe Target] (A4T)中创建基于[!DNL Adobe Analytics]的活动时的用户帐户要求。
 
-必须按照以下部分所述来配置您的用户帐户：
+>[!ENDSHADEBOX]
+
+在[!DNL Target]中创建基于[!DNL Analytics]的活动需要[!DNL Analytics]用户帐户和[!DNL Target]用户帐户。 定义[!DNL Analytics]活动时，必须先配置这两个帐户，然后才能选择报表包。 下表汇总了各项要求，及其后的各节介绍了如何满足这些要求。
+
+| 产品 | 要求 |
+|---|---|
+| [!DNL Adobe Experience Cloud] | [!DNL Analytics]和[!DNL Target]用户帐户已链接到Adobe ID，并且该用户是一个或多个[!DNL Experience Cloud]组的成员，这些组有权访问[!DNL Analytics]和[!DNL Target]。 |
+| [!DNL Adobe Analytics] | 用户有权访问报表包，并且已授予[!DNL Web Services Access]组的访问权限。 |
+| [!DNL Adobe Target] | 无需其他权限。 |
 
 ## Adobe Experience Cloud {#section_3931A2FAD38F4A4FA92CC77B92AF3F0D}
 
-在[!DNL Adobe Experience Cloud] [Admin Console](https://adminconsole.adobe.com)中完成以下任务：
+以下任务链接用户帐户并设置其组成员资格。 在[!DNL Adobe Experience Cloud] [Admin Console](https://adminconsole.adobe.com)中完成它们。
 
-### 将解决方案帐户关联到您的 Adobe ID。
+### 将解决方案帐户关联到Adobe ID
 
-您的 [!DNL Analytics] 和 [!DNL Target] 用户帐户必须已关联到您的 Adobe ID。
+[!DNL Analytics]和[!DNL Target]用户帐户必须链接到Adobe ID。
 
-有关详细信息，请参阅[组织和帐户关联](https://experienceleague.adobe.com/docs/core-services/interface/administration/organizations.html?lang=zh-Hans)。
+有关详细信息，请参阅[组织和帐户关联](https://experienceleague.adobe.com/docs/core-services/interface/administration/organizations.html?lang=en)。
 
 ### 配置 Experience Cloud 组成员资格
 
-您必须是一个或多个拥有 [!DNL Analytics] 和 [!DNL Target] 访问权限的 [!DNL Experience Cloud] 组的成员。
+用户必须是一个或多个有权访问[!DNL Analytics]和[!DNL Target]的[!DNL Experience Cloud]组的成员。
 
-有关详细信息，请参阅[管理Experience Cloud用户和产品](https://experienceleague.adobe.com/docs/core-services/interface/manage-users-and-products/admin-getting-started.html?lang=zh-Hans)。
+有关详细信息，请参阅[管理Experience Cloud用户和产品](https://experienceleague.adobe.com/docs/core-services/interface/manage-users-and-products/admin-getting-started.html)。
 
 ## Adobe Analytics {#section_8F404FDE9A634534AB0AA4CB3075582B}
 
-要在给定的报表包上使用A4T，您必须有权访问该报表包并授予对[!DNL Web Services Access]组的访问权限。
+要在给定的报表包上使用A4T，用户必须有权访问该报表包，并且必须向[!DNL Web Services Access]组授予访问权限。 以下步骤检查报表包访问权限并配置群组访问权限。
 
-1. 在&#x200B;**[!UICONTROL Admin Console]**&#x200B;中，单击[!DNL Analytics]产品配置文件，然后单击&#x200B;**[!UICONTROL 权限]**&#x200B;选项卡。
+1. 在&#x200B;**[!UICONTROL Admin Console]**&#x200B;中，单击&#x200B;**[!DNL Analytics]**&#x200B;产品配置文件，然后单击&#x200B;**[!UICONTROL 权限]**&#x200B;选项卡。 选项卡列出了配置文件有权访问的报表包。
 
-   然后，您可以查看用户档案有权访问的报表包。
+1. 确保[!DNL Target]中使用的报表包是用户产品配置文件中列出的报表包之一。
 
-1. 确保您要在[!DNL Target]中访问的报表包是您所属的产品配置文件中列出的报表包之一。
-
-   下图是有权访问所有报表包的产品用户档案的示例：
+   下图显示了一个有权访问所有报表包的产品配置文件：
 
    ![Admin Console权限选项卡](/help/main/c-integrating-target-with-mac/a4t/assets/permissions-tab.png)
 
-1. 配置对[!UICONTROL Web服务访问]组的访问权限。
-
-   需要访问[!DNL Analytics]中的[!UICONTROL Web服务访问]组，才能使用[!DNL Analytics]作为[!DNL Target]的报表源。
-
-
-## Adobe [!DNL Target] {#section_26BA212D8D40443E9EE2AB327091425C}
-
-无需其他权限。
+1. 配置对&#x200B;**[!UICONTROL Web服务访问]**&#x200B;组的访问权限。 需要此访问权限才能使用[!DNL Analytics]作为[!DNL Target]的报表源。
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-account-reqs.md}}

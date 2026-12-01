@@ -95,7 +95,7 @@ SPA VEC依赖于称为“视图”的概念：视觉元素的逻辑组合，这�
 
 对[修改](/help/main/c-experiences/c-visual-experience-composer/c-vec-code-editor/vec-code-editor.md)面板和操作进行了两项改进，使得VEC可以处理SPA。
 
-* **修改面板：****[!UICONTROL 修改]**&#x200B;面板捕获为视图创建的操作，并将视图的所有操作分组到该视图下。
+* **修改面板：**&#x200B;**[!UICONTROL 修改]**&#x200B;面板捕获为视图创建的操作，并将视图的所有操作分组到该视图下。
 * **操作：**&#x200B;单击某个操作将突出显示操作应用于的网站的元素。 在视图下创建的每个操作都有一个菜单，该菜单以&#x200B;**[!UICONTROL 更多]** (**...**)打开 按钮，其选项如下面的屏幕截图所示。
 
 ![“修改”面板](/help/main/c-experiences/assets/modifications.png)

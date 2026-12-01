@@ -2,8 +2,10 @@
 keywords: 自动定位;定位;流量分配;常见问题;常见问题;故障排除;故障排除;流量
 description: 浏览有关[!UICONTROL 自动定位]活动的故障排除主题和常见问题。
 title: 如何为[!UICONTROL 自动定位]活动排除故障？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
 feature: Auto-Target
+role: User
+level: Intermediate, Experienced
 exl-id: 934f738e-560a-4847-9608-432ecfa2afe7
 TQID: 'https://experienceleague.adobe.com/LXOa1Ma0y8VbncCPN1Az33p-GDsd-bW-BDqJjSGbVQU'
 product_v2:
@@ -26,7 +28,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 878df20c7fb08c893239135c20f358b5606d0c6f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1841'
 ht-degree: 10%
@@ -99,7 +101,7 @@ No, check marks for model generation show only the models built to date. There i
 
 在&#x200B;**[!UICONTROL 自动定位]**&#x200B;活动中构建模型的时间通常取决于您选定活动位置的流量以及与活动成功量度关联的转化率。
 
-**[!UICONTROL 自动定位]**&#x200B;不会尝试为给定体验构建个性化模型，直到该体验发生至少50次转化。 此外，如果所构建的模型质量缺佳（通过使用称为AUC[&#128279;](https://en.wikipedia.org/wiki/Receiver_operating_characteristic#Area_under_the_curve)的量度对留出的“测试”数据进行离线评估而确定），则不会使用该模型以个性化的方式提供流量。
+**[!UICONTROL 自动定位]**&#x200B;不会尝试为给定体验构建个性化模型，直到该体验发生至少50次转化。 此外，如果所构建的模型质量缺佳（通过使用称为AUC](https://en.wikipedia.org/wiki/Receiver_operating_characteristic#Area_under_the_curve)的量度[对留出的“测试”数据进行离线评估而确定），则不会使用该模型以个性化的方式提供流量。
 
 关于在&#x200B;**[!UICONTROL 自动定位]**&#x200B;中构建模型，请记住以下几点：
 

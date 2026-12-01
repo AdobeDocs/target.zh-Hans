@@ -1,8 +1,10 @@
 ---
 keywords: 访客轮廓;Target 访客轮廓
-description: 了解如何在 [!DNL Adobe Target] 中创建受众，以定位满足特定配置文件参数（如new或returning visitor、category affinity等）的访客。
+description: 了解如何在[!DNL Adobe Target]中创建受众，以定位满足特定配置文件参数（如new或returning visitor、category affinity等）的访客。
 title: 我是否可以定位满足特定配置文件参数的访客？
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: aca45b80-660d-4b8e-a0d7-84627b8fd77b
 TQID: https://experienceleague.adobe.com/lGNJLzHHa7aBUY3ZzJUU-9I8aPNsZgye1zmnN2mGHc4
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 250
+source-wordcount: '251'
 ht-degree: 36%
-
 ---
-
 # 访客轮廓
 
 在[!DNL Adobe Target]中创建受众以定位满足特定配置文件参数的访客。
@@ -59,4 +59,4 @@ ht-degree: 36%
 * 创建受众
 * 定义受众类别
 
->[!VIDEO](https://video.tv.adobe.com/v/3507778?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)

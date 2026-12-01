@@ -3,6 +3,8 @@ keywords: Experience Cloud;登录;语言;默认 ui 语言;默认语言
 description: 了解如何从Adobe Experience Cloud访问[!DNL Target]、设置默认组织以及更改[!DNL Target]用户界面和文档的语言。
 title: 如何从Adobe Experience Cloud访问[!DNL Target]？
 feature: Overview
+role: User
+level: Beginner
 exl-id: a5ac8d33-69c3-4e21-9f0f-baab430a6b76
 TQID: 'https://experienceleague.adobe.com/VieoyNb4CtBWO7peyZlJOxfFzTUbbHJvvrcg4yyfWis'
 product_v2:
@@ -17,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '370'
 ht-degree: 46%

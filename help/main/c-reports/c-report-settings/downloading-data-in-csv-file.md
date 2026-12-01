@@ -3,6 +3,8 @@ keywords: 报表;下载报表;CSV;成功量度;订单详细信息
 description: 了解如何以CVS格式从Adobe [!DNL Target]活动下载数据，以便快速导入到Excel、Access或其他数据分析程序中。
 title: 如何以CSV文件下载报表数据？
 feature: Reports
+role: User
+level: Intermediate
 exl-id: b4387184-8730-4367-8bc3-52d8fbe2583e
 TQID: 'https://experienceleague.adobe.com/-1FEosKnw-h8hRoK-VTO9VZsi5vIghnMnZp-fUUXo2U'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '738'
 ht-degree: 35%

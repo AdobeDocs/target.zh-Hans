@@ -1,8 +1,10 @@
 ---
 keywords: 亲和度;类别亲和度
-description: 了解 [!DNL Adobe Target] 中的类别亲和度，该功能可自动捕获用户访问的类别，然后计算用户对该类别的喜爱程度，从而可以对用户进行定位和细分。
+description: 了解[!DNL Adobe Target]中的类别亲和度，该功能可自动捕获用户访问的类别，然后计算用户对该类别的喜爱程度，从而可以对用户进行定位和细分。
 title: 什么是类别亲和度？
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: 9478a7fb-e4b5-46d9-be73-b72cb99c3e5e
 TQID: https://experienceleague.adobe.com/B5H-MhD005gmDbRErDOmfifwk-WIsOubWUYpQagRKgU
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 880
+source-wordcount: '881'
 ht-degree: 57%
-
 ---
-
 # 类别亲和力
 
 [!DNL Adobe Target]中的类别亲和度功能会自动捕获用户访问您网站上的类别，然后计算用户对每个类别的喜爱程度，从而可以对用户进行定位和细分。 类别亲和度有助于确保内容被定位到最有可能对该信息做出回应的访客。
@@ -35,7 +35,7 @@ ht-degree: 57%
 
 根据对您的产品类别进行访问的频率和近期情况，会记录用户所具有的类别亲和度（如果有）。 类别亲和度可用于为活动定位访客群体。
 
-您可以在配置文件脚本中使用`user.categoryAffinities[]`以返回访客填充的一组喜好。 有关详细信息，请参阅配置文件属性[&#128279;](/help/main/c-target/c-visitor-profile/profile-parameters.md#objects)中的对象和方法下的user.categoryAffinities。
+您可以在配置文件脚本中使用`user.categoryAffinities[]`以返回访客填充的一组喜好。 有关详细信息，请参阅配置文件属性](/help/main/c-target/c-visitor-profile/profile-parameters.md#objects)中的对象和方法下的[user.categoryAffinities。
 
 >[!IMPORTANT]
 >

@@ -3,6 +3,8 @@ keywords: 创建体验;体验创建;优先级;受众;体验;可视化体验编�
 description: 了解如何使用[!DNL Adobe Target] [!UICONTROL 可视化体验编辑器] (VEC)在[!UICONTROL 体验定位] (XT)活动中的页面上创建和编辑体验。
 title: 如何在[!UICONTROL 体验定位]活动中创建体验？
 feature: Experience Targeting
+role: User
+level: Intermediate
 exl-id: ec3fcd93-5557-4f69-8f9c-4d00569188ad
 TQID: 'https://experienceleague.adobe.com/neRp-1hK4qnksT5dJA-A3HD-ShbbpuL2bjkB4He8qPQ'
 product_v2:
@@ -19,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '900'
 ht-degree: 16%
@@ -44,7 +46,7 @@ ht-degree: 16%
 
 ![“所有访客”受众](/help/main/c-activities/t-experience-target/t-xt-create/assets/all-visitors-new.png)
 
-1. 选择要更改的元素，然后进行所需的更改。 您现在所做的任何更改均适用于&#x200B;**[!UICONTROL 体验A]**。
+1. Select要更改的元素并进行所需的更改。 您现在所做的任何更改均适用于&#x200B;**[!UICONTROL 体验A]**。
 
    将鼠标悬停在页面上的元素上时，这些元素会高亮显示。 任何高亮显示的元素都可以使用 VEC 进行更改。 有关为更改体验而可对元素执行的操作列表，请参阅[可视化体验编辑器选项](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md)。
 
@@ -52,7 +54,7 @@ ht-degree: 16%
    >
    >默认情况下，VEC 不允许更改包含 JavaScript 的元素，如旋转横幅。 您可以禁用JavaScript以使用VEC更改这些元素。
 
-1. 若要创建其他体验，请单击“添加”**&#x200B;**（![“添加”按钮](/help/main/assets/icons/Add.svg)）。
+1. 若要创建其他体验，请单击“添加”****（![“添加”按钮](/help/main/assets/icons/Add.svg)）。
 
    此时会显示&#x200B;**[!UICONTROL 添加受众]**&#x200B;对话框。 要将体验定位到某个受众，请在添加体验之前选择该受众。
 
@@ -68,11 +70,11 @@ ht-degree: 16%
 
    +++
 
-1. 选择一个或多个要使用体验定位的受众，然后单击&#x200B;**[!UICONTROL 分配受众]**。
+1. 使用Select体验定位一个或多个受众，然后单击&#x200B;**[!UICONTROL 分配受众]**。
 
    **[!UICONTROL 体验B]**&#x200B;现在如上图所示，并且此体验已定位到相应的受众。
 
-1. 选择要为此体验更改的元素，并进行所需的更改，如步骤1中所述。
+1. Select要更改此体验的元素并进行所需的更改，如步骤1中所述。
 
 1. 根据需要重复上述步骤以创建更多目标体验。
 

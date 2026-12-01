@@ -3,10 +3,12 @@ keywords: Adobe Target；Co-worker；AI；技能；试验；推荐
 title: Adobe Target的同事技能
 description: 了解可用于Adobe Target的同事技能，包括活动发现、测试创建、分析、受众构成和建议疑难解答。
 feature: Overview
+role: User
+level: Beginner, Intermediate
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
     internal-label: Target
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '799'
 ht-degree: 2%
@@ -25,7 +27,7 @@ ht-degree: 2%
 [!DNL Adobe Target] MCP工具和协同工作将单独进行记录，并提供不同的功能：
 
 * [目标MCP](../c-integrating-target-with-mac/mcp/target-mcp-tools-reference.md)记录直接MCP服务器公开的各个工具，包括其支持的活动类型、参数、权限以及读取或写入范围。
-* [Co-worker](https://experienceleague.adobe.com/zh-hans/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/use-cases/overview#target-activities-and-audiences)提供了一个单独的自然语言编排层，可以组合功能并应用其他工作流。
+* [Co-worker](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/use-cases/overview#target-activities-and-audiences)提供了一个单独的自然语言编排层，可以组合功能并应用其他工作流。
 
 下表是对相关功能的高层次比较。
 

@@ -3,6 +3,8 @@ keywords: 可视化体验编辑器选项；体验编辑器选项；体验选项�
 description: 浏览[!DNL Adobe Target] [!UICONTROL 可视化体验编辑器] (VEC)中可用的选项。
 title: 如何使用[!UICONTROL 可视化体验编辑器] (VEC)选项？
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: 50993d6c-5025-488a-8b33-9ed7c142de6e
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -10,7 +12,7 @@ product_v2:
 feature_v2:
   - id: f7501c88-b36a-590b-9cc4-dea607bda94b
     internal-label: Visual Experience Composer (VEC)
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '3014'
 ht-degree: 55%
@@ -221,7 +223,7 @@ ht-degree: 55%
 
 ### [!UICONTROL 优惠决策]
 
-添加在 [!DNL Adobe Journey Optimizer]&#x200B;[&#128279;](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioniong/get-started/starting-offer-decisioning.html?lang=zh-Hans){target=_blank}中创建的选件，以使用Offer Decisioning向客户提供最佳选件和体验。
+添加在 [!DNL Adobe Journey Optimizer]](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioniong/get-started/starting-offer-decisioning.html){target=_blank}中创建的[选件，以使用Offer Decisioning向客户提供最佳选件和体验。
 
 **注意：**&#x200B;此选项仅在编辑或创建[手动[!UICONTROL A/B测试]](/help/main/c-activities/t-test-ab/test-ab.md#types)或[[!UICONTROL 体验定位]](/help/main/c-activities/t-experience-target/experience-target.md) (XT)活动时可用。 此选项不适用于其他活动类型。
 
@@ -253,7 +255,7 @@ ht-degree: 55%
 
 ### [!UICONTROL 优惠决策]
 
-添加在 [!DNL Adobe Journey Optimizer]&#x200B;[&#128279;](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioniong/get-started/starting-offer-decisioning.html?lang=zh-Hans){target=_blank}中创建的选件，以使用Offer Decisioning向客户提供最佳选件和体验。
+添加在 [!DNL Adobe Journey Optimizer]](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioniong/get-started/starting-offer-decisioning.html){target=_blank}中创建的[选件，以使用Offer Decisioning向客户提供最佳选件和体验。
 
 **注意：**&#x200B;此选项仅在编辑或创建[手动[!UICONTROL A/B测试]](/help/main/c-activities/t-test-ab/test-ab.md#types)或[[!UICONTROL 体验定位]](/help/main/c-activities/t-experience-target/experience-target.md) (XT)活动时可用。 此选项不适用于其他活动类型。
 
@@ -285,7 +287,7 @@ ht-degree: 55%
 
 ### [!UICONTROL 优惠决策]
 
-添加在 [!DNL Adobe Journey Optimizer]&#x200B;[&#128279;](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioniong/get-started/starting-offer-decisioning.html?lang=zh-Hans){target=_blank}中创建的选件，以使用Offer Decisioning向客户提供最佳选件和体验。
+添加在 [!DNL Adobe Journey Optimizer]](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioniong/get-started/starting-offer-decisioning.html){target=_blank}中创建的[选件，以使用Offer Decisioning向客户提供最佳选件和体验。
 
 **注意：**&#x200B;此选项仅在编辑或创建[手动[!UICONTROL A/B测试]](/help/main/c-activities/t-test-ab/test-ab.md#types)或[[!UICONTROL 体验定位]](/help/main/c-activities/t-experience-target/experience-target.md) (XT)活动时可用。 此选项不适用于其他活动类型。
 
@@ -311,9 +313,9 @@ ht-degree: 55%
 
 ### [!UICONTROL HTML选件]
 
-从[!UICONTROL 内容库]中选择其他选件。
+Select是与[!UICONTROL 内容库]不同的选件。
 
-**注意：**&#x200B;[!DNL Target]HTML 产品建议存储在 服务器上。
+**注意：**[!DNL Target]HTML 产品建议存储在 服务器上。
 
 HTML选件最长可达256 KB。
 
@@ -375,7 +377,7 @@ HTML选件最长可达256 KB。
 
 ## 注意事项 {#considerations}
 
-* 如果产品建议包含 HTML 内容，请参阅 [at.js 工作原理](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=zh-Hans){target=_blank}中的“at.js 如何渲染包含 HTML 内容的产品建议”了解更多信息。
+* 如果产品建议包含 HTML 内容，请参阅 [at.js 工作原理](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html){target=_blank}中的“at.js 如何渲染包含 HTML 内容的产品建议”了解更多信息。
 
 ## 自定义元素支持 {#custom}
 
@@ -385,7 +387,7 @@ VEC支持[Web组件](https://developer.mozilla.org/en-US/docs/Web/Web_Components
 >
 >[at.js版本](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html){target=_blank} 2.7.0（或更高版本）{target=_blank}支持自定义元素的VEC支持。 确保您的网站已部署所需的版本。 如果您使用的是[可视化体验编辑器助手扩展](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/vec-helper-browser-extension.md)，则还必须部署所需的at.js版本。 上述VEC选项不可见，并且无法与不受支持的at.js版本一起使用。
 >
->[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=zh-Hans){target=_blank}当前不支持自定义元素的VEC支持。
+>[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html){target=_blank}当前不支持自定义元素的VEC支持。
 
 自定义事件和自定义事件内支持大多数VEC操作，但以下除外：
 

@@ -3,6 +3,8 @@ keywords: MVT;多变量测试;多变量测试最佳实践;MVT 最佳实践;MVT �
 description: 了解如何改进性能、避免问题以及纠正在[!DNL Adobe Target]中创建和运行[!UICONTROL 多变量测试]活动时可能发生的已知问题。
 title: '[!UICONTROL 多变量测试]活动的最佳实践是什么？'
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: bcd15517-1b5f-4425-9404-1d7dd0689e28
 TQID: 'https://experienceleague.adobe.com/nQEf5GZ8-zVZakygPtMAYWk-xoJPdcycFbzCNKTqJ-k'
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0ae6991a6a86854bd64a632070a1fcbe544cc606
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '868'
 ht-degree: 30%

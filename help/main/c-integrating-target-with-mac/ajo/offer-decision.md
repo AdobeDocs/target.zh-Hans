@@ -1,8 +1,10 @@
 ---
 keywords: 可视化体验编辑器选项；体验编辑器选项；体验选项；优惠决策；offer decisioning；ajo；journey optimizer
-description: 了解如何将在 [!DNL Adobe Journey Optimizer] 中创建的优惠决策添加到活动中。
+description: 了解如何将在[!DNL Adobe Journey Optimizer]中创建的优惠决策添加到活动中。
 title: 如何使用优惠决策？
 feature: Integrations
+role: User
+level: Intermediate
 exl-id: cec46d5c-bb5e-4cc9-8785-370f158d3f8e
 badge: label="旧版" type="Informative"
 TQID: https://experienceleague.adobe.com/xEae4As4rNbPv-an3Iu8PCMzxftSAmN4iu0PEq6VDFQ
@@ -26,13 +28,11 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7ececdaa52eb07e65f62723a09961f1471921e1a
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 1018
-ht-degree: 3%
-
+source-wordcount: '1019'
+ht-degree: 4%
 ---
-
 # 使用产品建议决策
 
 将[!DNL Adobe Target]与[!DNL Adobe Journey Optimizer]优惠决策结合使用，以确定下次如何为网页版和移动版访问者提供最佳优惠。
@@ -41,7 +41,7 @@ ht-degree: 3%
 
 有关[!DNL Adobe Journey Optimizer]和优惠决策的详细信息，请参阅&#x200B;*[!DNL Journey Optimizer]*&#x200B;文档中的以下主题：
 
-* [Journey Optimizer入门](https://experienceleague.adobe.com/docs/journey-optimizer/using/get-started/get-started.html?lang=zh-Hans)
+* [Journey Optimizer入门](https://experienceleague.adobe.com/docs/journey-optimizer/using/get-started/get-started.html)
 
 * [关于决策管理](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioning/get-started-decision/starting-offer-decisioning.html?lang=zh-Hans)
 
@@ -49,7 +49,7 @@ ht-degree: 3%
 
 要在[!DNL Target]中使用优惠决策，您需要以下各项：
 
-* 使用[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=zh-Hans){target=_blank}实现的[!DNL Adobe Target Standard]或[!DNL Adobe Target Premium]。
+* 使用[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html){target=_blank}实现的[!DNL Adobe Target Standard]或[!DNL Adobe Target Premium]。
 
   在使用at.js或其他[!DNL Target] SDK实施[!DNL Target]时，该功能不可用。
 
@@ -92,15 +92,15 @@ ht-degree: 3%
 
    可视化体验编辑器中的![选项菜单](assets/options-menu.png)
 
-1. 在VEC右侧的&#x200B;**[!UICONTROL 添加优惠决策]**&#x200B;边栏中，选择所需的沙盒，然后单击选择优惠决策.placement。
+1. 在VEC右侧的&#x200B;**[!UICONTROL 添加优惠决策]**&#x200B;边栏中，选择所需的沙盒，然后单击Select优惠决策.placement。
 
-   [!DNL Adobe Experience Platform]中的[沙盒](https://experienceleague.adobe.com/docs/experience-platform/sandbox/ui/overview.html?lang=zh-Hans){target=_blank}允许您将实例分区到虚拟环境中。 例如，您可能有一个生产环境和一个暂存环境。 [!DNL Adobe Journey Optimizer]中的[版面](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioning/create-components/creating-placements.html?lang=zh-Hans){target=_blank}有助于确保在正确的位置显示正确的选件内容。
+   [!DNL Adobe Experience Platform]中的[沙盒](https://experienceleague.adobe.com/docs/experience-platform/sandbox/ui/overview.html){target=_blank}允许您将实例分区到虚拟环境中。 例如，您可能有一个生产环境和一个暂存环境。 [!DNL Adobe Journey Optimizer]中的[版面](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioning/create-components/creating-placements.html){target=_blank}有助于确保在正确的位置显示正确的选件内容。
 
    ![添加优惠决策对话框中的沙盒和投放位置下拉列表](/help/main/c-integrating-target-with-mac/ajo/assets/sandbox-placement.png)
 
-1. 选择所需的优惠版面和优惠决策，然后单击&#x200B;**[!UICONTROL 添加]**。
+1. Select所需的优惠版面和优惠决策，然后单击&#x200B;**[!UICONTROL 添加]**。
 
-   ![选择优惠决策对话框](/help/main/c-integrating-target-with-mac/ajo/assets/select-offer-decision.png)
+   ![Select优惠决策对话框](/help/main/c-integrating-target-with-mac/ajo/assets/select-offer-decision.png)
 
    您的网站显示在VEC中，您可以在其中的[!UICONTROL 修改]边栏中看到新创建的优惠决策。 您可以单击[!UICONTROL 优惠决策]边栏底部的[!UICONTROL 优惠预览]下的优惠以查看优惠决策。
 
@@ -118,7 +118,7 @@ ht-degree: 3%
 
 处理优惠决策时，请考虑以下信息：
 
-* offer decisioning集成适用于基于[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=zh-Hans){target=_blank}的[!DNL Target]实施。 在使用at.js或其他[!DNL Target] SDK实施[!DNL Target]时，此功能不可用。
+* offer decisioning集成适用于基于[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html){target=_blank}的[!DNL Target]实施。 在使用at.js或其他[!DNL Target] SDK实施[!DNL Target]时，此功能不可用。
 
 * [!DNL Target]/[!DNL Adobe Journey Optimizer]集成仅支持[手动[!UICONTROL A/B测试]](/help/main/c-activities/t-test-ab/test-ab.md#types)和[[!UICONTROL 体验定位]](/help/main/c-activities/t-experience-target/experience-target.md) (XT)活动。 此功能不适用于其他活动类型。
 

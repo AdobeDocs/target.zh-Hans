@@ -3,6 +3,8 @@ keywords: 欢迎套件;target 欢迎套件;简介;简介;快速入门
 description: 从他人的错误中汲取经验教训，以使您在使用Adobe [!DNL Target]作为测试和个性化策略的一部分时不犯相同的错误。
 title: 使用[!DNL Target]的常见错误是什么？如何避免它们？
 feature: Overview
+role: User
+level: Beginner
 exl-id: 17f379bd-81d7-4f4e-b08d-aee42fe5e81f
 TQID: 'https://experienceleague.adobe.com/AKPsKnKLbro9zbfYTwUXvSq9MJ0ObQoWWHkPH6PYGos'
 product_v2:
@@ -23,7 +25,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '404'
 ht-degree: 80%

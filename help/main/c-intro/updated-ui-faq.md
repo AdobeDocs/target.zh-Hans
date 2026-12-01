@@ -3,6 +3,8 @@ keywords: target用户界面；用户界面；ui；常见问题解答；faq
 description: 有关更新的[!DNL Target]t用户界面的问答。
 title: 在哪里可以找到有关更新的[!DNL Target] UI的常见问题解答？
 feature: Overview
+role: User, Admin, Developer
+level: Intermediate
 exl-id: 75db4791-ca51-472d-99dd-583f7a74b222
 TQID: 'https://experienceleague.adobe.com/yMMNq7GL-lvpzJL9nw9mPm8QHmp0A0hgDK3spB1Z2r0'
 product_v2:
@@ -33,7 +35,7 @@ topic_v2:
     internal-label: Measurement
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '2022'
 ht-degree: 1%

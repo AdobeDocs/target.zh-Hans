@@ -3,6 +3,8 @@ keywords: 定位；可视化体验编辑器；白名单；允许列表；增强�
 description: 了解如何解决在某些情况下[!DNL Target] [!UICONTROL 可视化体验编辑器] (VEC)和[!UICONTROL 增强型体验编辑器] (EEC)中有时出现的问题。
 title: 如何解决与[!UICONTROL 可视化体验编辑器]和[!UICONTROL 增强型体验编辑器]相关的问题？
 feature: Visual Experience Composer (VEC)
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: d829cd63-950f-4bb4-aa58-0247f85de383
 TQID: 'https://experienceleague.adobe.com/4v7Qe-Yzjke-GceUSRDO2SMZGkxvrkdsSXQt8TR-bic'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1218'
 ht-degree: 13%

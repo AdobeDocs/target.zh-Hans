@@ -3,6 +3,8 @@ keywords: 轮廓脚本;轮廓脚本属性;轮廓脚本最佳实践;调试;调试
 description: 了解访客专属的一些属性，这些属性存储在访客的配置文件中，以提供可在您的Adobe [!DNL Target]活动中使用的信息。
 title: 什么是轮廓属性？
 feature: Audiences
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: 6c689629-bbd3-461e-9a68-5b16d4eb4250
 TQID: https://experienceleague.adobe.com/jW4BCxf12N2GRN4ZsxNR1xBd0upkEc-FjuTEQ4KvKis
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '2523'
 ht-degree: 86%
@@ -49,7 +51,7 @@ ht-degree: 86%
 
    | 参数类型 | 描述 |
    |--- |--- |
-   | mbox | 在创建 mbox 时通过页面代码直接传入。 请参阅&#x200B;*Target开发人员指南*&#x200B;中的[将参数传递到全局Mbox](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html?lang=zh-Hans){target=_blank}。<P>**注意**：[!DNL Target] 对于每个 mbox 调用有 50 个唯一轮廓属性的限制。 如果必须将超过50个配置文件属性传递到[!DNL Target]，请使用[!UICONTROL 配置文件更新API]方法传递它们。 有关详细信息，请参阅&#x200B;*Target开发人员指南*&#x200B;中的[更新配置文件](https://experienceleague.adobe.com/docs/target-dev/developer/api/profile-apis/profile-api-overview.html?lang=zh-Hans){target=_blank}。 |
+   | mbox | 在创建 mbox 时通过页面代码直接传入。 请参阅&#x200B;*Target开发人员指南*&#x200B;中的[将参数传递到全局Mbox](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html){target=_blank}。<P>**注意**：[!DNL Target] 对于每个 mbox 调用有 50 个唯一轮廓属性的限制。 如果必须将超过50个配置文件属性传递到[!DNL Target]，请使用[!UICONTROL 配置文件更新API]方法传递它们。 有关详细信息，请参阅&#x200B;*Target开发人员指南*&#x200B;中的[更新配置文件](https://experienceleague.adobe.com/docs/target-dev/developer/api/profile-apis/profile-api-overview.html){target=_blank}。 |
    | 轮廓 | 直接使用 JavaScript 代码段定义。 这些代码段可存储运行总计，如消费者消费的总金额，并在每次 mbox 请求时执行这些代码段。 请参阅以下&#x200B;*轮廓脚本属性*。 |
 
 ## 轮廓脚本属性 {#concept_8C07AEAB0A144FECA8B4FEB091AED4D2}
@@ -192,7 +194,7 @@ if (mbox.name == 'Track_Interest') {
 
 **是否可以使用配置文件脚本捕获位于数据层中的页面信息？**
 
-由于配置文件脚本在服务器端执行，因此它们无法直接读取页面。 数据必须通过mbox请求或将数据传入Target[&#128279;](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html?lang=zh-Hans){target=_blank}的其他方法传入。 当数据进入 [!DNL Target] 之后，轮廓脚本可按照 mbox 参数或轮廓参数的形式读取数据。
+由于配置文件脚本在服务器端执行，因此它们无法直接读取页面。 数据必须通过mbox请求或将数据传入Target](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html){target=_blank}的其他[方法传入。 当数据进入 [!DNL Target] 之后，轮廓脚本可按照 mbox 参数或轮廓参数的形式读取数据。
 
 ## 脚本轮廓参数的 JavaScript 参考
 
@@ -301,4 +303,4 @@ else if (mbox.param("adobeQA"))
 * 使用“可用令牌”菜单访问可用选项
 * 启用和禁用配置文件脚本
 
->[!VIDEO](https://video.tv.adobe.com/v/3507915?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/17394)

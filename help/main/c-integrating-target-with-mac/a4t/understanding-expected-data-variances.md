@@ -3,6 +3,8 @@ keywords: 数据差异;Analytics;区别;差异;A4T;Analytics for Target;Analytic
 description: 了解Adobe [!DNL Target]与Analytics之间不使用可完全消除数据差异的Analytics for [!DNL Target] (A4T)时的预期数据差异。
 title: Analytics与A4T之间的预期数据差异是什么？
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate
 exl-id: 9e63f309-8ec1-4ed5-a1f9-6c3098a7b8f6
 TQID: 'https://experienceleague.adobe.com/ElzOVANCbFvKaQX5D9-gyhWTjAA1rRU1BZZj-tkpdQg'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '732'
 ht-degree: 45%

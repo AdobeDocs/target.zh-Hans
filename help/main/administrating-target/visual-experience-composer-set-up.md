@@ -4,6 +4,7 @@ description: 了解如何通过指定其常规设置、移动设备视区配置�
 title: 如何配置可视化体验编辑器(VEC)？
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: cf6c9ece-6745-477e-81ac-a3e9a9fddb09
 TQID: https://experienceleague.adobe.com/E1ck4-aG4txqaFLs3t3-8bN-BQIoY8stRASTRJfhZMY
 product_v2:
@@ -35,7 +36,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 553aa8fb523a62f72f0e2be7d7fd1b4eb663da6b
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '777'
 ht-degree: 32%
@@ -141,4 +142,4 @@ ht-degree: 32%
 
 * 介绍 [!DNL Target Standard] 中可用的帐户设置
 
->[!VIDEO](https://video.tv.adobe.com/v/3507633?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/17379)

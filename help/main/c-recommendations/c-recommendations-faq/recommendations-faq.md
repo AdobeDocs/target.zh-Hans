@@ -2,8 +2,10 @@
 keywords: 故障诊断;常见问题解答;FAQ;推荐;特殊字符;属性权重;内容相似度
 description: 查看有关[!DNL Target Recommendations]活动的常见问题和答案的列表。
 title: 可在何处找到关于[!DNL Recommendations]的问答？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
 feature: Recommendations
+role: User, Developer
+level: Intermediate
 exl-id: aaa52923-1c2d-44ae-bd89-671329222077
 TQID: 'https://experienceleague.adobe.com/Hz37Dp21q-25Pj6mmbiaGqONY14eImVB9Ebz8VH9hMA'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '3560'
 ht-degree: 10%
@@ -156,7 +158,7 @@ ht-degree: 10%
 
 可用的标准取决于当前类别。 创建推荐选件时，算法选取器根据类别ID显示标准。 如果应用标准的位置不包含类别ID，则算法选择器中不会提供某些标准。 如果使用了mbox中存在类别ID的位置，则标准选取器包含所有适用的标准。
 
-[!DNL Target]具有[筛选不兼容的标准](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=zh-Hans){target=_blank}设置，该设置控制算法选取器的智能筛选。 要访问&#x200B;**[!UICONTROL 筛选不兼容的标准]**&#x200B;设置，请单击&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL 推荐]**。
+[!DNL Target]具有[筛选不兼容的标准](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank}设置，该设置控制算法选取器的智能筛选。 要访问&#x200B;**[!UICONTROL 筛选不兼容的标准]**&#x200B;设置，请单击&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL 推荐]**。
 
 将“筛选不兼容的标准”选项突出显示的![Recommendations设置页面](assets/recs_settings_filter.png)
 
@@ -250,7 +252,7 @@ names.push("$escaper.escapeJavaScript($entity4.name)")
 
 +++ 在[!DNL Adobe Recommendations Classic]中创建的算法能否在[!DNL Recommendations Premium]中使用？
 
-[!DNL Recommendations Premium] 不支持 [!DNL Recommendations Classic] 中创建的算法。 旧算法可能在[!DNL Target Premium]中可用，但在[!DNL Target Premium] UI中停用或删除活动时，它可能会产生同步问题。 有关这两种解决方案之间差异的更多信息，请参阅 [!DNL Target Premium]&#x200B;[&#128279;](/help/main/c-recommendations/c-recommendations-faq/recommendations-classic-versus-recommendations-activities-target-premium.md)中的[!DNL Recommendations Classic] 与 [!DNL Recommendations] 活动。
+[!DNL Recommendations Premium] 不支持 [!DNL Recommendations Classic] 中创建的算法。 旧算法可能在[!DNL Target Premium]中可用，但在[!DNL Target Premium] UI中停用或删除活动时，它可能会产生同步问题。 有关这两种解决方案之间差异的更多信息，请参阅 [!DNL Target Premium]](/help/main/c-recommendations/c-recommendations-faq/recommendations-classic-versus-recommendations-activities-target-premium.md)中的[[!DNL Recommendations Classic] 与 [!DNL Recommendations] 活动。
 
 +++
 

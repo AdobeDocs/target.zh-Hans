@@ -3,6 +3,8 @@ keywords: 基于表单的体验编辑器;基于表单的编辑器;细化
 description: 了解如何使用Adobe [!DNL Target]基于表单的体验编辑器来创建非可视化体验。 当VEC不可用或不实用时，使用此编辑器。
 title: 如何使用基于表单的体验编辑器？
 feature: Form-based Experience Composer
+role: User
+level: Intermediate
 exl-id: d06a271b-f058-4c83-af75-da2a29774967
 TQID: 'https://experienceleague.adobe.com/X67IwQIWaOUNZECFjyXCAFsxEr3-FunVIhlRugKsWm8'
 product_v2:
@@ -21,141 +23,132 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: '990'
-ht-degree: 35%
+source-wordcount: '891'
+ht-degree: 4%
 ---
-# 基于表单的体验编辑器
+# 基于表单的体验编辑器 {#form-experience-composer}
 
-[!DNL Adobe Target] [!UICONTROL 基于表单的体验编辑器]是非可视化体验和选件创建界面，当[!UICONTROL 可视化体验编辑器] (VEC)不可用或不实用时，它有助于创建在[!UICONTROL A/B测试]、[!UICONTROL 体验定位]、[!UICONTROL Automated Personalization]和[!UICONTROL 推荐]活动中使用的体验。 例如，您可以使用基于表单的体验编辑器创建在电子邮件、网亭和语音助手中交付的体验和选件。
+>[!BEGINSHADEBOX]
 
-如果您正在创建[!UICONTROL 推荐]活动，则没有体验。 需选择您的标准和设计。 如果选择多个标准或设计，[!UICONTROL Target]将自动生成体验。
+**在此页面上：**&#x200B;了解如何使用[!DNL Adobe Target] **[!UICONTROL 基于表单的体验编辑器]**&#x200B;为活动创建体验和选件。
 
-1. 单击&#x200B;**[!UICONTROL 创建活动]**，然后选择要创建的活动类型。
+>[!ENDSHADEBOX]
 
-   [!UICONTROL 基于表单的体验编辑器]可用于[!UICONTROL A/B测试]、[!UICONTROL 体验定位]、[!UICONTROL Automated Personalization]和[!UICONTROL 推荐]活动。
+**[!UICONTROL 基于表单的体验编辑器]**&#x200B;是用于创建活动体验和选件的非可视化界面。 当&#x200B;**[!UICONTROL 可视化体验编辑器]** (VEC)不可用或不实用时，请将其用于&#x200B;**[!UICONTROL A/B测试]**、**[!UICONTROL 体验定位]**、**[!UICONTROL Automated Personalization]**&#x200B;和&#x200B;**[!UICONTROL 推荐]**&#x200B;活动，例如，在电子邮件、网亭和语音助手中投放体验和选件。
 
-1. 来自[!UICONTROL 创建活动]对话框的Select **[!UICONTROL 表单]**。
+**[!UICONTROL 推荐]**&#x200B;活动不包含体验。 相反，请选择标准和设计。 选择多个标准或设计时，[!DNL Target]会自动生成体验。
 
-1. （视情况而定）如果您是[Target Premium客户](/help/main/c-intro/intro.md#premium)，请从&#x200B;**[!UICONTROL 选择Workspace]**&#x200B;下拉列表中选择一个[工作区](/help/main/administrating-target/c-user-management/property-channel/property-channel.md)。
+## 打开编辑器
 
-   [[!UICONTROL 选择工作区]](/help/main/administrating-target/c-user-management/property-channel/property-channel.md)选项是[Target Premium](/help/main/c-intro/intro.md)功能，如果您的组织具有[!UICONTROL Target Standard]许可证，则可能无法显示。
+从活动创建对话框开始，打开&#x200B;**[!UICONTROL 基于表单的体验编辑器]**。
 
-1. 选择属性。
+1. 单击&#x200B;**[!UICONTROL 创建活动]**，然后选择活动类型： **[!UICONTROL A/B测试]**、**[!UICONTROL 体验定位]**、**[!UICONTROL Automated Personalization]**&#x200B;或&#x200B;**[!UICONTROL 推荐]**。
+
+1. 在&#x200B;**[!UICONTROL 创建活动]**&#x200B;对话框中，选择&#x200B;**[!UICONTROL 表单]**。
+
+   ![](assets/form_1.png)
+
+1. （视情况而定）对于[!DNL Target Premium]客户，请从&#x200B;**[!UICONTROL 选择Workspace]**&#x200B;下拉列表中选择一个[工作区](/help/main/administrating-target/c-user-management/property-channel/property-channel.md)。
+
+   **[!UICONTROL 选择Workspace]**&#x200B;选项是[[!DNL Target Premium]](/help/main/c-intro/intro.md#premium)功能，可能无法在[!DNL Target Standard]许可证中显示。
+
+1. Select资产。
 
 1. 单击&#x200B;**[!UICONTROL 创建]**。
 
-   [!UICONTROL 基于表单的体验编辑器]打开。
+   编辑器将打开。 **[!UICONTROL 推荐]**&#x200B;活动的屏幕不同，因为该活动类型没有体验。
 
-   如果您正在创建[!UICONTROL 推荐]活动，则此屏幕不同。 [!UICONTROL 推荐]活动不包含体验。
+## 配置活动
 
-1. &#x200B;
-   1. 单击&#x200B;**[!UICONTROL 重命名]**&#x200B;图标（![重命名图标](/help/main/assets/icons/MoreSmallListVert.svg)），单击&#x200B;**[!UICONTROL 重命名]**，指定活动的名称，然后单击&#x200B;**[!UICONTROL 保存]**。
+每个活动都需要一个名称、至少一个位置以及符合其条件的受众。
 
-   活动名称不能以下列任何字符开头：
+1. 单击&#x200B;**[!UICONTROL 重命名]**&#x200B;图标（![重命名图标](/help/main/assets/icons/MoreSmallListVert.svg)），单击&#x200B;**[!UICONTROL 重命名]**，输入活动的名称，然后单击&#x200B;**[!UICONTROL 保存]**。
 
-   | 字符 | 描述 |
-   |--- |--- |
-   | `=` | 等号 |
-   | `+` | 加号 |
-   | `-` | 减号 |
-   | `@` | @ 符号 |
+   {{activity-name-rules}}
 
-   活动名称不能包含以下任何字符序列：
+1. 从&#x200B;**[!UICONTROL Select位置]**&#x200B;下拉列表中，从可用位置列表中选择一个位置。
 
-   | 字符序列 | 描述 |
-   |--- |--- |
-   | ;= | 分号，等于 |
-   | ;+ | 分号，加号 |
-   | ;- | 分号，减号 |
-   | ;@ | 分号， At sign |
-   | ,= | 逗号，等于 |
-   | ,+ | 逗号，加号 |
-   | ,- | 逗号，减 |
-   | ,@ | 逗号， At sign |
-   | `[`&quot; | 左方括号，双引号 |
-   | &quot;`]` | 双引号，右方括号 |
-
-1. 选择位置。
-
-   单击[!UICONTROL Select位置]框时，将显示可用位置列表。 从这些位置中选择一个位置。
-
-   您还可以输入一个未在此处列出的位置。 如果尚未在页面上创建或查看 mbox，则可以使用此方法。 键入位置的名称。 输入尚不存在的位置时务必要仔细。 如果位置拼写或大小写与调用 mbox 时使用的拼写和大小写不匹配，则活动将无法交付。 手动输入的位置将保存到可用位置列表中。 下次尝试选择手动输入的位置时，该活动的[!UICONTROL Select位置]下拉列表中将提供该位置。
+   也可以输入未列出的位置，例如尚未在页面上创建或查看mbox时。 请仔细输入位置名称：如果拼写或大写与mbox调用不同，则活动不会交付。 手动输入的位置将保存到该活动的位置列表中，因此可以从&#x200B;**[!UICONTROL Select位置]**&#x200B;下拉列表中再次选择它。
 
    >[!NOTE]
    >
-   >在活动创建期间创建手动输入的位置不会自动创建新位置。 位置名称仅保存在活动的上下文中。 当存在内容投放调用时会创建位置。 在创建位置之后，还可以在其他活动中使用该位置，以便从可用位置的下拉列表中创建受众等。
+   >手动输入的位置仅保存在活动的上下文中。 它在进行内容投放调用时创建。 之后，它便可用于其他活动、受众和位置的其他下拉列表中。
 
-1. 单击&#x200B;**[!UICONTROL 添加受众细化]**，为此活动选择一个或多个[受众](/help/main/c-target/target.md#concept_A782F8481A5041EBA75103CB26376522)，然后单击&#x200B;**[!UICONTROL 完成]**。
+   ![](assets/form_2.png)
 
-   在[!UICONTROL 基于表单的体验编辑器]中，细化已替换为完整的受众功能。 现有活动的细化已迁移到[仅限活动的受众](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483)。
+1. 单击&#x200B;**[!UICONTROL 添加受众细化]**，选择一个或多个[受众](/help/main/c-target/target.md#concept_A782F8481A5041EBA75103CB26376522)，然后单击&#x200B;**[!UICONTROL 完成]**。
 
-1. 选择要在该位置中显示的内容类型。
+   在&#x200B;**[!UICONTROL 基于表单的体验编辑器]**&#x200B;中，完整的受众功能已取代细化。 现有活动的细化已迁移到[仅限活动的受众](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483)。
 
-1. 为选定的内容类型指定内容。
+## 将内容添加到位置 {#add-content}
 
-   **更改 HTML 产品建议：**&#x200B;选择一个 HTML 产品建议。
+从&#x200B;**[!UICONTROL 内容]**&#x200B;部分的高级菜单（![高级菜单图标](/help/main/assets/icons/MoreSmallList.svg)）中，选择要在位置中交付的内容类型，然后指定该内容。 可用的选项取决于活动类型。
 
-   **更改图像产品建议：**&#x200B;选择 Target 内容库中保存的某个图像。
+![](assets/form_3.png)
 
-   您还可以添加指向图像的链接（点进链接、目标链接、登陆链接，等等）。
+### Select现有内容
 
-   1. 单击[!UICONTROL 更改图像选件]。
-   1. 选择所需的图像，然后单击[!UICONTROL 编辑链接]。
-   1. 指定您网站上的所需 URL 或页面，然后单击[!UICONTROL 更新]。
+使用这些选项可交付[!DNL Target]中已存在的内容。
 
-   **更改 JSON 产品建议：**&#x200B;选择一个 JSON 产品建议。
+* **[!UICONTROL 更改HTML选件]**：选择现有的HTML选件。
+* **[!UICONTROL 更改JSON选件]**：选择现有的JSON选件。
+* **[!UICONTROL 更改图像选件]**：选择保存在[!DNL Target]内容库中的图像。 要添加指向图像的链接（点进、目标、登陆页面等），请执行以下操作：
 
-   **更改体验片段：**&#x200B;选择一个体验片段。 有关详细信息，请参阅[体验片段](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md)。
+  1. 单击&#x200B;**[!UICONTROL 更改图像选件]**。
+  1. Select图像，然后单击&#x200B;**[!UICONTROL 编辑链接]**。
+  1. 输入URL或选择网站的页面，然后单击&#x200B;**[!UICONTROL 更新]**。
 
-   **更改重定向选件：**&#x200B;选择一个重定向选件。 有关详细信息，请参阅[创建重定向选件](/help/main/c-experiences/c-manage-content/offer-redirect.md)。
+* **[!UICONTROL 更改体验片段]**：选择一个体验片段。 查看[体验片段](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md)。
+* **[!UICONTROL 更改内容片段]**：选择一个内容片段。 查看[内容片段](/help/main/c-integrating-target-with-mac/aem/content-fragments-aem.md)。
+* **[!UICONTROL 更改重定向选件]**：选择现有的重定向选件。 请参阅[创建重定向选件](/help/main/c-experiences/c-manage-content/offer-redirect.md)。
+* **[!UICONTROL 更改远程选件]**：选择现有的远程选件。 请参阅[创建远程选件](/help/main/c-experiences/c-manage-content/about-remote-offers.md)。
 
-   **更改远程选件：**&#x200B;选择一个远程选件。 有关详细信息，请参阅[创建远程选件](/help/main/c-experiences/c-manage-content/about-remote-offers.md)。
+### 创建新内容
 
-   **创建 HTML 产品建议:**
+使用这些选项可为该位置创建新的代码选件。
 
-   1. 单击[!UICONTROL 选件]，然后选择[!UICONTROL 代码选件]选项卡。
-   1. 单击[!UICONTROL 创建] > [!UICONTROL HTML选件]。
-   1. 键入产品建议名称。
-   1. 在代码框中键入或粘贴您的 HTML 代码。
-   1. 单击[!UICONTROL 保存]。
+**创建HTML选件：**
 
-   **创建 JSON 产品建议：**
+1. 从&#x200B;**[!UICONTROL 内容]**&#x200B;部分的高级菜单（![高级菜单图标](/help/main/assets/icons/MoreSmallList.svg)）中，单击&#x200B;**[!UICONTROL 创建HTML选件]**。
+1. 输入选件名称。
+1. 在&#x200B;**[!UICONTROL 代码]**&#x200B;框中输入或粘贴HTML代码。
+1. 单击&#x200B;**[!UICONTROL 保存]**。
 
-   1. 单击[!UICONTROL 选件]，然后选择[!UICONTROL 代码选件]选项卡。
-   1. 单击[!UICONTROL 创建] > [!UICONTROL JSON 选件]。
-   1. 键入产品建议名称。
-   1. 在代码框中键入或粘贴您的 JSON 代码。
-   1. 单击[!UICONTROL 保存]。
+**创建JSON选件：**
 
-   **添加推荐：**
+1. 从&#x200B;**[!UICONTROL 内容]**&#x200B;部分的高级菜单（![高级菜单图标](/help/main/assets/icons/MoreSmallList.svg)）中，单击&#x200B;**[!UICONTROL 创建JSON选件]**。
 
-   对于“推荐”活动，“内容”下拉列表提供了[!UICONTROL 添加推荐]选项。 单击&#x200B;**[!UICONTROL 添加推荐]**，然后选择页面类型。 接下来，按照界面中定义的常规步骤[创建“推荐”活动](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md)。
+1. 输入选件名称。
 
-   在基于表单的体验编辑器中选择推荐标准时，现在有一个指向所选标准卡片的直接链接，以便您快速方便地对标准进行编辑。
+1. 在&#x200B;**[!UICONTROL 代码]**&#x200B;框中输入或粘贴JSON代码。
 
-   在[!DNL Target]三步引导式工作流的[!UICONTROL 定位]页面中：
+1. 单击&#x200B;**[!UICONTROL 保存]**。
 
-   **添加优惠决策：**
+### 添加推荐或优惠决策
 
-   将在[!DNL Adobe Journey Optimizer] (AJO)中创建的选件添加到[!DNL Adobe Target]活动，以使用offer decisioning在您的网站或移动网站上向访客展示最佳的动态选件和体验。 此选项仅适用于手动[!UICONTROL A/B测试]和[!UICONTROL 体验定位] (XT)活动。
+* **[!UICONTROL 添加推荐]**：可用于&#x200B;**[!UICONTROL 推荐]**&#x200B;活动。 在Select中键入页面类型，然后执行界面的步骤。 所选标准卡片还包括用于编辑这些标准的直接链接。 请参阅[创建推荐活动](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md#create-recs-activity)。
+* **[!UICONTROL 添加优惠决策]**：可在三步引导式工作流的&#x200B;**[!UICONTROL 定位]**&#x200B;页面上找到，仅用于手动&#x200B;**[!UICONTROL A/B测试]**&#x200B;和&#x200B;**[!UICONTROL 体验定位]** (XT)活动。 将在[!DNL Adobe Journey Optimizer]中创建的选件添加到活动中，以便通过Offer Decisioning提供最佳的动态选件和体验。 请参阅[使用优惠决策](/help/main/c-integrating-target-with-mac/ajo/offer-decision.md)。
 
-   有关详细信息，请参阅[使用优惠决策](/help/main/c-integrating-target-with-mac/ajo/offer-decision.md)。
+## 完成活动
 
-1. （可选，适用于[!UICONTROL A/B测试]、[!UICONTROL Automated Personalization]和[!UICONTROL 体验定位]活动）要对其他位置重复执行此过程，请单击&#x200B;**[!UICONTROL 添加位置]**&#x200B;并配置位置和内容。
-1. 单击&#x200B;**[!UICONTROL 下一步]**，然后为您选择的活动类型完成常规的活动创建步骤。
+定义内容后，根据需要添加更多位置并继续活动工作流。
 
-* [创建 A/B 测试](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md)
-* [创建体验定位活动](/help/main/c-activities/t-experience-target/t-xt-create/xt-create.md#create-xt-activity)
-* [创建“推荐”活动](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md#create-recs-activity)
+1. （可选，适用于&#x200B;**[!UICONTROL A/B测试]**、**[!UICONTROL Automated Personalization]**&#x200B;和&#x200B;**[!UICONTROL 体验定位]**&#x200B;活动）要在其他位置交付内容，请单击&#x200B;**[!UICONTROL 添加位置]**，然后配置位置和内容。
+
+1. 单击&#x200B;**[!UICONTROL 下一步]**，然后完成该活动类型的其余步骤：
+
+   * [创建 A/B 测试](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md)
+   * [创建体验定位活动](/help/main/c-activities/t-experience-target/t-xt-create/xt-create.md#create-xt-activity)
+   * [创建“推荐”活动](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md#create-recs-activity)
 
 ## 培训视频：基于表单的编辑器![教程徽章](/help/main/assets/tutorial.png)
 
-以下视频演示了基于表单的编辑器。
+本视频演示了以下主题：
 
-* 使用基于表单的体验编辑器创建活动
-* 了解何时使用基于表单的体验编辑器，何时使用可视化体验编辑器
-* 使用细化来定位位置
+* 使用基于&#x200B;**[!UICONTROL 表单的体验编辑器]**&#x200B;创建活动。
+* 了解何时使用&#x200B;**[!UICONTROL 基于表单的体验编辑器]**，而不是&#x200B;**[!UICONTROL 可视化体验编辑器]**。
+* 使用细化来定位位置。
 
->[!VIDEO](https://video.tv.adobe.com/v/3507888?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/17390)

@@ -3,6 +3,8 @@ keywords: 多个受众;体验版本;锁定体验版本
 description: 了解如何在A/B活动中使用同一体验的版本定位不同的受众区段。
 title: 能否在A/B活动中使用多个体验版本？
 feature: A/B Tests
+role: User
+level: Intermediate, Experienced
 exl-id: 7afe36f0-ec46-4d63-bfff-45d2c8923a04
 TQID: 'https://experienceleague.adobe.com/FleyH-u5cWI5vku9E4-RMWeIc95WgPy-VQ-eytxka18'
 product_v2:
@@ -19,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 4876228feee28031373f7e0abe62a66b05b15274
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '488'
 ht-degree: 8%
@@ -56,7 +58,7 @@ ht-degree: 8%
 
    在配置具有多个版本的体验时，请按照以下步骤所述，为每个版本选择受众。
 
-1. 选择体验，然后单击&#x200B;**[!UICONTROL 配置]** > **[!UICONTROL 多个受众]**。
+1. Select体验，然后单击&#x200B;**[!UICONTROL 配置]** > **[!UICONTROL 多个受众]**。
 
 1. 在&#x200B;**[!UICONTROL 体验受众]**&#x200B;窗格中，单击&#x200B;**[!UICONTROL 添加受众]**&#x200B;图标（![添加图标](/help/main/assets/icons/Add.svg)），然后选择要定位的第一个受众。 对每个受众重复执行上述步骤。
 

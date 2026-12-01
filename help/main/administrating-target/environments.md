@@ -4,6 +4,7 @@ description: 了解如何使用Adobe [!DNL Target]中的环境来整理您的站
 title: 什么是环境？如何使用环境？
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: 820a116a-15f9-4ba0-94f3-8e35aa0f90da
 TQID: 'https://experienceleague.adobe.com/ve3zhtylLWwRv890FaptsA9shmINkioM6-Yrq-nmmm0'
 product_v2:
@@ -29,7 +30,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '711'
 ht-degree: 43%
@@ -72,7 +73,7 @@ ht-degree: 43%
 >
 >[!DNL Recommendations]如果主机变换主机组，则 用户必须重建自己的行为数据库和产品数据库。
 >
->如果在 [!DNL Adobe Experience Platform] 数据流[&#128279;](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=zh-Hans#target){target=_blank}中指定了默认环境，则此设置将覆盖[!DNL Target]中的设置。
+>如果在 [!DNL Adobe Experience Platform] 数据流](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=en#target){target=_blank}中指定了[默认环境，则此设置将覆盖[!DNL Target]中的设置。
 
 ## 更改环境的名称 {#section_9F5F94285F8E495E9CE69810CE94CA08}
 

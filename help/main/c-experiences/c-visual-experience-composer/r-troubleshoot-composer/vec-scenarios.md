@@ -3,6 +3,8 @@ keywords: 推荐
 description: 浏览一些常见方案，这些方案显示了在可视化体验编辑器(VEC)中对页面所做的更改如何影响Adobe Target显示体验的功能。
 title: 哪些是常见的页面修改方案？
 feature: Visual Experience Composer (VEC)
+role: Developer
+level: Experienced
 exl-id: 7a05fbf9-3427-436e-a54f-4f1dd16d885a
 TQID: 'https://experienceleague.adobe.com/BI2SnUU5ilCf0auld15q1rpCrnLoPEwbe1fZO6G1quc'
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '626'
 ht-degree: 4%

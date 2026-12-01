@@ -3,6 +3,8 @@ keywords: 定位；受众筛选器；受众；筛选器
 description: 了解如何在[!DNL Adobe Target]中使用受众筛选器查看共享特征的访客的数据。
 title: 能否将受众筛选器用于报表？
 feature: Audiences
+role: User
+level: Intermediate
 exl-id: af8dae97-4b10-4edb-a0e6-0d8daf2f0d22
 TQID: https://experienceleague.adobe.com/7h16ay64Y1IVu2CbkEJny-rnGms80q8X7G6gOM1P900
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 745fabd3cd19cc2b076314c1ee1e97d1914a0007
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '479'
 ht-degree: 59%

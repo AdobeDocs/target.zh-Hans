@@ -3,6 +3,8 @@ keywords: Target;报表;报表设置;预设;Target 预设;量度;受众;日期�
 description: 了解如何在Adobe Target中配置报表设置，包括量度、受众、日期范围等。
 title: 如何配置报表设置？
 feature: Reports
+role: User
+level: Beginner, Intermediate
 exl-id: 337579d1-c678-43b6-9e80-b5abe159c2d3
 TQID: 'https://experienceleague.adobe.com/Nz7EFST7BeVE2FqfFkbWnp-hRJug7HPlOodak73H-Uo'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1937'
 ht-degree: 43%
@@ -60,7 +62,7 @@ ht-degree: 43%
 1. （视情况而定）如果您希望将此预设作为默认/收藏报表视图，请将&#x200B;**[!UICONTROL 设置为默认预设]**&#x200B;切换开关滑动到“开”位置。
 1. 单击&#x200B;**[!UICONTROL 创建]**。
 
-### 选择其他预设
+### Select其他预设
 
 从 **[!UICONTROL Target 预设]**&#x200B;下拉列表中选择所需的预设。
 
@@ -135,7 +137,7 @@ ht-degree: 43%
 
 ### 计数方法
 
-选择所需的方法：
+Select所需的方法：
 
 * 访客
 * 访问次数
@@ -143,15 +145,15 @@ ht-degree: 43%
 
 ### 控件
 
-选择计算并比较提升度时要使用的控制体验。
+Select计算并比较提升度时要使用的控制体验。
 
 ### 环境 {#environment}
 
-选择要用于报表的环境（主机组）。 有关更多信息，请参阅[主机](/help/main/administrating-target/hosts.md#concept_516BB01EBFBD4449AB03940D31AEB66E)。
+Select要用于报表的环境（主机组）。 有关更多信息，请参阅[主机](/help/main/administrating-target/hosts.md#concept_516BB01EBFBD4449AB03940D31AEB66E)。
 
 >[!NOTE]
 >
->如果您的组织使用[Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/landing/home.html?lang=zh-Hans){target=_blank} (AEP)将指标数据发送到[!DNL Target]，则AEP数据流中的环境应该与您的[!DNL Target]报表设置中的环境相匹配。
+>如果您的组织使用[Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/landing/home.html){target=_blank} (AEP)将指标数据发送到[!DNL Target]，则AEP数据流中的环境应该与您的[!DNL Target]报表设置中的环境相匹配。
 
 ### 重置报表数据
 
@@ -181,7 +183,7 @@ ht-degree: 43%
 
 ## 查看选项
 
-您可以根据活动类型以各种格式查看报表。 选择所需的选项。
+您可以根据活动类型以各种格式查看报表。 Select所需的选项。
 
 * **表格视图**：单击&#x200B;**[!UICONTROL 表格视图]** （![表格视图图标](/help/main/assets/icons/Table.svg)）图标可将报表作为表格查看。
 * **图形视图**：单击&#x200B;**[!UICONTROL 图形视图]** （![图形视图图标](/help/main/assets/icons/GraphTrend.svg) ）图标以图形形式查看报表。

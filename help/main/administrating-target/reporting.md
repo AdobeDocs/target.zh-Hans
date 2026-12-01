@@ -4,6 +4,7 @@ description: 使用[!DNL Target]、[!DNL Adobe Analytics]或[!DNL Adobe Customer
 title: 如何在[!DNL Target]中配置报表？
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: fd83e60e-64a6-4d0e-909f-480d13bac32b
 TQID: 'https://experienceleague.adobe.com/Vdi1o6bvCbgrhWUrJfCOyxqN3JkhEe3Rd9J-3NmLVyY'
 product_v2:
@@ -24,7 +25,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '825'
 ht-degree: 21%
@@ -56,14 +57,14 @@ ht-degree: 21%
 
 设置相应选项，以确定用于结果和报表的数据。
 
-选择活动的报表源： [!DNL Target]、[!DNL Adobe Analytics]或[!DNL Adobe Customer Journey Analytics]。 在创建活动时，您还可以选择作为三步引导式工作流的一部分，为每个活动选择报表源。
+Select您的活动的报表源： [!DNL Target]、[!DNL Adobe Analytics]或[!DNL Adobe Customer Journey Analytics]。 在创建活动时，您还可以选择作为三步引导式工作流的一部分，为每个活动选择报表源。
 
 选择报表源时，请考虑以下信息：
 
-* **[!DNL Adobe Target]**：如果将此处的报表源设置为&#x200B;**[!DNL Target]**，则将不允许创建或激活使用[!DNL Analytics]或[!DNL Customer Journey Analytics]作为报表源的活动。 必须将报表源更改为&#x200B;**[!UICONTROL 为每个活动]**&#x200B;选择。
-* **[!DNL Adobe Analytics]**：如果将此处的报表源设置为&#x200B;**[!DNL Analytics]**，则将不允许创建或激活使用[!DNL Target]或[!DNL Customer Journey Analytics]作为报表源的活动。 必须将报表源更改为&#x200B;**[!UICONTROL 为每个活动]**&#x200B;选择。
-* **[!DNL Adobe Customer Journey Analytics]**：如果将此处的报表源设置为&#x200B;**[!DNL Customer Journey Analytics]**，则将不允许创建或激活使用[!DNL Target]或[!DNL Analytics]作为报表源的活动。 必须将报表源更改为&#x200B;**[!UICONTROL 为每个活动]**&#x200B;选择。
-* **为每个活动选择**：如果将此处的报表源设置为&#x200B;**[!UICONTROL 为每个活动选择]**，则可以创建和激活所选报表源支持的活动。
+* **[!DNL Adobe Target]**：如果将此处的报表源设置为&#x200B;**[!DNL Target]**，则将不允许创建或激活使用[!DNL Analytics]或[!DNL Customer Journey Analytics]作为报表源的活动。 您必须为每个活动&#x200B;]**将报表源更改为**[!UICONTROL  Select。
+* **[!DNL Adobe Analytics]**：如果将此处的报表源设置为&#x200B;**[!DNL Analytics]**，则将不允许创建或激活使用[!DNL Target]或[!DNL Customer Journey Analytics]作为报表源的活动。 您必须为每个活动&#x200B;]**将报表源更改为**[!UICONTROL  Select。
+* **[!DNL Adobe Customer Journey Analytics]**：如果将此处的报表源设置为&#x200B;**[!DNL Customer Journey Analytics]**，则将不允许创建或激活使用[!DNL Target]或[!DNL Analytics]作为报表源的活动。 您必须为每个活动&#x200B;]**将报表源更改为**[!UICONTROL  Select。
+* 每个活动&#x200B;**Select**：如果将此处的报表源设置为“每个活动&#x200B;**[!UICONTROL Select]**”，则可以创建和激活所选报表源支持的活动。
 
 在确定报表源时，请考虑以下信息：
 

@@ -3,6 +3,8 @@ keywords: MVT；多变量测试；选件；组合
 description: 了解如何使用Adobe [!DNL Target]中的[!UICONTROL 可视化体验编辑器] (VEC)创建要包含在[!UICONTROL 多变量测试] (MVT)中的选件。
 title: 如何在[!UICONTROL 多变量测试] (MVT)中创建组合？
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: 8b5883de-de76-403d-ae20-c933a8665555
 TQID: 'https://experienceleague.adobe.com/3vxuP07ZViE1etmmvBdYVHIOrtZqRZfL3nE5RMHo9rU'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0ae6991a6a86854bd64a632070a1fcbe544cc606
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '347'
 ht-degree: 29%

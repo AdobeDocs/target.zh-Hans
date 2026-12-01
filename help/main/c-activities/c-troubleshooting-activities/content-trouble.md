@@ -3,6 +3,8 @@ keywords: 调试 mbox;mbox 故障诊断;mbox 问题;闪烁;mboxDebug;mboxTrace;�
 description: 如果页面未显示预期的内容，可查找建议以帮助解决问题。 了解如何在 Adobe Target 中调试内容投放。
 title: 如何为内容投放排除故障？
 feature: Activities
+role: Developer, User
+level: Intermediate, Experienced
 exl-id: 887b7956-1d61-439a-8339-c150deb9a378
 TQID: 'https://experienceleague.adobe.com/nkaoqcuoqMm67AnEjSg6dCnFDy-jvlwvD1a6YeXTkwk'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 22dff18ca8369805557788d62c4eaf09f9764494
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1677'
 ht-degree: 55%
@@ -134,7 +136,7 @@ mboxTrace和mboxDebug可将营销活动数据和配置文件数据公开给外�
 
 Adobe Experience Cloud Debugger可帮助您了解[!DNL Target]实施。 您可以查看库配置、验证自定义参数是否正确传递、打开控制台日志记录并禁用所有[!DNL Target]请求。 在Experience Cloud中进行身份验证后，您可以使用mboxTrace检查您的活动、受众资格以及访客资料。
 
-有关详细信息，请参阅本页末尾的[培训视频](#training-videos)和使用Adobe Experience Cloud调试器[&#128279;](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/target-debugging-atjs.html){target=_blank}调试at.js。
+有关详细信息，请参阅本页末尾的[培训视频](#training-videos)和使用Adobe Experience Cloud调试器](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/target-debugging-atjs.html){target=_blank}调试at.js[。
 
 ## 常见问题 {#common-problems}
 
@@ -233,7 +235,7 @@ Adobe Experience Cloud Debugger可帮助您了解[!DNL Target]实施。 您可�
 
   +++ 查看模板规则设置
 
-  在此方案中，URL是`https://shopping.mycart.com?type=Summers%20Offers`，额外的模板规则指定具有&#x200B;**[!UICONTROL type]** > **[!UICONTROL 的**&#x200B;[!UICONTROL &#x200B;查询&#x200B;]&#x200B;**是（区分大小写）]** > type=Summers%20Offers，以OR分隔符分隔：
+  在此方案中，URL是`https://shopping.mycart.com?type=Summers%20Offers`，额外的模板规则指定具有&#x200B;**[!UICONTROL type]** > **[!UICONTROL 的**[!UICONTROL &#x200B;查询&#x200B;]**是（区分大小写）]** > type=Summers%20Offers，以OR分隔符分隔：
 
   ![模板规则利用 URL 的特定部分](assets/option3.png)
 
@@ -258,12 +260,12 @@ adobe.target.trackEvent({
 
 ### 添加扩展![Tutorial徽章](/help/main/assets/tutorial.png)
 
->[!VIDEO](https://video.tv.adobe.com/v/33301?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/23114t2/)
 
 ### 基本 Adobe Target 调试 ![课程徽章](/help/main/assets/tutorial.png)
 
->[!VIDEO](https://video.tv.adobe.com/v/33302?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/23115t2/)
 
 ### Mbox 跟踪 ![教程徽章](/help/main/assets/tutorial.png)
 
->[!VIDEO](https://video.tv.adobe.com/v/33303?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/23113t2/)

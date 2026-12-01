@@ -3,6 +3,8 @@ keywords: 定位；成功；转化量度；页面得分量度；页面查看次�
 description: 了解帮助您确定活动是否成功的成功量度。 成功量度包括转化率、收入、页面查看次数、自定义评分和网站逗留时间。
 title: 什么是成功量度？
 feature: Success Metrics
+role: User
+level: Beginner, Intermediate
 exl-id: 38d5314d-4950-4106-a058-0d221faf5a24
 TQID: 'https://experienceleague.adobe.com/utsuikYtBrKHv0bbdIu1KmlFyjXMgoC-2yaOP3-QJr8'
 product_v2:
@@ -31,7 +33,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: b30d6606502e330e939782253e2170ea285e3883
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1507'
 ht-degree: 16%
@@ -101,7 +103,7 @@ ht-degree: 16%
 
    * **[!UICONTROL 每位访客带来的收入(RPV)]**
    * **[!UICONTROL 平均订单值(AOV)]**
-   * 总销售额&#x200B;**&#x200B;**
+   * 总销售额&#x200B;****
    * **[!UICONTROL 订单率]**
 
    ![](assets/change-view.png)
@@ -148,7 +150,7 @@ ht-degree: 16%
 | 用户遇到此目标量度后 | 选项 |
 |--- |--- |
 | **[!UICONTROL 递增计数并保持用户处于活动中]** | 指定计数的递增方式：<ul><li>每个参加者一次（默认）</li><li>每次展示时（页面刷新除外）</li><li>每次展示时</li></ul> |
-| **[!UICONTROL 递增计数、释放用户并允许再次进入]** | 选择访客重新进入活动时看到的体验：<ul><li>相同体验（默认）</li><li>随机体验</li><li>无形体验</li></ul> |
+| **[!UICONTROL 递增计数、释放用户并允许再次进入]** | Select是访客重新进入活动后看到的体验：<ul><li>相同体验（默认）</li><li>随机体验</li><li>无形体验</li></ul> |
 | **[!UICONTROL 递增计数、释放用户并阻止再次进入]** | 确定用户将看到什么内容来替代活动内容：<ul><li>相同体验（不含“跟踪”功能）（默认）</li><li>默认内容，或其他活动内容</li></ul> |
 
 >[!NOTE]

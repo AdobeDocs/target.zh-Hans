@@ -3,6 +3,8 @@ keywords: AB;A/B;AB...n;错误;隐患;错误;隐患;显著性;入选者;有统�
 description: 了解公司在[!DNL Adobe Target]和其他测试解决方案中执行A/B测试时如何避免最常见的隐患和错误。
 title: 如何避免常见的 A/B 测试错误？
 feature: A/B Tests
+role: User
+level: Intermediate, Experienced
 exl-id: db085819-1a85-4936-bdc9-7501cf9b26ce
 TQID: 'https://experienceleague.adobe.com/w5ICZthuuhm1Czd2-xKv6Ud4CZR9rhSKNPCBgchB-QQ'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '4341'
 ht-degree: 75%

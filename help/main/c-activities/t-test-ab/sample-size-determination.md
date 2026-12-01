@@ -3,6 +3,8 @@ keywords: AB；A/B；AB...n；样本量；样本量计算器；自动分配；�
 description: 了解运行A/B测试的时长。 在[!DNL Adobe Target]中成功的A/B测试需要足够的访客（样本量）来提高转化率。
 title: A/B测试应该持续多长时间？
 feature: A/B Tests
+role: User
+level: Intermediate, Experienced
 exl-id: 4f4ce387-bbbe-44af-965b-affc3ee09d74
 TQID: 'https://experienceleague.adobe.com/KZ0Egi-KsoAgR7NBXsTXFXhanum8OgFEZz94lGaIQjs'
 product_v2:
@@ -23,7 +25,7 @@ topic_v2:
     internal-label: Customer experience
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '3140'
 ht-degree: 42%

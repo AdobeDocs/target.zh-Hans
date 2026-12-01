@@ -2,9 +2,10 @@
 keywords: 集成;角色;用户权限;Admin Console
 description: 了解如何通过Adobe Target中的所需角色授予现有Adobe I/O集成访问所有工作区的权限。
 title: 如何授予Adobe I/O工作区访问权限并分配角色？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
 feature: Administration & Configuration
 role: Admin
+level: Intermediate, Experienced
 exl-id: 62f6399f-c590-470c-ac3b-e0c84db63112
 TQID: 'https://experienceleague.adobe.com/8WUCeb4ztjDdWUEtawLYeC-4FDgn1SiGarmS1hqGNgI'
 product_v2:
@@ -29,7 +30,7 @@ topic_v2:
     internal-label: Optimization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '648'
 ht-degree: 50%
@@ -78,7 +79,7 @@ ht-degree: 50%
 
    ![“集成”选项卡](/help/main/administrating-target/c-user-management/property-channel/assets/integrations-tab.png)
 
-1. （视情况而定）若要添加新集成，请单击“添加集成”**&#x200B;**，选择所需的集成，然后单击“保存”**&#x200B;**。
+1. （视情况而定）若要添加新集成，请单击“添加集成”****，选择所需的集成，然后单击“保存”****。
 
 1. 从&#x200B;**[!UICONTROL 产品角色]**&#x200B;下拉列表中，为该工作区选择所需的角色：
 

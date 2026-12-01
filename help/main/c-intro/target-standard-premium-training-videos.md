@@ -3,6 +3,8 @@ keywords: 培训视频;youtube;视频;视频培训;教程;教程;视频
 description: 观看培训视频以帮助您充分利用[!DNL Target] Standard和[!DNL Target] Premium。
 title: 可在何处找到[!DNL Target]培训视频？
 feature: Overview
+role: User
+level: Beginner
 exl-id: 649eaf48-210c-4192-b727-53f0d146a1e2
 TQID: 'https://experienceleague.adobe.com/-jBPe4kOv1SBOEooHqskLy5s0DC5PiAGMTEjk4SkLCs'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '164'
 ht-degree: 85%

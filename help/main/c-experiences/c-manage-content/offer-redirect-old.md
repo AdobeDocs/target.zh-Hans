@@ -3,6 +3,8 @@ keywords: 重定向产品建议;创建重定向产品建议;添加 HTML 产品�
 description: 了解如何在Adobe [!DNL Target]中创建重定向选件以将浏览器重定向到新页面。
 title: 如何创建重定向选件？
 feature: Experiences and Offers
+role: User
+level: Intermediate
 exl-id: b7b960cb-5057-455b-8fab-86dd37343a04
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -13,7 +15,7 @@ feature_v2:
 subfeature_v2:
   - id: ef98a6e0-f26c-4870-9bd4-e6b72e9cc699
     internal-label: Experiences and offers
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1212'
 ht-degree: 44%
@@ -132,7 +134,7 @@ ht-degree: 44%
 
    ![更改重定向选件选项](/help/main/c-experiences/c-manage-content/assets/change-redirect-offer-option2.png)
 
-1. 从[!UICONTROL 选择远程选件]对话框中选择所需的重定向选件，然后单击&#x200B;**[!UICONTROL 完成]**。
+1. 从[!UICONTROL Select远程选件]对话框中Select所需的重定向选件，然后单击&#x200B;**[!UICONTROL 完成]**。
 
 1. 配置完活动。
 
@@ -144,4 +146,4 @@ ht-degree: 44%
 * 了解何时使用基于表单的体验编辑器，何时使用可视化体验编辑器
 * 使用细化来定位位置
 
->[!VIDEO](https://video.tv.adobe.com/v/3507888?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/17390)

@@ -3,6 +3,8 @@ keywords: 体验定位；XT；创建
 description: 了解如何在[!DNL Adobe Target]中使用[!UICONTROL 可视化体验编辑器] (VEC)创建[!UICONTROL 体验定位] (XT)活动。
 title: 如何创建[!UICONTROL 体验定位]活动？
 feature: Experience Targeting
+role: User
+level: Beginner, Intermediate
 exl-id: fc7fc37f-40bf-4947-a4d0-e51fa09b6c56
 TQID: 'https://experienceleague.adobe.com/RKSF7zTO3lb4hs1VaJuTUR9v8AnOlCjHkp-whqBIcKo'
 product_v2:
@@ -23,7 +25,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '388'
 ht-degree: 32%

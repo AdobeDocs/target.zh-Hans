@@ -3,6 +3,8 @@ keywords: 推荐设计;模板;创建设计;交付;输出
 description: 了解如何使用Adobe [!DNL Target]推荐中的设计来定义推荐在页面上的显示方式（1X4、1X6、2X2等）。
 title: 设计入门
 feature: Recommendations
+role: User
+level: Beginner
 exl-id: 348b1d77-49c9-4a6b-ba85-7ba051713d5b
 TQID: 'https://experienceleague.adobe.com/08jboJLkp6MhgXiISjkVzh2kVze5DRrxO8BbQBFLeA4'
 product_v2:
@@ -17,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: f9c9c7b2b78ec020fcabae420686b8955e350a0e
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '224'
 ht-degree: 9%

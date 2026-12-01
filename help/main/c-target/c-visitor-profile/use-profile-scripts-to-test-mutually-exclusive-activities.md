@@ -1,8 +1,10 @@
 ---
 keywords: 配置文件脚本；配置文件脚本属性；互斥活动
-description: 了解如何使用配置文件属性在Adobe [!DNL Target] 中设置测试，这些测试比较多个活动，但不允许同一访客参与每个活动。
+description: 了解如何使用配置文件属性在Adobe [!DNL Target]中设置测试，该测试比较多个活动但不允许同一访客参与每个活动。
 title: 我能否使用配置文件脚本测试互斥活动？
 feature: Audiences
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: b0b23887-3339-411e-9f5c-64f9d1ba778c
 TQID: https://experienceleague.adobe.com/9BA1U7UXUyrBWjUohZpXj-v-O-DepEISMFgkaDnVuPU
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 708
+source-wordcount: '709'
 ht-degree: 74%
-
 ---
-
 # 使用轮廓脚本测试互斥活动
 
 您可以使用[!DNL Adobe Target]中的配置文件属性来设置测试，以比较两个或多个活动，但不允许同一访客参与每个活动。

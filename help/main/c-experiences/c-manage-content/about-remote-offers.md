@@ -3,6 +3,8 @@ keywords: 远程选件；缓存的内容；动态内容；URL类型
 description: 了解如何利用[!DNL Target]中的远程选件来托管来自CMS或其他系统的外部内容。
 title: 如何创建远程选件？
 feature: Experiences and Offers
+role: User, Developer
+level: Intermediate
 exl-id: 6a5283ee-c1fb-49f7-8e7f-c23ccde26ade
 TQID: 'https://experienceleague.adobe.com/maKcis5ROOKMcc3-axxGv1qJIQzC6o-Qc-Cjl8clQ1I'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1148'
 ht-degree: 24%
@@ -143,7 +145,7 @@ ht-degree: 24%
 
 1. 单击&#x200B;**[!UICONTROL 内容]**&#x200B;下拉列表，单击&#x200B;**[!UICONTROL 列表]**&#x200B;图标（![列表](/help/main/assets/icons/MoreSmallList.svg)），然后单击&#x200B;**[!UICONTROL 更改远程选件]**。
 
-1. 从[!UICONTROL 更改远程选件]对话框中选择所需的远程选件，然后单击&#x200B;**[!UICONTROL 创建选件]** > **[!UICONTROL 远程选件]**。
+1. 从[!UICONTROL 更改远程选件]对话框中Select所需的远程选件，然后单击&#x200B;**[!UICONTROL 创建选件]** > **[!UICONTROL 远程选件]**。
 
 1. 配置完活动。
 

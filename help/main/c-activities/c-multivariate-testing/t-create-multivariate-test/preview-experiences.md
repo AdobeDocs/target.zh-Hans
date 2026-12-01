@@ -3,6 +3,8 @@ keywords: 多变量测试；MVT；预览；体验
 description: 了解如何使用[!UICONTROL 可视化体验编辑器] (VEC)预览[!DNL Adobe Target]中[!UICONTROL 多变量测试] (MVT)活动中的每个体验。
 title: 如何预览[!UICONTROL 多变量测试] (MVT)的体验？
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: 33c3ef24-eb58-437b-bae5-fdca25317c25
 TQID: 'https://experienceleague.adobe.com/IswPThtgoGod4lcCbHWbsSp6-cTzhI6hi0CvTZ1al9A'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0ae6991a6a86854bd64a632070a1fcbe544cc606
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '280'
 ht-degree: 6%

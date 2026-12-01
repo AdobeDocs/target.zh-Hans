@@ -3,6 +3,8 @@ keywords: 欢迎套件;target 欢迎套件;简介;简介;快速入门
 description: 学习六个步骤，这些步骤概述用于在 Adobe Target 中创建活动之前改进测试和个性化想法的一个成熟的过程。
 title: 如何形成测试和个性化想法？
 feature: Overview
+role: User
+level: Beginner
 exl-id: 1f1af086-70bf-43ab-80aa-36d98d8d8d8f
 TQID: 'https://experienceleague.adobe.com/jjs7B9nDwYBr7b6TYl2mG3f7wfO1pmgJSfV8NY5-UfU'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '726'
 ht-degree: 88%

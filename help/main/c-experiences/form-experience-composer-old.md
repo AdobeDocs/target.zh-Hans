@@ -3,6 +3,8 @@ keywords: 基于表单的体验编辑器;基于表单的编辑器;细化
 description: 了解如何使用Adobe [!DNL Target]基于表单的体验编辑器来创建非可视化体验。 当VEC不可用或不实用时，使用此编辑器。
 title: 如何使用基于表单的体验编辑器？
 feature: Form-based Experience Composer
+role: User
+level: Intermediate
 exl-id: d06a271b-f058-4c83-af75-da2a29774967
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -13,7 +15,7 @@ feature_v2:
 subfeature_v2:
   - id: b39680ca-97f2-4fca-8fdd-bea7ed8010de
     internal-label: Form based Experience Composer
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '890'
 ht-degree: 40%
@@ -28,7 +30,7 @@ ht-degree: 40%
 
    [!UICONTROL 基于表单的体验编辑器]可用于[!UICONTROL A/B测试]、[!UICONTROL 体验定位]、[!UICONTROL Automated Personalization]和[!UICONTROL 推荐]活动。
 
-1. 从[!UICONTROL 创建活动]对话框中选择&#x200B;**[!UICONTROL 表单]**。
+1. 来自[!UICONTROL 创建活动]对话框的Select **[!UICONTROL 表单]**。
 
 1. （视情况而定）选择工作区和属性。
 
@@ -43,9 +45,9 @@ ht-degree: 40%
 1. 通过单击“[!UICONTROL 无标题的活动]”命名该活动。
 1. 选择位置。
 
-   单击[!UICONTROL 选择位置]框时，将显示可用位置列表。 从这些位置中选择一个位置。
+   单击[!UICONTROL Select位置]框时，将显示可用位置列表。 从这些位置中选择一个位置。
 
-   您还可以输入一个未在此处列出的位置。 如果尚未在页面上创建或查看 mbox，则可以使用此方法。 键入位置的名称。 输入尚不存在的位置时务必要仔细。 如果位置拼写或大小写与调用 mbox 时使用的拼写和大小写不匹配，则活动将无法交付。 手动输入的位置将保存到可用位置列表中。 下次尝试选择手动输入的位置时，该活动的[!UICONTROL 选择位置]下拉列表中会显示该位置。
+   您还可以输入一个未在此处列出的位置。 如果尚未在页面上创建或查看 mbox，则可以使用此方法。 键入位置的名称。 输入尚不存在的位置时务必要仔细。 如果位置拼写或大小写与调用 mbox 时使用的拼写和大小写不匹配，则活动将无法交付。 手动输入的位置将保存到可用位置列表中。 下次尝试选择手动输入的位置时，该活动的[!UICONTROL Select位置]下拉列表中将提供该位置。
 
    >[!NOTE]
    >
@@ -130,4 +132,4 @@ ht-degree: 40%
 * 了解何时使用基于表单的体验编辑器，何时使用可视化体验编辑器
 * 使用细化来定位位置
 
->[!VIDEO](https://video.tv.adobe.com/v/3507888?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/17390)

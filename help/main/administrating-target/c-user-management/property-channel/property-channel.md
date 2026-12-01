@@ -2,9 +2,10 @@
 keywords: 工作区；管理属性；权限；产品配置；产品配置文件；角色；项目；观察者；编辑者；审批者；发布者
 description: 了解如何创建单独的工作区（产品配置文件），然后为各个页面、属性或网站为用户分配不同的角色和权限。
 title: 什么是企业用户权限？如何使用企业用户权限？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
 feature: Administration & Configuration
 role: Admin
+level: Intermediate, Experienced
 exl-id: 838abe87-dba7-4274-97b4-31a7905846dc
 TQID: https://experienceleague.adobe.com/-BGfedOu33CmhLMoKT543SebVtnp-H3DiWhmwO9OkCw
 product_v2:
@@ -46,7 +47,7 @@ topic_v2:
     internal-label: Optimization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '3255'
 ht-degree: 48%
@@ -311,9 +312,9 @@ Web 属性是一个规则库和一种嵌入代码。 Web 属性可以是一个�
 
    ![更多操作>移动](/help/main/administrating-target/c-user-management/property-channel/assets/move-audience.png)
 
-1. 从&#x200B;**[!UICONTROL Workspace]**&#x200B;下拉列表中选择所需的工作区，然后单击&#x200B;**[!UICONTROL 移动]**。
+1. 从&#x200B;**[!UICONTROL Workspace]**&#x200B;下拉列表中Select所需的工作区，然后单击&#x200B;**[!UICONTROL 移动]**。
 
-   ![选择要移动到新工作区的所需受众](/help/main/administrating-target/c-user-management/property-channel/assets/workspace-move.png)
+   ![要移至新工作区的Select所需受众](/help/main/administrating-target/c-user-management/property-channel/assets/workspace-move.png)
 
 >[!NOTE]
 >
@@ -349,7 +350,7 @@ Web 属性是一个规则库和一种嵌入代码。 Web 属性可以是一个�
 * 属性和工作区的概念，以及这些边界和分组如何工作以允许控制用户的访问权限级别
 * 贵组织需要考虑的不同属性示例
 
->[!VIDEO](https://video.tv.adobe.com/v/3421735?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/19042/)
 
 ### 办公时间：[!DNL Target]高级工作区
 

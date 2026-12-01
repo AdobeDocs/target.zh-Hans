@@ -3,8 +3,10 @@ keywords: 样本量计算器；A/B；自动分配；统计意义；流量
 description: 使用Adobe Target样本量计算器估计试验持续时间、流量或最小可检测效果。
 title: 样本量计算器
 feature: Activities
+role: User
+level: Intermediate, Experienced
 badge: label="Beta" type="Informative"
-source-git-commit: 39876928cad809220f39c0ffe104edf9422e2773
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1632'
 ht-degree: 34%
@@ -106,7 +108,7 @@ ht-degree: 34%
 
    * **[!UICONTROL 统计功效]**：检测实际效果的可能性。 80%的电源可减少误报，但需要更多的流量或时间。
 
-1. 选择&#x200B;**[!UICONTROL 运行计算]**&#x200B;以生成估算值。 选择&#x200B;**[!UICONTROL 重置]**&#x200B;以清除当前输入并重新启动。
+1. Select **[!UICONTROL 运行计算]**&#x200B;以生成估算。 Select **[!UICONTROL 重置]**&#x200B;以清除当前输入并重新启动。
 
 在您完成必填字段并运行计算后，**[!UICONTROL 结果]**&#x200B;面板将显示估计值。 如果必填字段不完整，面板会提示您输入缺少的值。
 
@@ -163,7 +165,7 @@ ht-degree: 34%
 
    * **[!UICONTROL 变量]**：度量值的分布方式。 点进率通常具有低差异，每位用户的收入可能更高。 如果您不确定，请保留默认值 1。
 
-     在[Analytics文档](https://experienceleague.adobe.com/zh-hans/docs/analytics/components/calculated-metrics/calcmetrics-reference/cm-functions#variance)中了解如何计算&#x200B;**[!UICONTROL 差异]**
+     在[Analytics文档](https://experienceleague.adobe.com/en/docs/analytics/components/calculated-metrics/calcmetrics-reference/cm-functions#variance)中了解如何计算&#x200B;**[!UICONTROL 差异]**
 
      ![](assets/calculator-cja-analytics-2.png)
 
@@ -173,7 +175,7 @@ ht-degree: 34%
 
    * **[!UICONTROL 统计功效]**：检测实际效果的可能性。 80%的电源可减少误报，但需要更多的流量或时间。
 
-1. 选择&#x200B;**[!UICONTROL 运行计算]**&#x200B;以生成估算值。 选择&#x200B;**[!UICONTROL 重置]**&#x200B;以清除当前输入并重新启动。
+1. Select **[!UICONTROL 运行计算]**&#x200B;以生成估算。 Select **[!UICONTROL 重置]**&#x200B;以清除当前输入并重新启动。
 
 在您完成必填字段并运行计算后，**[!UICONTROL 结果]**&#x200B;面板将显示估计值。 如果必填字段不完整，面板会提示您输入缺少的值。
 

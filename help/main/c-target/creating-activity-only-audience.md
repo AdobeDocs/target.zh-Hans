@@ -3,6 +3,8 @@ keywords: 受众;受众规则;创建受众;仅限该活动;临时
 description: 了解如何在Adobe [!DNL Target]中创建一次性使用的仅限该活动的受众。
 title: 能否创建只使用一次的受众？
 feature: Audiences
+role: User
+level: Intermediate
 exl-id: 5fe0507a-75d1-47bc-a941-8c8eeeaf3b75
 TQID: https://experienceleague.adobe.com/IWQT8Lw7uXxY8znUlzOIB-92M2sdjvMj91Ut-gAvZVU
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '479'
 ht-degree: 30%

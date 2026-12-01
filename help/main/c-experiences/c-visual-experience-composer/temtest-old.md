@@ -3,6 +3,8 @@ keywords: 模板测试;模板;相似页面上的相同体验
 description: 了解如何使用Adobe [!DNL Target]可视化体验编辑器(VEC)在结构类似或包含相同模板元素的多个页面上包含相同体验。
 title: 我是否可以在类似页面上包含相同体验？
 feature: Experiences and Offers
+role: User
+level: Intermediate
 exl-id: 4ea95794-496c-4eff-96ec-8a9d1f732c4a
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -13,7 +15,7 @@ feature_v2:
 subfeature_v2:
   - id: ef98a6e0-f26c-4870-9bd4-e6b72e9cc699
     internal-label: Experiences and offers
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '625'
 ht-degree: 32%
@@ -114,4 +116,4 @@ ht-degree: 32%
 * 预览和构建响应式网站的体验
 * 使用叠加高亮显示元素类型
 
->[!VIDEO](https://video.tv.adobe.com/v/30330?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/17401)

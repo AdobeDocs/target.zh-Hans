@@ -3,6 +3,8 @@ keywords: 内容库;资产;注释;复制;删除资产;下载资产;编辑内容;
 description: 了解如何在Adobe [!DNL Target]选件库中管理代码和图像选件。 了解如何查看优惠的详细信息，以及如何编辑、复制、移动或删除优惠。
 title: 如何处理选件库中的内容？
 feature: Experiences and Offers
+role: User
+level: Intermediate
 exl-id: 2668ba68-29c8-4c3f-bebc-ba62760a8a61
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -13,7 +15,7 @@ feature_v2:
 subfeature_v2:
   - id: ef98a6e0-f26c-4870-9bd4-e6b72e9cc699
     internal-label: Experiences and offers
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '773'
 ht-degree: 31%
@@ -60,14 +62,14 @@ ht-degree: 31%
 
 处于列表视图时，![将图标悬停在“图像选件”选项卡上](/help/main/c-experiences/c-manage-content/assets/list-view-hover.png)
 
-* **选择**：选择一个或多个要对其执行以下操作：
+* **Select**： Select一个或多个要对其执行以下操作：
 
   * 下载
   * 复制
   * 移动
-  * 删除（请参阅删除项[&#128279;](#delete)时的注意事项。）
+  * 删除（请参阅删除项](#delete)时的[注意事项。）
 
-  选择要对其执行以下操作：
+  要对其执行以下操作，Select会提供一个或多个图像选件：
 
   * 共享
   * 下载
@@ -93,8 +95,8 @@ ht-degree: 31%
 
 以下视频包含有关管理内容的信息。 (4:56)
 
-* [Experience Cloud 资产库](https://experienceleague.adobe.com/docs/core-services/interface/assets/creative-cloud.html?lang=zh-Hans)与 Target 内容库之间的关联
+* [Experience Cloud 资产库](https://experienceleague.adobe.com/docs/core-services/interface/assets/creative-cloud.html)与 Target 内容库之间的关联
 * 自定义 HTML 选件
 * 可视化体验编辑器中的自定义 HTML 选件
 
->[!VIDEO](https://video.tv.adobe.com/v/3507960?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/17387)

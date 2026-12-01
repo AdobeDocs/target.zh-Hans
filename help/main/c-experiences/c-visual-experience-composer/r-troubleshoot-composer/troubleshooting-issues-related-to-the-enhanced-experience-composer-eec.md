@@ -3,6 +3,8 @@ keywords: 定位;EEC;可视化体验编辑器;增强型体验编辑器故障诊�
 description: 了解如何解决在某些情况下[!DNL Adobe Target] [!UICONTROL 增强型体验编辑器] (EEC)中有时出现的问题。
 title: 如何解决与[!UICONTROL 增强型体验编辑器]相关的问题？
 feature: Visual Experience Composer (VEC)
+role: Admin
+level: Intermediate
 exl-id: 7dea7707-5d9f-49c4-9ccd-618eeb7b3568
 TQID: 'https://experienceleague.adobe.com/Yan2cKWjs-u9JHQzT-PiRAFdxUJa1JSHS-fT68yxIjg'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '581'
 ht-degree: 5%
@@ -168,7 +170,7 @@ EEC无法加载在公共IP地址上不可访问的内部QA URL。 列入允许�
 
 +++ EEC无法在使用TLS 1.0的网站的安全页面上加载
 
-当IP地址列入允许列表但网站不支持TLS 1.2时，可能会显示上一项中描述的错误消息。 [!DNL Target]当前使用版本1.2作为默认配置。 在[!DNL Target] 18.4.1（2018年4月25日）之前，默认配置支持TLS 1.0。 有关更多信息，请参阅 [TLS（传输层安全性）加密更改](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/tls-transport-layer-security-encryption.html?lang=zh-Hans){target=_blank}。
+当IP地址列入允许列表但网站不支持TLS 1.2时，可能会显示上一项中描述的错误消息。 [!DNL Target]当前使用版本1.2作为默认配置。 在[!DNL Target] 18.4.1（2018年4月25日）之前，默认配置支持TLS 1.0。 有关更多信息，请参阅 [TLS（传输层安全性）加密更改](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/tls-transport-layer-security-encryption.html){target=_blank}。
 
 在Firefox中检查网站的TLS版本（其他浏览器具有类似的步骤）：
 
@@ -185,7 +187,7 @@ EEC无法加载在公共IP地址上不可访问的内部QA URL。 列入允许�
 
    ![Firefox页面信息窗口的“安全”选项卡，“技术详细信息”下突出显示TLS版本](assets/firefox_more_info_3.png)
 
-1. 如果网站显示TLS 1.0，请参阅[TLS（传输层安全性）加密更改](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/tls-transport-layer-security-encryption.html?lang=zh-Hans){target=_blank}，以了解有关[!DNL Target]的TLS支持策略的信息。 要补救目前的情况（有效期至2018年9月12日），请联系[客户关怀](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)以获取TLS版本和域的配置。
+1. 如果网站显示TLS 1.0，请参阅[TLS（传输层安全性）加密更改](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/tls-transport-layer-security-encryption.html){target=_blank}，以了解有关[!DNL Target]的TLS支持策略的信息。 要补救目前的情况（有效期至2018年9月12日），请联系[客户关怀](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)以获取TLS版本和域的配置。
 
 +++
 

@@ -3,6 +3,8 @@ keywords: 远程选件；远程选件选择表；缓存的内容；动态内容�
 description: 了解如何使用Adobe [!DNL Target]中的远程选件来托管外部内容（CMS或其他系统中的内容）。 了解为何要使用远程选件。
 title: 如何创建远程选件？
 feature: Experiences and Offers
+role: User, Developer
+level: Intermediate
 exl-id: 6a5283ee-c1fb-49f7-8e7f-c23ccde26ade
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -13,7 +15,7 @@ feature_v2:
 subfeature_v2:
   - id: ef98a6e0-f26c-4870-9bd4-e6b72e9cc699
     internal-label: Experiences and offers
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1107'
 ht-degree: 38%
@@ -137,7 +139,7 @@ ht-degree: 38%
 
    ![更改远程选件选项](/help/main/c-experiences/c-manage-content/assets/change-remote-offer.png)
 
-1. 从[!UICONTROL 选择远程选件]对话框中选择所需的远程选件，然后单击&#x200B;**[!UICONTROL 完成]**。
+1. 从[!UICONTROL Select远程选件]对话框中Select所需的远程选件，然后单击&#x200B;**[!UICONTROL 完成]**。
 
 1. 配置完活动。
 
@@ -171,4 +173,4 @@ ht-degree: 38%
 * 了解何时使用基于表单的体验编辑器，何时使用可视化体验编辑器
 * 使用细化来定位位置
 
->[!VIDEO](https://video.tv.adobe.com/v/3507888?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/17390)

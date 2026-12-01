@@ -1,8 +1,10 @@
 ---
 keywords: 定位;A4T;地域;地域定位;地域定位的精准度;国家/地区;省/州;城市;邮政编码;DMA;移动设备运营商;城市代码;地区代码;国家/地区代码;大都市代码;轮廓脚本;地域定位轮廓脚本;地域定位移动设备
-description: 了解如何在 [!DNL Adobe Target] 中创建受众，以根据用户的地理位置定位用户。
+description: 了解如何在[!DNL Adobe Target]中创建受众，以根据用户的地理位置定位用户。
 title: 我是否可以根据位置定位访客？
 feature: Audiences
+role: User, Developer
+level: Intermediate
 solution: Target,Analytics
 exl-id: e4a71a4d-e8f3-4f94-a1a7-fd250f4d5095
 TQID: https://experienceleague.adobe.com/1ksd0-jtTMia-wqAfr6SxPqGVgd9t17dKSEyYrfYp1U
@@ -19,13 +21,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 1078
+source-wordcount: '1079'
 ht-degree: 40%
-
 ---
-
 # 地域
 
 在[!DNL Adobe Target]中使用受众根据用户的地理位置定位用户。
@@ -196,4 +196,4 @@ ht-degree: 40%
 * 创建受众
 * 定义受众类别
 
->[!VIDEO](https://video.tv.adobe.com/v/3507778?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)

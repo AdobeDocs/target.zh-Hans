@@ -3,6 +3,8 @@ keywords: 定位;定位类别;定位条件;Audience Manager;自定义轮廓参�
 description: 了解如何使用类别（如浏览器、地域、网络、操作系统、访客配置文件）来定位内容。
 title: 受众的类别是什么？
 feature: Audiences
+role: User
+level: Beginner
 exl-id: 37d6435d-4139-47c5-a871-6595e089d052
 TQID: https://experienceleague.adobe.com/gdwPSImsbXfvaX2Z4bL9-hGyLwo0b0q-At0fokUfYN8
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '388'
 ht-degree: 49%
@@ -46,4 +48,4 @@ ht-degree: 49%
 * 创建受众
 * 定义受众类别
 
->[!VIDEO](https://video.tv.adobe.com/v/3507778?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)

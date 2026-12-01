@@ -3,6 +3,8 @@ keywords: 欢迎套件;target 欢迎套件;简介;简介;开始使用
 description: 您已在Adobe Target中创建了您的第一个活动。 接下来做什么？ 使用本文查找其他资源、培训教程和操作方法视频的链接。
 title: 可在何处找到其他资源以更有效地使用 Target？
 feature: Overview
+role: User
+level: Beginner
 exl-id: 76bd62e6-07fa-40b9-9d81-529a825500fb
 TQID: 'https://experienceleague.adobe.com/gnPAfU7eUX1v-Ku2KYzbn4l1SNqdLLtwcnpbVbiyrQM'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '708'
 ht-degree: 77%
@@ -65,6 +67,6 @@ ht-degree: 77%
 
 * **Adobe Target 主页**：[!DNL Adobe Target] 的主页，从中可了解我们的能力并查看我们最新的成功案例。 请参阅 [Adobe Target](https://www.adobe.com/cn/marketing/target.html)。
 * **博客**：关注 [Target 博客](https://blog.adobe.com/en/topics/target)，即可掌握最新的动向、提示和成功案例。
-* **Experience League**：探索开展体验业务所需的指南、活动和培训，并与Target社区建立联系，从而找到您所寻找的答案。 请参阅 [Adobe Experience League 主页](https://experienceleague.adobe.com/zh-hans#home)。
+* **Experience League**：探索开展体验业务所需的指南、活动和培训，并与Target社区建立联系，从而找到您所寻找的答案。 请参阅 [Adobe Experience League 主页](https://experienceleague.adobe.com/#home)。
 * **Adobe Target 认证**：通过新的 Adobe Target 考试获得 Adobe 认证专家身份。 在此可安排考试或参加培训课程。 请参阅[培训和认证](/help/main/c-intro/training-and-certification.md)。
 * **Adobe Target 发行说明**：关于每个 [!DNL Target Standard] 和 [!DNL Target Premium] 发行版的功能、增强和修复的信息。 此外，在适用的情况下，还包括 Target API、SDK、JavaScript 库 (at.js) 的发行说明和其他平台变更。 请参阅 [Target 发行说明（当前版本）](/help/main/r-release-notes/release-notes.md)。

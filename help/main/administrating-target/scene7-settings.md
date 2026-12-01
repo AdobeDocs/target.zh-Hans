@@ -6,6 +6,7 @@ short-description: 在“管理”中配置Scene7配置以在VEC和基于表单�
 title: 如何配置 Dynamic Media Classic (Scene7) 集成？
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: 315670ca-a4d1-4808-b3ec-f2ac195c281a
 TQID: 'https://experienceleague.adobe.com/LKbjwlGIxrgaU-2i6Ddn1wi-VjsSmpQPAxYkFHRNOYQ'
 product_v2:
@@ -28,7 +29,7 @@ topic_v2:
     internal-label: Digital asset management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '541'
 ht-degree: 5%
@@ -88,4 +89,4 @@ Adobe不再为新[!DNL Target]客户或新用户设置使用受限、免费的[!
 
    ![Scene7配置字段](/help/main/administrating-target/assets/scene7-1.png)
 
-1. 单击“提交”**&#x200B;**。
+1. 单击“提交”****。

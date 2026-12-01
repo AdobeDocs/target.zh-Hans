@@ -3,6 +3,8 @@ keywords: 概述和参考;活动类型;简介
 description: 了解 Adobe Target 的基础知识。 本文向您介绍 Target、其活动类型以及其他功能。
 title: 如何使用 Target？
 feature: Overview
+role: User
+level: Beginner
 exl-id: c9555d79-d505-41ff-ba4b-ab94793f9efa
 TQID: 'https://experienceleague.adobe.com/l4bZ9esCTiZNakTrNp89n5mAeFci5dp0HCLZYV-GleA'
 product_v2:
@@ -47,7 +49,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1540'
 ht-degree: 83%
@@ -140,7 +142,7 @@ Target 包括多种活动类型。 下表提供了每种活动类型的概述，
 |--- |--- |
 | 可重用受众 | 可以为任何活动选择可重用受众。 对某个可重用受众进行更改时，该受众在使用它的所有活动中也会发生相应的更改。 |
 | 自定义区段 | 在 Target Classic 中，自定义区段（也称为“特定于营销活动”的区段）专门用于特定的营销活动。 它们作为营销活动的一部分被创建，无法在其他营销活动中重复使用。 |
-| 共享受众 | 可以在 [!DNL Adobe Experience Cloud] 解决方案之间共享受众。 有关示例，请参阅[受众](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html?lang=zh-Hans&?lang=zh-Hans)。 |
+| 共享受众 | 可以在 [!DNL Adobe Experience Cloud] 解决方案之间共享受众。 有关示例，请参阅[受众](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html??lang=zh-Hans)。 |
 
 要了解访客轮廓如何跟踪与网站访客相关的信息，请参阅[访客轮廓](/help/main/c-target/c-visitor-profile/visitor-profile.md#concept_5E53D1A6DF224D7BAE76F4AE390B9DA1)。
 
@@ -156,7 +158,7 @@ Target 包括多种活动类型。 下表提供了每种活动类型的概述，
 * 选择相应的活动类型以实现目标
 * 介绍适用于所有活动类型的三步引导式工作流
 
->[!VIDEO](https://video.tv.adobe.com/v/30323?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/17386)
 
 ### 在Adobe Target中使用受众(6:21) ![概述徽章](/help/main/assets/overview.png)
 
@@ -168,4 +170,4 @@ Target 包括多种活动类型。 下表提供了每种活动类型的概述，
 * 将活动定位到受众
 * 在活动中使用受众进行被动报告
 
->[!VIDEO](https://video.tv.adobe.com/v/30336?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/17398)

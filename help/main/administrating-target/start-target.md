@@ -4,6 +4,7 @@ description: 在收到Adobe Experience Cloud的电子邮件邀请后，执行Ado
 title: 从何处开始管理[!DNL Target]？
 feature: Administration & Configuration
 role: Admin
+level: Beginner
 exl-id: b60236da-20ae-4bab-b261-6a33d2f70e23
 TQID: 'https://experienceleague.adobe.com/GfadY-knTwzXCB-n1AZ9u3PtoAyJokn1OXu3elRhgXk'
 product_v2:
@@ -22,7 +23,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 553aa8fb523a62f72f0e2be7d7fd1b4eb663da6b
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '556'
 ht-degree: 9%
@@ -42,7 +43,7 @@ ht-degree: 9%
 
 [!DNL Adobe Admin Console]中的系统管理员必须通过邀请您加入，将您添加为[!DNL Target]中的用户。 管理员还应将您添加到一个或多个特定于角色的产品配置文件（用户组）。 这两项任务均在[Adobe Admin Console](https://adminconsole.adobe.com)中完成。
 
-有关分步指南，请参阅Adobe企业文档中的[了解如何管理用户和产品配置文件](https://helpx.adobe.com/cn/enterprise/using/users.html)。
+有关分步指南，请参阅Adobe企业文档中的[了解如何管理用户和产品配置文件](https://helpx.adobe.com/enterprise/using/users.html)。
 
 管理员完成这些步骤后，您将收到一封邀请电子邮件。
 

@@ -3,6 +3,8 @@ keywords: 优先级;体验创建;优先级;体验;受众;切换体验;可视化�
 description: 了解访客如何在配置文件发生更改时在[!DNL Adobe Target] [!UICONTROL 体验定位] (XT)活动中的体验之间进行切换。
 title: 访客能否在[!UICONTROL 体验定位]活动中切换体验？
 feature: Experience Targeting
+role: User
+level: Intermediate
 exl-id: 8d931764-8ba7-4eac-99db-60659086b8be
 TQID: 'https://experienceleague.adobe.com/4bBukCristluFUClhewMcSsNMTPjLjXEqM1QyyropKU'
 product_v2:
@@ -19,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: aaa094f4f36b6088ca180637d8054b6d5ff59d60
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '825'
 ht-degree: 20%

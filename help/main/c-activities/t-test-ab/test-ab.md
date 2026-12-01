@@ -3,6 +3,8 @@ keywords: AB；A/B；AB...n；比较体验；定位；比较内容；自动定�
 description: 在[!DNL Target] - [!UICONTROL 手动]、[!UICONTROL 自动分配]和[!UICONTROL 自动定位]中浏览A/B测试活动。
 title: 发现[!DNL Target]中可用的A/B测试活动。
 feature: A/B Tests
+role: User
+level: Beginner
 exl-id: e8ff8994-a0a9-4fc7-8fcb-e3a1b7697604
 TQID: 'https://experienceleague.adobe.com/wcflYDj0VB7dJODNO6XjFHB0PPIhN4aUrBJxbKPoNdg'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '668'
 ht-degree: 19%

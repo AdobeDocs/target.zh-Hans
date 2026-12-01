@@ -3,6 +3,8 @@ keywords: analytics for target；a4t；Analytics作为报表源；Analytics
 description: 了解如何使用Analytics for [!DNL Target] (A4T)。 通过A4T，可访问使用Analytics量度和受众区段的[!DNL Target]活动的Analytics报表。
 title: 如何在A4T中使用报表？
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate, Experienced
 exl-id: cab5dc5f-166a-468e-8382-ae734684afdd
 TQID: 'https://experienceleague.adobe.com/oYF9-9IHLmdxfWV-k3FLYd26rkXgOE9CddNTldF9TSY'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1320'
 ht-degree: 40%
@@ -39,7 +41,7 @@ ht-degree: 40%
 
 每次访客在页面上看到活动内容时，[!DNL Target]都会直接对[!DNL Analytics]进行服务器到服务器调用，包括访客看到的活动和体验。 每次进行转换时，[!DNL Target]还会调用[!DNL Analytics]。 [!DNL Analytics]将转化添加为名为“活动转化”的特定新[!DNL Analytics]事件，该事件将与[!DNL Analytics]收集的其他数据一起进行跟踪。
 
-如果使用[!UICONTROL Select]操作并且您对&#x200B;*参加者*&#x200B;进行排序，则报告中只会显示选定时间段内接收参加者的体验。
+如果使用[!UICONTROL Select]操作，并且您对&#x200B;*参加者*&#x200B;进行排序，则报告中只会显示选定时间段内接收参加者的体验。
 
 >[!NOTE]
 >
@@ -103,14 +105,14 @@ ht-degree: 40%
 1. 单击&#x200B;**[!UICONTROL 工具]** > **[!UICONTROL Data Warehouse]**。
 1. 在 **[!UICONTROL Data Warehouse 请求]**&#x200B;选项卡中，填写相应的字段。
 
-   有关各个字段的更多信息，请参阅 [Data Warehouse](https://experienceleague.adobe.com/docs/analytics/export/data-warehouse/data-warehouse.html?lang=zh-Hans) 中的“Data Warehouse 请求描述”。
+   有关各个字段的更多信息，请参阅 [Data Warehouse](https://experienceleague.adobe.com/docs/analytics/export/data-warehouse/data-warehouse.html) 中的“Data Warehouse 请求描述”。
 
    | 字段 | 说明 |
    |--- |--- |
    | 请求名称 | 指定请求的名称。 |
    | 报告日期 | 指定时间段和时间粒度。<br>对于首次请求，最好选择不超过 1 小时或 1 天的数据。  请求的时间段越长，Data Warehouse 文件处理的时间也就会越长，因此第一次最好请求较短时间段内的数据，以确保文件返回预期的结果。 之后，转到“请求管理器”，复制您的请求，然后在第二次请求中请求更多的数据。 此外，如果您将粒度切换为“无”以外的任何粒度，则文件大小将急剧增加。<br>![Data Warehouse](/help/main/c-reports/assets/datawarehouse.png) |
    | 可用区段 | 根据需要应用区段。 |
-   | 划分 | 选择所需的维度：“标准”维度是现成的(OOTB)，而“自定义”维度包含eVar和prop。 如果需要访客ID级别信息，建议您使用“访客ID”，而不是“Experience Cloud访客ID”。<ul><li>访客 ID 是 Analytics 使用的最终 ID。 访客 ID 将为 AID（如果客户是旧客户）或 MID（如果客户是新客户，或者清除了自 MC 访客 ID 服务启动以来的 Cookie）。</li><li>仅当客户是新客户，或者清除了自 MC 访客 ID 服务启动以来的 Cookie 时，才会为客户设置 Experience Cloud 访客 ID。</li></ul> |
+   | 划分 | Select所需的维度：“标准”维度是开箱即用(OOTB)的，而“自定义”维度包含eVar和prop。 如果需要访客ID级别信息，建议您使用“访客ID”，而不是“Experience Cloud访客ID”。<ul><li>访客 ID 是 Analytics 使用的最终 ID。 访客 ID 将为 AID（如果客户是旧客户）或 MID（如果客户是新客户，或者清除了自 MC 访客 ID 服务启动以来的 Cookie）。</li><li>仅当客户是新客户，或者清除了自 MC 访客 ID 服务启动以来的 Cookie 时，才会为客户设置 Experience Cloud 访客 ID。</li></ul> |
    | 量度 | 选择所需的量度。 “标准”量度为开箱即用量度，而“自定义”量度包含自定义事件。 |
    | 报表预览 | 在计划报表之前查看您的设置。<br>![Data Warehouse 2](/help/main/c-reports/assets/datawarehouse2.png) |
    | 计划提交 | 输入要向其传送文件的电子邮件地址，命名文件，然后选择[!UICONTROL 立即发送]。<br>注意：可在[!UICONTROL 高级传送选项]<br>![计划传送](/help/main/c-reports/assets/datawarehouse3.png)下通过FTP传送文件。 |
@@ -123,5 +125,5 @@ ht-degree: 40%
 
 有关 [!DNL Data Warehouse] 的更多信息，请访问 [!DNL Analytics] 帮助文档中的以下链接：
 
-* [创建Data Warehouse请求](https://experienceleague.adobe.com/docs/analytics/export/data-warehouse/t-dw-create-request.html?lang=zh-Hans)
-* [Data Warehouse最佳实践](https://experienceleague.adobe.com/docs/analytics/export/data-warehouse/data-warehouse-bp.html?lang=zh-Hans)
+* [创建Data Warehouse请求](https://experienceleague.adobe.com/docs/analytics/export/data-warehouse/t-dw-create-request.html)
+* [Data Warehouse最佳实践](https://experienceleague.adobe.com/docs/analytics/export/data-warehouse/data-warehouse-bp.html)

@@ -3,8 +3,10 @@ keywords: AI见解；Experimentation Accelerator；机会；活动概述
 description: 了解如何在Adobe Target活动概述中使用Experimentation Accelerator中AI生成的见解和优化机会。
 title: 活动概述中的AI见解
 feature: Activities
+role: User
+level: Intermediate
 badge: label="Beta" type="Informative"
-source-git-commit: ec6df29fa12dab229b89c061a9db3374e38c2152
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '788'
 ht-degree: 35%
@@ -73,7 +75,7 @@ ht-degree: 35%
 
 1. 在[!DNL Adobe Target]中打开您的活动。
 
-1. 选择&#x200B;**[!UICONTROL AI Insights]**&#x200B;菜单以打开配置面板。
+1. Select **[!UICONTROL AI Insights]**&#x200B;菜单以打开配置面板。
 
 1. 单击![](assets/do-not-localize/Smock_Edit_18_N.svg)为您的试验创建一个假设验证。
 
@@ -90,7 +92,7 @@ ht-degree: 35%
 
    ![](assets/ai-insights-1.png)
 
-1. 选择&#x200B;**[!UICONTROL 上载图像]**&#x200B;从本地文件上载每个体验的首选屏幕快照。
+1. Select **[!UICONTROL 上传图像]**&#x200B;以从本地文件上传每个体验的首选屏幕快照。
 
    ![](assets/ai-insights-2.png)
 
@@ -132,7 +134,7 @@ ht-degree: 35%
 
    ![](assets/ai-insights-5.png)
 
-1. 选择一个Opportunity以打开Opportunity Details窗口，该窗口概述了特定的Experience或Variation。 此视图包括：
+1. Select提供了一个打开Opportunity Details窗口的机会，该窗口概述了特定体验或变体。 此视图包括：
 
    * 用于生成机会的当前体验图像。
 

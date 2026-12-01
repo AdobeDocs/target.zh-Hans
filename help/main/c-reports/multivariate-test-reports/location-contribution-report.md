@@ -3,6 +3,8 @@ keywords: MVT;多变量测试;位置贡献报表
 description: 了解如何对Adobe [!DNL Target] [!UICONTROL 体验定位]活动使用位置贡献报表，以显示每个元素和每个选件的性能。
 title: 如何为[!UICONTROL 多变量测试]活动使用[!UICONTROL 位置贡献]报表？
 feature: Reports
+role: User
+level: Intermediate
 exl-id: 2fb7d2b3-d981-44fd-9bb2-021903605a09
 TQID: 'https://experienceleague.adobe.com/oS9GtjO8wG2bcAWQWj3IWtwAgtfGHnHMYwPd-8u0zjc'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '285'
 ht-degree: 35%
@@ -47,4 +49,4 @@ ht-degree: 35%
 
 本视频演示了如何使用[!DNL Target]三步引导式工作流创建多变量测试。 对位置贡献报表的介绍开始于 8:45。
 
->[!VIDEO](https://video.tv.adobe.com/v/30337?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/17395)

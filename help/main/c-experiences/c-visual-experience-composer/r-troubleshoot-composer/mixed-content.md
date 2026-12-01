@@ -3,6 +3,8 @@ keywords: 混合内容;安全;不安全;chrome;故障排除;vec;可视体验编�
 description: 了解如何在[!DNL Chrome]、[!DNL Firefox]和[!DNL Edge]中启用混合内容。
 title: 如何在我的浏览器中启用混合内容
 feature: Visual Experience Composer (VEC)
+role: User
+level: Beginner
 exl-id: a2209af6-65e5-427e-b2cb-53b803728ef3
 TQID: 'https://experienceleague.adobe.com/6Q1UvNmU-vSr9sp3pe2JN-wkjFUMWFxtPkgQegArrVw'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '624'
 ht-degree: 11%

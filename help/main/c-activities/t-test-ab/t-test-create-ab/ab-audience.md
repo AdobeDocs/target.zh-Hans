@@ -1,8 +1,10 @@
 ---
 keywords: 受众;选择受众;选取受众;选择器
 description: 根据受众条件定义哪些网站访客加入您的Adobe [!DNL Target]活动。
-title: 如何在[!DNL Target] A/B活动中选择受众？
+title: 如何在[!DNL Target] A/B活动中Select受众？
 feature: A/B Tests
+role: User
+level: Intermediate
 exl-id: 281ae227-c593-4b71-ad12-865430b332be
 TQID: 'https://experienceleague.adobe.com/7W8BrRxk4mKlYlgGb-GSOuc0kRMRWBvSochz9STYrTs'
 product_v2:
@@ -19,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 4876228feee28031373f7e0abe62a66b05b15274
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '497'
 ht-degree: 2%
@@ -40,7 +42,7 @@ ht-degree: 2%
 
 有关流程图中所有选项的更多信息，请参阅[创建A/B测试活动](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md)。
 
-## 选择活动的受众
+## Select受众来参与活动
 
 受众可控制哪些人会看到您的活动。 只有与受众匹配的访客才能进入该受众，并且您可以决定参加该受众的访客份额。 默认情况下，活动会定位所有访客。
 

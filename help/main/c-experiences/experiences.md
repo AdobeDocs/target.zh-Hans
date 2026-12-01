@@ -3,6 +3,8 @@ keywords: 体验；可视化体验编辑器；增强型体验编辑器；基于�
 description: 详细了解Adobe体验编辑器 — 可视化体验编辑器(VEC)、基于表单的体验编辑器和单页可视化体验编辑器。
 title: '[!DNL Target]提供哪些体验编辑器？'
 feature: Experiences and Offers
+role: User
+level: Beginner
 exl-id: 83daca9f-c154-487e-83cd-e458d50cece2
 TQID: 'https://experienceleague.adobe.com/M6qSdXMgnhZjKOwvH6dMI35uetwpnt7oa9GmlrMkMjw'
 product_v2:
@@ -23,7 +25,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 5eb9c52c66c309a3db66cf01e01f6a3f09dc2ac5
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '396'
 ht-degree: 28%

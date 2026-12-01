@@ -3,6 +3,8 @@ keywords: target用户界面；用户界面；ui；公告；事件；通知
 description: 熟悉用户界面并查找更深入的信息的链接，以帮助您充分利用[!DNL Target]。
 title: 如何使用[!DNL Target] UI？
 feature: Overview
+role: User
+level: Beginner
 exl-id: ce4c72b2-b635-406b-9830-650816445a64
 TQID: 'https://experienceleague.adobe.com/oO4N94r8-ZP3Et-P0b-31zl3apkEhqlJLJUUOQmFGAg'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1443'
 ht-degree: 23%
@@ -50,7 +52,7 @@ ht-degree: 23%
 
 *组织*&#x200B;是一个实体，管理员从中可配置组和用户，并控制 [!DNL Adobe Experience Cloud] 中的单点登录。 组织的作用类似于一个衔接所有 [!DNL Experience Cloud] 产品和解决方案的登录公司。 大多数情况下，组织即是您的公司名称。 但是，公司可以具有多个组织。
 
-如果您的公司有多个组织，请从[!UICONTROL 组织]下拉列表中选择所需的组织：
+如果您的公司有多个组织，请从[!UICONTROL 组织]下拉列表中Select所需的组织：
 
 ![“组织”下拉列表](/help/main/c-intro/assets/organizations.png)
 
@@ -134,7 +136,7 @@ ht-degree: 23%
 
 主动公告提醒您发生断电事件和维护事件。
 
-在[Adobe Status](https://status.adobe.com/zh-cn/)页面上可找到更深入的信息。
+在[Adobe Status](https://status.adobe.com/)页面上可找到更深入的信息。
 
 ### 配置通知和公告
 
@@ -147,17 +149,17 @@ ht-degree: 23%
    * [!UICONTROL 电子邮件]
    * [!DNL Slack]
 
-1. 选择您希望视为高优先级的类别。
+1. Select中您想要视为高优先级的类别。
 
    >[!NOTE]
    >
-   >[!UICONTROL 新版本]和内容的更新是唯一适用于[!DNL Target]的通知类别。 其他类别适用于其他[!DNL Adobe]解决方案。
+   >[!UICONTROL 新版本]和内容]的[!UICONTROL 更新是唯一适用于[!DNL Target]的通知类别。 其他类别适用于其他[!DNL Adobe]解决方案。
 
-1. 选择您希望在浏览器中显示警报的通知。
+1. Select您希望在浏览器中显示警报的通知。
 
    这些警报会出现在浏览器的右上角几秒钟。 您可以选择查看高优先级类别、所有类别或隐藏所有通知弹出窗口。 您还可以配置是否希望通知保持可见状态，直到关闭它们，或者可以配置通知持续时间。
 
-1. 选择您希望接收通知电子邮件的频率：
+1. Select您希望接收通知电子邮件的频率：
 
    * [!UICONTROL 不发送电子邮件]
    * [!UICONTROL 即时通知]

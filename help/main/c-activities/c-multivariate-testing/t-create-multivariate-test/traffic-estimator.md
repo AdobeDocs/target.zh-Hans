@@ -3,6 +3,8 @@ keywords: 流量估算；流量估算器；估算；流量；置信度；统计�
 description: 了解如何使用流量估算器，该量度可让您知道您是否具有足够的流量以使[!DNL Adobe Target] [!UICONTROL 多变量测试]活动成功。
 title: '[!UICONTROL 多变量测试] (MVT)活动需要多少流量？'
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: 2b32f4a7-b9b4-40bf-a17b-88225bc88787
 TQID: 'https://experienceleague.adobe.com/XHBXV7Jtvp87ve4NTd-016E2dFkHTbPu-8-nY8GE-VM'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0ae6991a6a86854bd64a632070a1fcbe544cc606
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '656'
 ht-degree: 8%

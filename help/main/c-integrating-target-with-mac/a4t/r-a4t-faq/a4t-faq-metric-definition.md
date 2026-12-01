@@ -3,6 +3,8 @@ keywords: FAQ;常见问题解答;Analytics for Target;A4T;量度;量度定义
 description: 查找有关量度定义和使用Analytics for [!DNL Target] (A4T)的问题的答案。 A4T允许您将Analytics报表与Adobe [!DNL Target]活动结合使用。
 title: 可在何处找到有关A4T的量度定义的信息？
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate
 exl-id: 97442622-ba6d-46f8-bfac-72638875d889
 TQID: 'https://experienceleague.adobe.com/CLUm25T-5PCOzdXVL94kCgvqM-OL3dZzWXkG1qmN8IE'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '369'
 ht-degree: 34%

@@ -3,6 +3,8 @@ keywords: 体验;json;AEM;Adobe Experience Manager;导出到 Adobe Target;内容
 description: 了解如何在[!DNL Adobe Target]活动中使用[!DNL Adobe Experience Manager] [!UICONTROL 内容片段]。
 title: 如何使用[!DNL Adobe Experience Manager] (AEM) [!UICONTROL 内容片段]？
 feature: Integrations
+role: User, Admin
+level: Intermediate
 exl-id: 2057d9fe-c0f9-41d5-82e1-529db9ef7ca5
 TQID: https://experienceleague.adobe.com/tb500kFSZoR3czs10Gs3EIOWEX2ybnd7tSWwDmWSMWQ
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '777'
 ht-degree: 20%
@@ -55,15 +57,15 @@ ht-degree: 20%
 
 ## 要求 {#requirements}
 
-您必须使用[[!DNL AEM] as a Cloud Service](https://experienceleague.adobe.com/docs/experience-manager-cloud-service.html?lang=zh-Hans){target=_blank}。 您的客户代表可帮助确保您满足使用此功能的要求：
+您必须使用[[!DNL AEM] as a Cloud Service](https://experienceleague.adobe.com/docs/experience-manager-cloud-service.html){target=_blank}。 您的客户代表可帮助确保您满足使用此功能的要求：
 
 请联系 [Adobe Target 客户关怀](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)以启用集成并为您提供身份验证详细信息。
 
 ## 在[!DNL AEM]中配置和使用[!UICONTROL 内容片段] {#section_745C8EFE29F547A2958FDBF61A5ADF7B}
 
-要导出[!UICONTROL 内容片段]以在[!DNL Target]活动中使用，您必须在AEM中执行一些初步步骤。 有关详细信息，请参阅&#x200B;*Adobe Target as a Cloud Service文档*&#x200B;中的[将内容片段导出到Experience Manager](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/integrations/content-fragments-target.html?lang=zh-Hans){target=_blank}。
+要导出[!UICONTROL 内容片段]以在[!DNL Target]活动中使用，您必须在AEM中执行一些初步步骤。 有关详细信息，请参阅&#x200B;*Adobe Target as a Cloud Service文档*&#x200B;中的[将内容片段导出到Experience Manager](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/integrations/content-fragments-target.html){target=_blank}。
 
-有关设计、创建、管理和发布[!UICONTROL 内容片段]的信息，请参阅[Experience Manager as a Cloud Service文档](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/home.html?lang=zh-Hans){target=_blank}中的[[!UICONTROL 内容片段]](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/authoring/fundamentals/content-fragments.html?lang=zh-Hans){target=_blank}和[使用内容片段](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/administering/content-fragments/content-fragments.html?lang=zh-Hans){target=_blank}。
+有关设计、创建、管理和发布[!UICONTROL 内容片段]的信息，请参阅[Experience Manager as a Cloud Service文档](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/home.html){target=_blank}中的[[!UICONTROL 内容片段]](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/authoring/fundamentals/content-fragments.html?lang=zh-Hans){target=_blank}和[使用内容片段](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/administering/content-fragments/content-fragments.html){target=_blank}。
 
 ## 在[!DNL Target]活动中使用[!UICONTROL 内容片段] {#section_17CE4BE6B2B74CCEBAE0C68DEB84ABB9}
 
@@ -91,13 +93,13 @@ ht-degree: 20%
 
 **要使用基于[!UICONTROL 表单的体验编辑器]的[!UICONTROL 内容片段]：**
 
-1. 在[!DNL Target]中，在[基于表单的体验编辑器](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E)中创建或编辑体验时，在页面上选择要插入[!DNL AEM]内容的位置，然后选择&#x200B;**[!UICONTROL 更改内容片段]**&#x200B;以显示[!UICONTROL 选择内容片段]列表。
+1. 在[!DNL Target]中，在[基于表单的体验编辑器](/help/main/c-experiences/form-experience-composer.md#form-experience-composer)中创建或编辑体验时，在页面上选择要插入[!DNL AEM]内容的位置，然后选择&#x200B;**[!UICONTROL 更改内容片段]**&#x200B;以显示[!UICONTROL 选择内容片段]列表。
 
    ![内容片段列表图像](/help/main/c-integrating-target-with-mac/aem/assets/choose-content-fragment.png)
 
    [!UICONTROL 内容片段]列表显示在[!DNL AEM]中创建的内容，该内容现在可从[!DNL Target]中以本地方式使用。
 
-1. 选择所需的[!UICONTROL 内容片段]，然后单击&#x200B;**[!UICONTROL 保存]**。
+1. Select所需的[!UICONTROL 内容片段]，然后单击&#x200B;**[!UICONTROL 保存]**。
 1. 配置完活动。
 
 ## 其他信息

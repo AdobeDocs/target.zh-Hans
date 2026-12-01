@@ -3,6 +3,8 @@ keywords: Target；报表；报表设置；多个量度；量度；显示的量�
 description: 了解如何使用Adobe Target选择要在报表中查看的多个指标。
 title: 如何在报表中查看多个量度？
 feature: Reports
+role: User
+level: Beginner
 exl-id: 8d8aedd8-4583-4131-8ae0-df14e071940a
 TQID: 'https://experienceleague.adobe.com/mXLlrS1wwfISfxWxq2c-sMDJP1vqxQjbqM-DsLJK9bY'
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '439'
 ht-degree: 55%

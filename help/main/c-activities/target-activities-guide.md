@@ -3,6 +3,8 @@ keywords: 活动指南;活动;活动类型;活动操作
 description: 下载一个交互式 PDF，其中说明 [!DNL Adobe Target] 中的各种活动类型。
 title: '[!DNL Target]中提供了哪些活动类型？'
 feature: Activities
+role: User
+level: Beginner
 exl-id: fa62592d-230a-4388-94bb-d9bc3bdfe973
 TQID: 'https://experienceleague.adobe.com/-q-l6teGnZIZWbS7MR9-yCoBKnEbc156-YybqoYZ0a0'
 product_v2:
@@ -28,7 +30,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1573'
 ht-degree: 61%
@@ -47,7 +49,7 @@ ht-degree: 61%
 >
 >为了获得最佳体验并与他人共享，请下载交互式 [Adobe Target 活动指南 PDF](/help/main/assets/activities_guide_82817.pdf)。
 >
->本文不包含有关[**[!UICONTROL Recommendations &#x200B;]**&#x200B;活动](/help/main/c-recommendations/recommendations.md)的信息。 但是，您可以在&#x200B;**[!UICONTROL &#x200B; A/B测试&#x200B;]**、**[!UICONTROL &#x200B;自动分配&#x200B;]**、**[!UICONTROL &#x200B;自动定位&#x200B;]**&#x200B;和&#x200B;**[!UICONTROL &#x200B;体验定位&#x200B;]**(XT)活动中包含推荐。 有关更多信息，请参阅[将推荐作为产品建议](/help/main/c-recommendations/recommendations-as-an-offer.md)。 要使用此功能，您需要拥有 [Target Premium 许可证](/help/main/c-intro/intro.md#premium)。
+>本文不包含有关[**[!UICONTROL Recommendations ]**活动](/help/main/c-recommendations/recommendations.md)的信息。 但是，您可以在**[!UICONTROL  A/B测试&#x200B;]**、**[!UICONTROL &#x200B;自动分配&#x200B;]**、**[!UICONTROL &#x200B;自动定位&#x200B;]**和**[!UICONTROL &#x200B;体验定位&#x200B;]**(XT)活动中包含推荐。 有关更多信息，请参阅[将推荐作为产品建议](/help/main/c-recommendations/recommendations-as-an-offer.md)。 要使用此功能，您需要拥有 [Target Premium 许可证](/help/main/c-intro/intro.md#premium)。
 
 ## 该活动有什么作用？ {#section_4ECAACC68723402EB3649033190E1BBC}
 

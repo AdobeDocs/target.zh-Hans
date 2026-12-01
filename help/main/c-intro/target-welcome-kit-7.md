@@ -3,6 +3,8 @@ keywords: 欢迎套件;target 欢迎套件;简介;简介;快速入门
 description: 让我们开始您在Adobe [!DNL Target]中的第一个活动，以使您可从投资获得ROI。
 title: 我需要在 Target 中创建我的第一个活动。 我从哪里开始？
 feature: Overview
+role: User
+level: Beginner
 exl-id: 4d07b088-a577-4c82-b35f-18d0be8428d8
 TQID: 'https://experienceleague.adobe.com/q9wWzcT6SV-CjcPBnxGmf4Nqwh8hIFBclxBo5O8nQ-M'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1754'
 ht-degree: 69%

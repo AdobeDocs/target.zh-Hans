@@ -4,6 +4,7 @@ description: 了解如何在您的网站上实施Adobe [!DNL Target]。 设置�
 title: 如何在我的网站上实施[!DNL Target]？
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: 7cbe95cf-82f7-490f-a3f1-cc882ca489a6
 TQID: 'https://experienceleague.adobe.com/2QbhX9ZAYmeC6szEtqe18-q6bKIkWGwJBsuj2xExn8A'
 product_v2:
@@ -27,7 +28,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '186'
 ht-degree: 11%
@@ -40,7 +41,7 @@ ht-degree: 11%
 
 >[!NOTE]
 >
->[!DNL Adobe Experience Platform]中的标记是实施[!DNL Target]的首选方法。 [!DNL Adobe Experience Platform]中的标记是来自[!DNL Adobe]的下一代标记管理功能。 标记为客户提供了一种简单的方式来部署和管理用来加强相关客户体验的分析、营销和广告标记。 有关详细信息，请参阅[使用 [!DNL Adobe Experience Platform]实施 [!DNL Target] &#x200B;](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-using-adobe-launch.html){target=_blank}。
+>[!DNL Adobe Experience Platform]中的标记是实施[!DNL Target]的首选方法。 [!DNL Adobe Experience Platform]中的标记是来自[!DNL Adobe]的下一代标记管理功能。 标记为客户提供了一种简单的方式来部署和管理用来加强相关客户体验的分析、营销和广告标记。 有关详细信息，请参阅[使用 [!DNL Adobe Experience Platform]实施 [!DNL Target] ](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-using-adobe-launch.html){target=_blank}。
 
 1. 要访问[!UICONTROL 实现]页面，请单击&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL 实现]**。
 

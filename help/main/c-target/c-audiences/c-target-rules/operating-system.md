@@ -3,6 +3,8 @@ keywords: 定位;定位操作系统;操作系统;定位 OS;OS;定位 Linux;Linux
 description: 了解如何定位使用特定操作系统（Linux、Macintosh或Windows）的访客。
 title: 我是否可以根据操作系统定位访客？
 feature: Audiences
+role: User
+level: Beginner
 exl-id: 0d6b6b1c-5c00-49f5-ae2b-c70eb3f713fc
 TQID: https://experienceleague.adobe.com/gK1ZHjMBuGVhQdx5QMlvCGpRcl-8BYbibGLcw2UWBmw
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 138
+source-wordcount: '138'
 ht-degree: 41%
-
 ---
-
 # 操作系统
 
 您可以定位使用使用特定操作系统的[!DNL Adobe Target]的访客。
@@ -48,4 +48,4 @@ ht-degree: 41%
 * 创建受众
 * 定义受众类别
 
->[!VIDEO](https://video.tv.adobe.com/v/3507778?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)

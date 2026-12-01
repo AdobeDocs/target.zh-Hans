@@ -1,8 +1,10 @@
 ---
 keywords: 变量;轮廓;参数;内置轮廓;方法;URL 变量;地域轮廓;第三方轮廓;mbox 变量;营销活动变量;客户属性
 description: 查看在Adobe Target中的配置文件脚本中有用的各种配置文件、变量和参数的列表。
-title: ' [!DNL Target]中使用了哪些配置文件、变量和参数？'
+title: '[!DNL Target]中使用了哪些配置文件、变量和参数？'
 feature: Audiences
+role: User, Developer
+level: Experienced
 exl-id: 96ef9a56-fe76-428e-a164-c01829fdf45d
 TQID: https://experienceleague.adobe.com/YMF4eXnu758kloK--c2mBzP-rwLBNRO2jLoV6s-P5JM
 product_v2:
@@ -25,13 +27,11 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 699
+source-wordcount: '699'
 ht-degree: 59%
-
 ---
-
 # 轮廓和变量一览表
 
 此页面列出了轮廓脚本中有用的轮廓、变量和参数。
@@ -106,7 +106,7 @@ ht-degree: 59%
 | mbox.param(&#39;param_name&#39;) |  |
 | 与每个请求一起自动传递的参数：<ul><li>mbox.param(&#39;browserHeight&#39;)</li><li>mbox.param(&#39;browserTimeOffset&#39;)</li><li>mbox.param(&#39;browserWidth&#39;)</li><li>mbox.param(&#39;colorDepth&#39;)</li><li>mbox.param(&#39;mboxXDomain&#39;)</li><li>mbox.param(&#39;mboxTime&#39;)</li><li>mbox.param(&#39;screenHeight&#39;)</li><li>mbox.param(&#39;screenWidth&#39;)</li></ul> |  |
 | 与订单 mbox 一起传递的参数：<ul><li>mbox.param(&#39;orderId&#39;)</li><li>mbox.param(&#39;orderTotal&#39;)</li><li>mbox.param(&#39;productPurchasedId&#39;)</li></ul> |  |
-| mbox3rdPartyId | 用于将客户 ID 同步到 Target mboxPCID 的 mbox 参数。 客户 ID 是指贵公司用于跟踪访客的 ID，例如 CRM ID、会员 ID 或诸如此类的 ID。 然后，可以使用此ID通过配置文件API和[客户属性](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=zh-Hans){target=_blank}添加信息。 |
+| mbox3rdPartyId | 用于将客户 ID 同步到 Target mboxPCID 的 mbox 参数。 客户 ID 是指贵公司用于跟踪访客的 ID，例如 CRM ID、会员 ID 或诸如此类的 ID。 然后，可以使用此ID通过配置文件API和[客户属性](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html){target=_blank}添加信息。 |
 | mboxPageValue | 在每个 mbox 调用中，都会为页面分配值。 |
 | mboxDebug | 仅用于调试信息。 已添加到at.js所查找的页面URL中。 |
 | mboxOverride.browserIp | 设置与实际位置不同的地理位置，以便测试其他位置中某些内容的显示方式。<br>**注意：**&#x200B;只有在测试活动而不是在生产环境中时，才应使用mboxOverride参数。 使用 [Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T) 时，使用任何 mboxOverride 参数都可能导致报表不一致。 您应使用[活动 QA 模式](/help/main/c-activities/c-activity-qa/activity-qa.md)，以确保活动在推送到实时环境之前可以按预期方式运行。 |

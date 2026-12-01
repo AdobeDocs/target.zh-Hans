@@ -3,6 +3,8 @@ keywords: 内容库;资产;注释;复制;删除资产;下载资产;编辑内容;
 description: 组织和优化[!UICONTROL 选件]库中的代码和图像选件。
 title: 浏览[!UICONTROL 选件]库中的内容管理
 feature: Experiences and Offers
+role: User
+level: Intermediate
 exl-id: 2668ba68-29c8-4c3f-bebc-ba62760a8a61
 TQID: 'https://experienceleague.adobe.com/xETbt9jN1zca-gyeKLFVxPvcYEQVBJn-N1zoimiDJko'
 product_v2:
@@ -19,7 +21,7 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '794'
 ht-degree: 11%
@@ -55,14 +57,14 @@ ht-degree: 11%
 
 查看[!UICONTROL 图像选件]页面时，您可以通过单击[!UICONTROL 标题]列左侧的选件或文件夹缩略图，然后选择相应的操作来对项目执行以下操作。
 
-* **文件夹**：选择一个或多个要对其执行以下操作：
+* **文件夹**： Select一个或多个要对其执行以下操作：
 
   * 下载：下载文件夹及其内容。
   * 复制：复制文件夹及其内容。
-  * 移动：单击“**[!UICONTROL 移动]**”图标；保持文件夹的相同名称，或对其进行重命名；单击“**[!UICONTROL 选择目标]**”以选择要移动文件夹的位置，然后单击“**[!UICONTROL 移动]**”。
-  * 删除（请参阅删除项[&#128279;](#delete)时的注意事项。）
+  * 移动：单击“**[!UICONTROL 移动]**”图标；保持文件夹的相同名称，或对其进行重命名；单击“**[!UICONTROL Select目标]**”以选择要将文件夹移动到的位置，然后单击“**[!UICONTROL 移动]**”。
+  * 删除（请参阅删除项](#delete)时的[注意事项。）
 
-* **选件**：选择一个或多个要对其执行以下操作：
+* **选件**：要对其执行以下操作，Select会提供一个或多个图像选件：
 
   * [!UICONTROL 共享]：与组织中的人员或组共享图像选件。
   * [!UICONTROL 下载]：下载图像选件或文件夹及其内容。

@@ -3,6 +3,8 @@ keywords: 定位;体验;添加体验;体验添加
 description: 使用[!UICONTROL 可视化体验编辑器] (VEC)向活动添加体验。
 title: 如何在A/B活动中添加体验？
 feature: A/B Tests
+role: User
+level: Beginner, Intermediate
 exl-id: c0f1b5a7-07b0-46c2-97f3-95dcc0fcbe3d
 TQID: 'https://experienceleague.adobe.com/7qEiUXkfMbPmtB2eMio0LztOYM3naHxG-WRQZOyMmlU'
 product_v2:
@@ -17,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '472'
 ht-degree: 25%
@@ -40,7 +42,7 @@ ht-degree: 25%
 
    创建新活动后，VEC在左侧显示两个选项卡：体验A和体验B。体验A是控制体验。 您可以在测试中添加多个体验。
 
-1. 选择要更改的元素，然后进行所需的更改。
+1. Select要更改的元素并进行所需的更改。
 
    将鼠标悬停在页面上的元素上时，这些元素会高亮显示。 任何高亮显示的元素都可以使用 VEC 进行更改。 如果您使用[!DNL Target Classic]（以前为[!DNL Test&Target]）在页面上创建了[!DNL Target]请求，则[!DNL Target]请求将显示为一个元素，该元素显示请求名称，并且可以像任何其他元素一样进行修改。
 
@@ -81,7 +83,7 @@ ht-degree: 25%
 
 1. 指定要将体验重定向到的URL。
 
-1. （视情况而定）选中&#x200B;**[!UICONTROL 包含当前查询参数]**&#x200B;复选框。
+1. （视情况而定）Select **[!UICONTROL 包含当前查询参数]**&#x200B;复选框。
 
 1. 单击&#x200B;**[!UICONTROL 保存]**。
 

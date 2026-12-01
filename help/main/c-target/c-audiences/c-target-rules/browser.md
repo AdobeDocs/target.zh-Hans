@@ -1,8 +1,10 @@
 ---
 keywords: 浏览器选项;类型;浏览器类型;浏览器语言;语言;版本;浏览器版本
-description: 了解如何在 [!DNL Adobe Target] 中创建受众，以定位访问您的页面时使用特定浏览器或特定浏览器选项的用户。
+description: 了解如何在[!DNL Adobe Target]中创建受众，以定位访问您的页面时使用特定浏览器或特定浏览器选项的用户。
 title: 我是否可以根据浏览器类型定位访客？
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: 8420bbe3-b58a-4ddb-89bb-0265dab6b5fc
 TQID: https://experienceleague.adobe.com/D7cLw1OVT61u8SgkjpzEvWylcX1uz14Ia4rf8jAJyXs
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 1116
+source-wordcount: '1117'
 ht-degree: 35%
-
 ---
-
 # [!UICONTROL 浏览器]
 
 您可以锁定使用特定浏览器或特定浏览器选项访问您的页面的用户。
@@ -42,34 +42,34 @@ ht-degree: 35%
 >
 >客户无需对此更新执行任何操作。 [!DNL Target] UI中的标签将来将更改，在进行这些更改时，将在[[!DNL Target] 发行说明（当前版本）](/help/main/r-release-notes/release-notes.md)中公布。
 >
->有关解决方法设置，请参阅以下[!UICONTROL 浏览器]受众属性（2024年4月30日）[&#128279;](#updates)中的更新 [!DNL iPad] 和 [!DNL iPhone] 。
+>有关解决方法设置，请参阅以下[!UICONTROL 浏览器]受众属性（2024年4月30日）](#updates)中的[更新 [!DNL iPad] 和 [!DNL iPhone] 。
 
 锁定浏览器的方式有两种：
 
 * **预先构建的受众：**&#x200B;如果您希望仅定位使用特定浏览器访问您的网站的访客，请使用预先构建的受众。 例如，如果您提供[!DNL Chrome]扩展，则只针对[!DNL Chrome]用户。
 
-   1. 设置活动时，从下拉列表中选择浏览器。
+  1. 设置活动时，从下拉列表中选择浏览器。
 
-      此选项可将活动仅定位到使用指定浏览器的访客。
+     此选项可将活动仅定位到使用指定浏览器的访客。
 
-      ![定位Chrome用户](/help/main/c-target/c-audiences/c-target-rules/assets/target-chrome.png)
+     ![定位Chrome用户](/help/main/c-target/c-audiences/c-target-rules/assets/target-chrome.png)
 
 * **自定义浏览器受众规则：**&#x200B;自定义受众允许您定位多个浏览器，或者针对特定浏览器、浏览器版本或浏览器语言设置规则或排除项。 根据浏览器属性定位活动时，此功能可提供极大的灵活性。
 
-   1. 在[!DNL Target]界面中，单击&#x200B;**[!UICONTROL 受众]** > **[!UICONTROL 创建受众]**。
-   1. 命名受众并添加可选描述。
-   1. 将&#x200B;**[!UICONTROL 浏览器]**&#x200B;拖放到受众生成器中。
+  1. 在[!DNL Target]界面中，单击&#x200B;**[!UICONTROL 受众]** > **[!UICONTROL 创建受众]**。
+  1. 命名受众并添加可选描述。
+  1. 将&#x200B;**[!UICONTROL 浏览器]**&#x200B;拖放到受众生成器中。
 
-      ![规则>浏览器](assets/target_browser.png)
+     ![规则>浏览器](assets/target_browser.png)
 
-   1. 单击&#x200B;**[!UICONTROL 选择]**，然后选择以下选项之一：
+  1. 单击&#x200B;**[!UICONTROL 选择]**，然后选择以下选项之一：
 
-      * **类型：**&#x200B;定位或排除特定浏览器。 请参阅[类型](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_6ADC758F23F145B3A310151546D83D56)。
-      * **语言：**&#x200B;定位或排除设置为使用特定语言的特定浏览器。 请参阅[语言](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_7520D1AA464A45A6843EABE2D2B431A1)。
-      * **版本：**&#x200B;定位或排除特定浏览器版本。 请参阅[版本](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_37CC8CE45DA04E8682AE6388321BA6EF)。
+     * **类型：**&#x200B;定位或排除特定浏览器。 请参阅[类型](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_6ADC758F23F145B3A310151546D83D56)。
+     * **语言：**&#x200B;定位或排除设置为使用特定语言的特定浏览器。 请参阅[语言](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_7520D1AA464A45A6843EABE2D2B431A1)。
+     * **版本：**&#x200B;定位或排除特定浏览器版本。 请参阅[版本](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_37CC8CE45DA04E8682AE6388321BA6EF)。
 
-   1. （可选）为受众设置其他规则。
-   1. 单击&#x200B;**[!UICONTROL 完成]**。
+  1. （可选）为受众设置其他规则。
+  1. 单击&#x200B;**[!UICONTROL 完成]**。
 
   以下示例显示了一个受众，其中包含版本91或92上的[!DNL Microsoft Edge]用户：
 
@@ -143,7 +143,7 @@ ht-degree: 35%
 * 创建受众
 * 定义受众类别
 
->[!VIDEO](https://video.tv.adobe.com/v/3507778?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 ## [!UICONTROL 浏览器]受众属性中[!DNL iPad]和[!DNL iPhone]的更新（2024年4月30日） {#updates}
 
@@ -151,9 +151,9 @@ ht-degree: 35%
 
 从[!DNL Target] Standard/Premium 24.3.1（2024年3月4日至6日）开始，使用Target UI创建的内置受众（如`Browser:iPad`和`Browser:iPhone`）已更新，以便使用`profile.mobile.deviceVendor`、`profile.mobile.isMobilePhone`和`profile.mobile.isTablet`对[!DNL iPad]和[!DNL iPhone]执行正确的定位。
 
-使用[!DNL Target] UI创建的内置受众（例如`Browser:iPad`和`Browser:iPhone`）将自动移至新的受众定义，无需客户执行任何操作。 但是，以后，您应该使用下面描述的设置[&#128279;](#ui)。
+使用[!DNL Target] UI创建的内置受众（例如`Browser:iPad`和`Browser:iPhone`）将自动移至新的受众定义，无需客户执行任何操作。 但是，以后，您应该使用下面描述的设置[](#ui)。
 
-如果您在任何配置文件脚本中使用`user.browserType`来检查它是[!DNL iPhone]还是[!DNL iPad]（例如，`user.browserType == 'iphone'`或`user.browserType != 'ipad'`），则在2024年4月30日之前，应按照[&#128279;](#profile-scripts)下的说明更改这些配置文件脚本，以确保这些受众继续按预期运行。
+如果您在任何配置文件脚本中使用`user.browserType`来检查它是[!DNL iPhone]还是[!DNL iPad]（例如，`user.browserType == 'iphone'`或`user.browserType != 'ipad'`），则在2024年4月30日之前，应按照](#profile-scripts)下的说明更改这些配置文件脚本[，以确保这些受众继续按预期运行。
 
 JavaScript受众是使用[!DNL Target]表达式的旧版受众，已在[!DNL Target Classic] UI中弃用。 这些受众只能通过API进行修改。 只有在活动中继续使用旧受众时，客户才必须更新这些受众。
 

@@ -3,6 +3,8 @@ keywords: mbox;mbox3rdPartyId;轮廓同步;PCID
 description: 了解如何使用mbox3rdPartyId，它是您组织的访客ID，如会员ID或您组织的忠诚度计划。
 title: 如何对mbox3rdPartyId使用实时配置文件同步？
 feature: Audiences
+role: Developer
+level: Intermediate, Experienced
 exl-id: ed409225-fa35-49da-87d1-1770221f2ae0
 TQID: https://experienceleague.adobe.com/72tenrUdLD52p36hO1O70-zhr1Cg0jTVLfKXUR7iNhU
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '742'
 ht-degree: 18%

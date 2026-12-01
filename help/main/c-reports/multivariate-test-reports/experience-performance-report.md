@@ -3,6 +3,8 @@ keywords: 多变量测试;MVT;体验性能报表
 description: 了解如何将Experience Performance报表用于Adobe [!DNL Target]体验定位活动，以显示活动中每个体验的执行情况。
 title: 如何将体验性能报表用于多变量测试？
 feature: Reports
+role: User
+level: Intermediate
 exl-id: 83ca691c-4392-42f5-9251-f374bf28cc4b
 TQID: 'https://experienceleague.adobe.com/H9FsCRlv9l2tdooTn2KWjTRP84XR6lthSJZd59KtBbg'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '333'
 ht-degree: 74%
@@ -49,4 +51,4 @@ ht-degree: 74%
 
 以下视频演示了如何使用 Target 三步引导式工作流创建多变量测试。 对体验性能报表的介绍开始于 8:20。
 
->[!VIDEO](https://video.tv.adobe.com/v/30337?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/17395)

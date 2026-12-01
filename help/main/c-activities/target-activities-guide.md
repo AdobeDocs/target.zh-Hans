@@ -30,7 +30,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1573'
 ht-degree: 61%
@@ -105,3 +105,5 @@ ht-degree: 61%
 | **[!UICONTROL Automated Personalization]** (AP) | 通过使用&#x200B;**[!UICONTROL Automated Personalization]**，您可以将所有选件收集到一个位置，并且算法会确定最佳选件组合。 您无需指定或构建每一个体验。 **[!UICONTROL Automated Personalization]**&#x200B;使用与&#x200B;**[!UICONTROL 自动定位]**&#x200B;相同的机器学习算法。 | 当您合并多个产品建议时，会发生组合爆炸，导致需要大量的流量。 **[!UICONTROL Automated Personalization]**&#x200B;算法考虑许多因素；因此，需要最多的流量。<P>**[!UICONTROL Automated Personalization]**&#x200B;不能在[Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T)中使用报表。 |
 | **[!UICONTROL Multivariate Testing]** (MVT) | 使用&#x200B;**[!UICONTROL Multivariate Testing]**，您可以同时测试多个元素。 | **[!UICONTROL 多变量测试]**&#x200B;非常耗时，并且由于存在多个变量，因此它不一定能够令人放心地产生入选的体验。<P>达到完成这种测试所需的流量通常是一项困难的挑战。 所有&#x200B;**[!UICONTROL 多变量测试]**&#x200B;实验都是全因子实验，因此一次太多更改元素可能会快速增加必须测试的多个可能组合。<P>即使是流量相当高的网站也可能无法在可行的时间内完成超过 25 种组合的测试。 |
 | **[!UICONTROL 体验定位]** (XT) | 通过&#x200B;**[!UICONTROL 体验定位]**，您可以根据从任何活动结果推导出的见解快速执行操作。<P>例如，如果您进行了A/B测试，测试结果表明，挑战体验的表现并未超出控制体验，但与控制体验相比，访客的特定区段在挑战体验上的转化率高出了四倍，那么您可以使用&#x200B;**[!UICONTROL 体验定位]**&#x200B;将挑战体验引导至该特定区段。 | **[!UICONTROL 体验定位]**&#x200B;不允许您控制跨多个受众的体验拆分百分比。 |
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-target-activities-guide.md}}

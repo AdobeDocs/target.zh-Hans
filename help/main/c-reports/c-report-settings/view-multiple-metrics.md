@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '439'
 ht-degree: 55%
@@ -57,3 +57,5 @@ ht-degree: 55%
    您一次只能展开一个量度/列。 再次单击该箭头可折叠列。
 
 1. （视情况而定）在[!UICONTROL 图形视图]中查看报告时，您可以从下拉列表中选择要显示的各个量度。
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-view-multiple-metrics.md}}

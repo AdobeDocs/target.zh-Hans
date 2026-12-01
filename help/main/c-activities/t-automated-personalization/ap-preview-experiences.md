@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '275'
 ht-degree: 7%
@@ -56,3 +56,5 @@ ht-degree: 7%
    * 要排除一个体验，请单击该体验旁边的&#x200B;**[!UICONTROL 更多操作]**&#x200B;图标（![更多操作图标](/help/main/assets/icons/MoreSmallList.svg)），然后单击&#x200B;**[!UICONTROL 排除]**。
    * 要排除多个体验，请选中体验对应的复选框，然后单击&#x200B;**[!UICONTROL 排除]**。
    * 要包含已排除的多个体验，请选中体验对应的复选框，然后单击“**[!UICONTROL 包含]**”。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-ap-preview-experiences.md}}

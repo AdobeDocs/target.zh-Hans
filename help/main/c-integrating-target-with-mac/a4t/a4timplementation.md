@@ -29,7 +29,7 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '1195'
 ht-degree: 18%
@@ -221,3 +221,4 @@ Adobe建议您删除之前的集成，以简化实施并免除解决系统间差
 * **[!UICONTROL Adobe Analytics]**&#x200B;将[!DNL Analytics]设置为您创建的所有活动的报表源。
 
 
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-a4timplementation.md}}

@@ -21,7 +21,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1357'
 ht-degree: 3%
@@ -74,7 +74,7 @@ ht-degree: 3%
 
 **[!UICONTROL 自动分配]**&#x200B;活动的&#x200B;**[!UICONTROL 报表]**&#x200B;选项卡显示以下数字：
 
-| 图 | 描述 |
+| 数值 | 描述 |
 |---|---|
 | **控制体验** | 第一个体验（默认情况下名为体验A）始终定义为&#x200B;**[!UICONTROL 报表]**&#x200B;选项卡上的“控制”体验。 在用于确定体验性能的建模中，此体验不会被视为真正的统计控制，而是会被视为报表中某些数字的参考或基准。 |
 | **提升度** | “提升”值以及每个体验95%的边界始终根据定义的“控制”体验进行计算。 “控制”体验不能具有相对于自身的提升，因此报告会显示该体验的空白“ — ”值。<br>与A/B测试不同，在&#x200B;**[!UICONTROL 自动分配]**&#x200B;测试中，如果体验的执行效果比定义的控制更好，则不会报告提升值为负。 而是显示“ — ”。 |
@@ -109,3 +109,5 @@ ht-degree: 3%
 有关此以及其他限制和注释的更多信息，请参阅[!UICONTROL 自动分配]和[!UICONTROL 自动定位]活动&#x200B;*的* A4T支持[自动分配](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md#aa)。
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-automated-traffic-allocation-determine-winner.md}}

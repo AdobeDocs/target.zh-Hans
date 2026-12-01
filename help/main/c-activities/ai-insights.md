@@ -6,7 +6,7 @@ feature: Activities
 role: User
 level: Intermediate
 badge: label="Beta" type="Informative"
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '788'
 ht-degree: 35%
@@ -144,3 +144,4 @@ ht-degree: 35%
 
    ![](assets/ai-insights-6.png)
 
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-ai-insights.md}}

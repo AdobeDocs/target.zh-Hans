@@ -18,7 +18,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '354'
 ht-degree: 18%
@@ -55,3 +55,5 @@ ht-degree: 18%
 * 如果一个活动当前未处于活动状态，则不会发生冲突。 仅当非活动处于活动状态时，才可能出现冲突。
 * 如果具有相同优先级和相同受众的两个实时活动之间存在潜在冲突，则会发生冲突。 可以更改优先级或状态以防止冲突。
 * 如果受众不同，则仍可能存在冲突，因为特定访客可能属于多个受众。
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-activity-collisions.md}}

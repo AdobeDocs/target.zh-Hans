@@ -18,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '347'
 ht-degree: 29%
@@ -76,3 +76,5 @@ ht-degree: 29%
 每个 HTML 选件会成为该位置的独立体验。
 
 有关在启动测试之前要包含多少组合以及如何审查这些组合的建议，请参阅[多变量测试最佳实践](/help/main/c-activities/c-multivariate-testing/best-practices.md#create)。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-t-create-multivariate-test-add-offers.md}}

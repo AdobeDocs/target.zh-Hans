@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '505'
 ht-degree: 5%
@@ -93,3 +93,5 @@ And
 Static Filter
 IsHouseBrand - equals - true
 ```
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-entity-attribute-matching.md}}

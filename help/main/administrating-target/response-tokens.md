@@ -44,7 +44,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '1768'
 ht-degree: 22%
@@ -464,3 +464,5 @@ ht-degree: 22%
 >视频提及了`option.name`和`option.id`，它们已分别替换为`offer.name`和`offer.id`。
 
 >[!VIDEO](https://video.tv.adobe.com/v/33361?captions=chi_hans)
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-response-tokens.md}}

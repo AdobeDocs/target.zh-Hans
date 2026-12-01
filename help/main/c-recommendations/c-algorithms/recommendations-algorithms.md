@@ -33,7 +33,7 @@ topic_v2:
     internal-label: Behavioral data
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '2755'
 ht-degree: 0%
@@ -211,3 +211,5 @@ ht-degree: 0%
 ## 自定义标准
 
 自定义标准允许客户[将自己的推荐](/help/main/c-recommendations/c-algorithms/recommendations-csv.md)上传到Target，这提供了灵活性并允许“自带模型”功能。 自定义标准替换了&#x200B;**[!UICONTROL 基于项目的]**&#x200B;推荐的离线训练部分。 在在线内容交付过程中，它们的行为与基于项目的算法类似：使用单个键来检索推荐，然后应用业务规则和过滤器。
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-recommendations-algorithms.md}}

@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '743'
 ht-degree: 5%
@@ -110,3 +110,5 @@ ht-degree: 5%
    >当前仅支持[!DNL Recommendations]活动的&#x200B;**[!UICONTROL 算法使用情况]**&#x200B;功能。 当前不支持将此功能用于包含作为选件的[推荐的&#x200B;**[!UICONTROL A/B测试]**、**[!UICONTROL 自动分配]**、**[!UICONTROL 自动定位]**&#x200B;和&#x200B;**[!UICONTROL 体验定位]** (XT)活动](/help/main/c-recommendations/recommendations-as-an-offer.md)。
 
    ![包含“属性和详细信息”部分和“使用情况”部分的标准详细信息高亮显示](../assets/criteria_3.png)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-algorithms.md}}

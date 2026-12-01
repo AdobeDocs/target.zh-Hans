@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '777'
 ht-degree: 20%
@@ -108,3 +108,5 @@ ht-degree: 20%
 * [!UICONTROL 内容片段]作为JSON选件导入到[!DNL Target]中。 [!UICONTROL 内容片段]“主要”版本保留在[!DNL AEM]中。 您无法在[!DNL Target]中编辑[!UICONTROL 内容片段]。
 * 无法使用[!DNL Adobe I/O]创建[!UICONTROL 内容片段]。 使用AEM创建[!UICONTROL 内容片段]，如上所述。
 * 如果您在AEM中更新[!UICONTROL 内容片段]，则必须发布[!UICONTROL 内容片段]并再次将其导出到[!DNL Target]，以便[!DNL Target]可以使用最新更改。
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-aem-content-fragments-aem.md}}

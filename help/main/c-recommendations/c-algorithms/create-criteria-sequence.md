@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '862'
 ht-degree: 8%
@@ -105,3 +105,5 @@ ht-degree: 8%
 条件序列显示在&#x200B;**[!UICONTROL 条件]**&#x200B;列表中。
 
 有关推荐逻辑选项的详细信息，请参阅[开始使用标准](/help/main/c-recommendations/c-algorithms/algorithms.md)。
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-create-criteria-sequence.md}}

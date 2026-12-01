@@ -25,7 +25,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1004'
 ht-degree: 40%
@@ -153,3 +153,5 @@ ht-degree: 40%
 * 构建点击跟踪量度
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507823?captions=chi_hans)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-r-success-metrics-click-tracking.md}}

@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '403'
 ht-degree: 25%
@@ -78,3 +78,5 @@ ht-degree: 25%
 * 自定义
 
 其他规则可以通过AND或OR连接到活动URL。 您添加的所有规则将使用 AND 进行相互评估。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-ab-activity-url.md}}

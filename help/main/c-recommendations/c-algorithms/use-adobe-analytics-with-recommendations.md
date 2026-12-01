@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '736'
 ht-degree: 1%
@@ -102,3 +102,5 @@ ht-degree: 1%
 1. 单击&#x200B;**[!UICONTROL 保存]**。
 
 有关创建馈送的详细信息，请参阅[创建馈送](/help/main/c-recommendations/c-products/feeds.md#steps)。
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-use-adobe-analytics-with-recommendations.md}}

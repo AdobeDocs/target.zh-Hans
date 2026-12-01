@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '581'
 ht-degree: 5%
@@ -196,3 +196,5 @@ EEC无法加载在公共IP地址上不可访问的内部QA URL。 列入允许�
 请确保代理IP地址在环境中未被阻止。 地址列在[中，列入允许列表EEC代理](#eec-ip-addresses)的IP地址。
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-troubleshooting-issues-related-to-the-enhanced-experience-composer-eec.md}}

@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '1754'
 ht-degree: 69%
@@ -129,3 +129,5 @@ ht-degree: 69%
 ## 打开 [!DNL Target]，然后创建并启动您的活动
 
 您已填写Activity Planner。 现在，您应该进入解决方案并构建您的活动。 [!DNL Target]使得在[!UICONTROL 可视化体验编辑器]中修改网页变得非常简单。
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-7.md}}

@@ -38,7 +38,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '365'
 ht-degree: 7%
@@ -67,3 +67,5 @@ ht-degree: 7%
 * 查看[!DNL Target]自动收集哪些数据（[Target Personalization算法的数据收集](/help/main/c-activities/t-automated-personalization/ap-data.md)），以便您不会发送重复信息。 例如，[!DNL Target]使用IP地址确定访客的邮政编码。 这就不需要将此信息作为单独的变量进行传递。
 * 请勿在同一属性或变量中传递多个值。 如果连接多个变量，[!DNL Target]个性化算法会将每个字符串都视为唯一值，这会减少个性化信息的值。
 * 使用令人难忘且有意义的命名惯例以使您的[Personalization分析报表](/help/main/c-reports/c-personalization-insights-reports/personalization-insights-reports.md)更易于理解。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-uploading-data-for-the-target-personalization-algorithms.md}}

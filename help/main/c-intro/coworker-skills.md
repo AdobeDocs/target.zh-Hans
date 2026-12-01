@@ -8,7 +8,7 @@ level: Beginner, Intermediate
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
     internal-label: Target
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '799'
 ht-degree: 2%
@@ -214,3 +214,5 @@ ht-degree: 2%
 * “投放或配置问题是否会影响我的推荐？”
 
 >[!ENDSHADEBOX]
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-coworker-skills.md}}

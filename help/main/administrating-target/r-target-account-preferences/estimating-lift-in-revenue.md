@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '536'
 ht-degree: 84%
@@ -63,3 +63,5 @@ ht-degree: 84%
 设置活动目标时，“预计值”字段会为目标提供一个值。 通过此值，Target 可以计算出预计收入提升。 此字段为可选字段；但是，如果没有该字段，便无法计算所有非收入量度的增量收入。 数据类型为货币。 当用户的操作满足您设置的目标后，该字段会逐渐显示积累的值。
 
 在所有访客都查看入选体验的前提下计算出的预计收入将显示在 Target 报表顶部。
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-r-target-account-preferences-estimating-lift-in-revenue.md}}

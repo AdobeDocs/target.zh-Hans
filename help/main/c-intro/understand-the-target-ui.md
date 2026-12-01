@@ -29,7 +29,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '1443'
 ht-degree: 23%
@@ -227,3 +227,5 @@ ht-degree: 23%
 ## 可视化体验编辑器 (VEC)
 
 除了[!DNL Target] UI之外，您还应熟悉VEC UI。 有关详细信息，请参阅[[!DNL Visual Experience Composer] 选项](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md)。
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-understand-the-target-ui.md}}

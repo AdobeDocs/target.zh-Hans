@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '802'
 ht-degree: 8%
@@ -89,3 +89,5 @@ ht-degree: 8%
    如果流量足够，**[!UICONTROL 流量]**&#x200B;图标会显示绿色复选标记。 如果流量不足，该图标会显示一个红色警告标签。
 
    ![流量估算器显示足够的流量消息](assets/ap-est-yes.png)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-ap-traffic-estimator.md}}

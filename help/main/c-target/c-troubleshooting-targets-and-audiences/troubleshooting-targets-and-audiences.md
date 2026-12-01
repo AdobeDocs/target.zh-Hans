@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '1007'
 ht-degree: 49%
@@ -139,3 +139,5 @@ URL定位会将URL转换为一组规则以进行评估：
 例如：
 
 “4e-2”将仅等于“4e-2”。 而&#x200B;*不*&#x200B;等于“0.04”。
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-troubleshooting-targets-and-audiences-troubleshooting-targets-and-audiences.md}}

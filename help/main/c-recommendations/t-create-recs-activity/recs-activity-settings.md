@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '488'
 ht-degree: 13%
@@ -98,3 +98,5 @@ ht-degree: 13%
 * 输入活动的注释。
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507951?captions=chi_hans)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-t-create-recs-activity-recs-activity-settings.md}}

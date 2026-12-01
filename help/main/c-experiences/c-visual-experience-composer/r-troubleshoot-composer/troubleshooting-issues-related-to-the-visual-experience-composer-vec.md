@@ -29,7 +29,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1150'
 ht-degree: 4%
@@ -167,3 +167,5 @@ VEC在`<iframe>`中加载网页，当前浏览器的安全机制阻止[!DNL Targ
 检查当页面在编辑器中加载时，是否有任何CSS文件影响可见性。 例如，页面主体上的`overflow: hidden`属性可能会导致滚动问题或触发干扰创作菜单的点击事件。
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-troubleshooting-issues-related-to-the-visual-experience-composer-vec.md}}

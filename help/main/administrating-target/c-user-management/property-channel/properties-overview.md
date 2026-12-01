@@ -41,7 +41,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '1513'
 ht-degree: 53%
@@ -256,3 +256,5 @@ ht-degree: 53%
   * 电子邮件、机顶盒或API调用
 
 >[!VIDEO](https://video.tv.adobe.com/v/18990/)
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-c-user-management-property-channel-properties-overview.md}}

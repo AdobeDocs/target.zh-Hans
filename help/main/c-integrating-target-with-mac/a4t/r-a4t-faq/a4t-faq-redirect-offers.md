@@ -29,7 +29,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '1475'
 ht-degree: 46%
@@ -195,3 +195,5 @@ Adobe建议您与IT团队联系，以确保`adobe_mc_ref`和`adobe_mc_sdid`，�
 不能，您必须在使用A4T的活动中使用内置的重定向选件。 从[!DNL Target]的角度来看，HTML选件是不透明的。 [!DNL Target]无法知道HTML的特定部分包含可对重定向进行实例化的JavaScript。
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-redirect-offers.md}}

@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '2523'
 ht-degree: 86%
@@ -304,3 +304,5 @@ else if (mbox.param("adobeQA"))
 * 启用和禁用配置文件脚本
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507915?captions=chi_hans)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-profile-parameters.md}}

@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '801'
 ht-degree: 3%
@@ -98,3 +98,5 @@ ht-degree: 3%
 1. 继续使用&#x200B;**[!UICONTROL 目标和设置]**&#x200B;页面。
 
 活动上线后，其报表会将个性化流量与您选择的控制体验进行比较。 在更改实时活动之前，请查看[注意事项](#considerations)，因为某些更改会自动将控制重置为随机提供的体验。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-experience-as-control.md}}

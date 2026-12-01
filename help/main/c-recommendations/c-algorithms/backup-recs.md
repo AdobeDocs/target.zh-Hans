@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '497'
 ht-degree: 18%
@@ -64,3 +64,5 @@ ht-degree: 18%
 使用备用建议通常是初始设置期间与实施团队讨论的一部分。 要在实施后更改备用推荐设置，请联系客户经理。
 
 未启用&#x200B;**[!UICONTROL 部分设计渲染]**（请参阅[备份内容](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md#content)）并且无法填充设计时，将改为显示备份推荐（启用时）或默认内容。
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-backup-recs.md}}

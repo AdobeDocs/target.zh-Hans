@@ -21,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '825'
 ht-degree: 20%
@@ -96,3 +96,5 @@ ht-degree: 20%
 对于单个体验&#x200B;**[!UICONTROL 体验定位]**&#x200B;活动，即使访客不再符合体验的受众条件，访客仍会保留在该体验中。 如果这不是您所期望的结果，您可以再创建一个体验，并将其定位到相反的受众（例如，与“美国”相对的“非美国”）。 作为另一个选项，您可以创建一个&#x200B;**[!UICONTROL A/B测试]**&#x200B;活动，并将其定位到分配了100%流量的所需受众，如以下示例所示：
 
 ![优先级：一个体验](/help/main/c-activities/t-experience-target/t-xt-create/assets/xt_priority_one_experience-refresh.png)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-experience-target-t-xt-create-xt-switching-experiences.md}}

@@ -19,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '502'
 ht-degree: 2%
@@ -171,3 +171,5 @@ curl -X POST \
    mboxCreate('myMbox','entity.id=<key>','favorites=["a","b","c"]');
 </script>
 ```
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-work-with-multi-value-attributes.md}}

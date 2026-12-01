@@ -39,7 +39,7 @@ topic_v2:
     internal-label: Measurement
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '1034'
 ht-degree: 26%
@@ -139,3 +139,5 @@ A4T活动用于交付内容或记录目标量度的所有[!DNL Target]调用必�
 >[!IMPORTANT]
 >
 >[!UICONTROL Target]与AAM之间的集成需要额外付费。 在AAM中，您每调用[!UICONTROL Target]都要付费。
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-before-implement.md}}

@@ -51,7 +51,7 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '2620'
 ht-degree: 72%
@@ -167,3 +167,5 @@ ht-degree: 72%
 * 假设我们知道某些东西正常或不正常的原因。 假设我们不需要测试某些东西。 例如，我们总是将从最高价到最低价的顺序列出酒店房间作为默认情况。
 * 您是否根据假设开展行动？ 我们不需要测试，我们已经检查过分析。 （没错，但 Story 揭示的信息可能比 Analytics 揭示的更多）。
 * 另外，您是否拥有优化的思维模式？ 我们测试一切。
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-2.md}}

@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '448'
 ht-degree: 0%
@@ -62,3 +62,5 @@ Analytics for Target (A4T)使用数据和量度[!DNL Adobe Analytics]测量[!DNL
 设置目标不会阻止您使用其他量度来评估测试结果。 但是，目标指明了您希望通过测试改进的方面。
 
 访客完成目标后，该访客将不再包含在活动中。 如果该访客在完成活动后重新进入该活动，则将被计为新访客。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-create-a4t.md}}

@@ -19,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '370'
 ht-degree: 46%
@@ -93,3 +93,5 @@ ht-degree: 46%
 * 简体中文
 * 繁体中文
 * 韩语
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-access-from-mac.md}}

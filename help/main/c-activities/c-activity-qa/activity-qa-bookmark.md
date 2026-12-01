@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '356'
 ht-degree: 6%
@@ -89,3 +89,5 @@ javascript:(
 1. 在QA模式下打开网站的任何页面。
 1. 单击浏览器书签工具栏中的小书签。
 1. 加载网站的页面。 [!DNL Target]将会话从QA模式中释放，网站将像普通访客一样显示。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-activity-qa-activity-qa-bookmark.md}}

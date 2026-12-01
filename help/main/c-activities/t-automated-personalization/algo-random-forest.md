@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1312'
 ht-degree: 6%
@@ -100,3 +100,5 @@ ht-degree: 6%
 在[!DNL Target]构建个性化模型后，您需要在未来访问您的活动时进行权衡。 您可以根据当前模型将所有流量个性化，也可以通过随机提供随机选件继续向新访客学习。 个性化算法应始终了解访客中的新趋势，同时将大多数流量个性化。 多臂老虎机是[!DNL Target]如何实现此目标的：它确保模型始终“花费”一小部分流量以在活动整个生命周期中继续学习，并防止过度利用之前学习到的趋势。
 
 在数据科学世界中，多臂盗贼问题是探索与开发困境的经典例子。在该问题中，给出一组单臂盗贼的集合，每个盗贼的奖励概率未知。 关键思想是开发一种策略，使成功概率最高的手臂得到播放，从而使获得的总奖励最大化。 在建立了在线模型后，使用多臂老虎机进行在线评分。 此过程有助于在探索期间进行在线学习。 当前的多臂算法是epsilon(ε)贪婪算法。 该算法以概率1-ε为选择最优手臂的概率。 在概率ε的情况下，任意其它手臂都是随机选择的。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-algo-random-forest.md}}

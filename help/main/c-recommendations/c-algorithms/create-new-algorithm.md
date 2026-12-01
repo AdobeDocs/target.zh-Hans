@@ -28,7 +28,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '2840'
 ht-degree: 17%
@@ -285,3 +285,5 @@ ht-degree: 17%
 完成后，单击&#x200B;**[!UICONTROL 创建]**。
 
 创建新的&#x200B;**[!UICONTROL 推荐]**&#x200B;活动或编辑现有活动时，默认情况下会选中&#x200B;**[!UICONTROL 保存条件供以后使用]**&#x200B;复选框。 要防止在其他活动中使用该标准，请在保存之前清除该复选框。
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-create-new-algorithm.md}}

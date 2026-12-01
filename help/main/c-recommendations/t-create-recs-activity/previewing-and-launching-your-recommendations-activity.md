@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '1365'
 ht-degree: 0%
@@ -159,3 +159,5 @@ CSV下载文件始终反映后端标准执行后生成的结果。
 1. 暂停修改后的活动（活动2），然后将设置和标准交换给原始活动（活动1）。
 1. 预览原始活动（活动1）并确认结果符合要求。
 1. 重新激活原始活动（活动1）。
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-t-create-recs-activity-previewing-and-launching-your-recommendations-activity.md}}

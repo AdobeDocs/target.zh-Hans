@@ -35,7 +35,7 @@ topic_v2:
     internal-label: Measurement
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '2022'
 ht-degree: 1%
@@ -270,3 +270,5 @@ UI版本切换是一项临时功能，允许您使用切换按钮在更新的[!D
 * 验证数据收集和归因设置
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-updated-ui-faq.md}}

@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '699'
 ht-degree: 59%
@@ -116,3 +116,5 @@ ht-degree: 59%
 可以在轮廓脚本中引用客户属性，格式如下：`crs.get('<Datasource Name>.<Attribute name>')`。
 
 这些属性还可用作轮廓脚本中的令牌，以及直接用作产品建议中的令牌，而无需首先设置轮廓脚本。 令牌应使用以下格式： `${crs.datasourceName.attributeName}`。 请注意，应从任何API调用中移除`datasourceName`中的空格。
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-variables-profiles-parameters-methods.md}}

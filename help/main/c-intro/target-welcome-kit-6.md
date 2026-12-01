@@ -25,7 +25,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '404'
 ht-degree: 80%
@@ -52,3 +52,5 @@ ht-degree: 80%
 | 从 [!DNL Target] 活动获得负面或持平的结果。 | 确认该活动值得测试。 |
 | 没有将入选体验硬编码。 | 使用活动数据显示值以获得硬编码的认可。 |
 | 没有在测试团队之外分享结果。 | 扩大传达范围以包括启动和经验教训、编制项目仪表板以及安排利益相关者会议。 |
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-6.md}}

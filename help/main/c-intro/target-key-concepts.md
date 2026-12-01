@@ -49,7 +49,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '1540'
 ht-degree: 83%
@@ -171,3 +171,5 @@ Target 包括多种活动类型。 下表提供了每种活动类型的概述，
 * 在活动中使用受众进行被动报告
 
 >[!VIDEO](https://video.tv.adobe.com/v/30336?captions=chi_hans)
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-key-concepts.md}}

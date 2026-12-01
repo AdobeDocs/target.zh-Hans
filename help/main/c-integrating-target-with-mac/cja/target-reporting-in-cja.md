@@ -37,7 +37,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '1935'
 ht-degree: 20%
@@ -231,3 +231,5 @@ ht-degree: 20%
    ![正在试验](/help/main/c-integrating-target-with-mac/cja/assets/experimentation.png)
 
 如果[!UICONTROL 试验]面板对成功量度显示0、[!UICONTROL 转化]、[!UICONTROL 提升]和[!UICONTROL 置信度]列，则成功量度可能不会在与[!DNL Target]活动相同的事件中发生。 查看是否为您的[!DNL Target]维度启用了[持久性](#set-up-data-views)，以及它是否适合您的用例。 有关详细信息，请参阅[持久性](https://experienceleague.adobe.com/zh-hans/docs/analytics-platform/using/cja-dataviews/component-settings/persistence){target=_blank}。
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-cja-target-reporting-in-cja.md}}

@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '1077'
 ht-degree: 91%
@@ -98,3 +98,5 @@ ht-degree: 91%
 * 最小结果置信度：运行测试活动，直至结果的置信度达到至少 90%。
 * 每个体验的最低转化率：运行测试活动，直至每个体验至少有 500 次转化。
 * 结果保持一致：通过在 [!DNL Target] 的图表视图中查看结果，确认结果的一致性和稳定性。
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-5.md}}

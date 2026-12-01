@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '710'
 ht-degree: 8%
@@ -105,3 +105,5 @@ After creating a search using "id > contains," for example, you can then click [
 1. 选择标准和设计后，在&#x200B;**[!UICONTROL 选项]**&#x200B;页面上选择所需的集合。
 
 1. （视情况而定）要更改现有活动的集合，请单击&#x200B;**[!UICONTROL 体验]**&#x200B;页面上的推荐位置，单击&#x200B;**[!UICONTROL 更改集合]**，然后选择所需的集合。
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-products-collections.md}}

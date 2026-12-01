@@ -28,7 +28,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '1019'
 ht-degree: 4%
@@ -129,3 +129,5 @@ ht-degree: 4%
 * [!DNL Target]报告不提供优惠决策级别的报告。
 
 * 将包含优惠决策的[!DNL Target]体验的[QA链接](/help/main/c-activities/c-activity-qa/activity-qa.md)可视化，将影响这些优惠决策在[!DNL Adobe Journey Optimizer]中设置的频率上限。
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-ajo-offer-decision.md}}

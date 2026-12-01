@@ -30,7 +30,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '2762'
 ht-degree: 21%
@@ -188,3 +188,5 @@ ht-degree: 21%
 增加活动中的这些项目的数量也会增加跨[!DNL Target]同步活动所需的时间。
 
 有关&#x200B;**[!UICONTROL 可视化体验编辑器]** (VEC)的其他限制，请参阅[可视化体验编辑器限制](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#section_F33C2EA27F2E417AA036BC199DD6C721)。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-activities.md}}

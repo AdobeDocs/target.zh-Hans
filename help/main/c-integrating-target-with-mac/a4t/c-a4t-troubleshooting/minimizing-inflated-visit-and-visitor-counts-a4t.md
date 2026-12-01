@@ -12,7 +12,7 @@ product_v2:
 feature_v2:
   - id: 891742a5-242d-5099-966a-ca76c17cd2d2
     internal-label: Analytics for Target (A4T)
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '1366'
 ht-degree: 90%
@@ -103,3 +103,5 @@ Adobe 有一些客户遇到了 [!DNL Analytics] 中的部分数据比例较高�
 ## 这对我的 [!DNL Target] 报表有什么影响？ {#section_AAD354C722BE46D4875507F0FCBA5E36}
 
 进行此更改后，您可能会看到实时测试的新访客数量和访问量减少，这是因为 [!DNL Adobe] 不处理传入的部分数据。 其他 [!DNL Analytics] 指标的转化和点击将不发生变化。
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-c-a4t-troubleshooting-minimizing-inflated-visit-and-visitor-counts-a4t.md}}

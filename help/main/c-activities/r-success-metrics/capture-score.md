@@ -19,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '834'
 ht-degree: 13%
@@ -77,3 +77,5 @@ ht-degree: 13%
 您可以结合使用上述两种方法，但这可能导致实际分数比应得分数更高。 例如，您为三个[!DNL Target]请求中的每一个分配值10，而为第四个请求分配无分数，然后传递URL参数`?mboxPageValue=5`。 页面得分为50:30，代表分配了值的三个请求，加上20，代表URL参数（页面上四个请求中的每一个为5）。
 
 您还可以为某些特定网页分配负值，因为它们会增加您的成本或者不应该被访客看到。 负值也会影响整体得分。 此技术可用于访客从广告触及的页面，以便您了解CPC是多少。 它也可用于支持或联系页面，访客可以在该页面上致电或请求帮助。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-r-success-metrics-capture-score.md}}

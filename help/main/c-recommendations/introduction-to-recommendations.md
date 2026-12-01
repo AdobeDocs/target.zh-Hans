@@ -34,7 +34,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '1633'
 ht-degree: 9%
@@ -149,3 +149,5 @@ ht-degree: 9%
 最后一步是应用在线业务规则，这些规则会根据访客对数字资产所做的操作，通过领域知识和当前上下文来增强算法。
 
 ![联机业务规则的插图。 内容：排除以前观看过的电影，从同一导演那里放映电影，并提升采用相同流派的电影。 产品：排除缺货产品，显示价格在5美元到500美元之间的项目，并提升来自同一品牌的项目。](/help/main/c-recommendations/assets/intro-18.png)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-introduction-to-recommendations.md}}

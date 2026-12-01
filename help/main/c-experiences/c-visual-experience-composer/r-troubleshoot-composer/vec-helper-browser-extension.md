@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Web experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1119'
 ht-degree: 5%
@@ -120,3 +120,5 @@ SW可以缓存网页本身、静态资源（如JS、CSS、IMG和AJAX请求）及
   * 网站无法在VEC中加载。 此消息建议安装VEC助手浏览器扩展。
   * 尚未在网站上实施at.js。 此消息建议安装扩展。
   * 该扩展已启用并为加载提供支持。 如果必要，扩展会插入at.js库，或者有助于在VEC中可靠地打开网站，此时将显示消息。
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-vec-helper-browser-extension.md}}

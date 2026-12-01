@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '571'
 ht-degree: 12%
@@ -109,3 +109,5 @@ ht-degree: 12%
 ## 培训视频：产品建议形式的推荐![“概述”徽章](/help/main/assets/overview.png)
 
 >[!VIDEO](https://video.tv.adobe.com/v/28878)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-recommendations-as-an-offer.md}}

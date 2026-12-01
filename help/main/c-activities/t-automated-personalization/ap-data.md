@@ -34,7 +34,7 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '2038'
 ht-degree: 48%
@@ -158,3 +158,5 @@ ht-degree: 48%
 | 访客轮廓 - 活动访问总数 | 指定某个特定活动的访问次数。 如果之前未访问过该活动，则将返回 0（零）。 | 双精度（仅限正整数） 1、2、3等。 | SES_PREVIOUS_VISIT_COUNT |
 | 访客轮廓 - 有转化时的活动访问总数 | 指定在访问期间至少有一次转化时某个特定活动的访问/会话数。 | 双精度 | SES_CUMULATIVE_SUCCESSATIONS |
 | 访客轮廓 - 无转化时的活动访问数 | 无转化时，某个特定活动的访问/会话数。 发生转化后，此值将重置为零；如果从未发生转化，此值将重置为 -1。 | 双精度（仅限正整数） 1、2、3等。 | SES_SUCCESS_RECENCY |
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-ap-data.md}}

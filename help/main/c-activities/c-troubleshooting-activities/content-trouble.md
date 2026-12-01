@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1677'
 ht-degree: 55%
@@ -269,3 +269,5 @@ adobe.target.trackEvent({
 ### Mbox 跟踪 ![教程徽章](/help/main/assets/tutorial.png)
 
 >[!VIDEO](https://video.tv.adobe.com/v/33303?captions=chi_hans)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-troubleshooting-activities-content-trouble.md}}

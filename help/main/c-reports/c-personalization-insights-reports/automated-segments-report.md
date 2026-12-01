@@ -33,7 +33,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '2351'
 ht-degree: 56%
@@ -196,3 +196,5 @@ Personalization Insights报表（[!UICONTROL 自动化区段]和[!UICONTROL 重�
 **区段卡片中所显示属性的顺序是否存在任何逻辑？**
 
 不存在，卡片的顺序只是基于上面描述的排名。 卡片中属性的顺序不基于任何逻辑。
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-personalization-insights-reports-automated-segments-report.md}}

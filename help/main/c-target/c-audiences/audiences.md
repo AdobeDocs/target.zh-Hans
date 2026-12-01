@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '847'
 ht-degree: 27%
@@ -142,3 +142,5 @@ Keep the following points in mind as you work with imported audiences:
 * 在活动中使用受众进行被动报告
 
 >[!VIDEO](https://video.tv.adobe.com/v/30336?captions=chi_hans)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-audiences.md}}

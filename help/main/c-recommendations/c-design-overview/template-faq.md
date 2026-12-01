@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '457'
 ht-degree: 10%
@@ -84,3 +84,5 @@ ht-degree: 10%
 是. 要在[!DNL Recommendations]设计中使用配置文件脚本，请将该名称包装在`\${...}`中。 例如，如果配置文件脚本名为`user.basket`，请在设计中将其引用为`\${user.basket}`。 反斜杠表示配置文件脚本不由Velocity渲染，因此不能对Velocity模板中的配置文件脚本执行任何操作。 该值直接打印在页面上。
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-design-overview-template-faq.md}}

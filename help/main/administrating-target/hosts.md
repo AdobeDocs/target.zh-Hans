@@ -36,7 +36,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '1097'
 ht-degree: 21%
@@ -156,3 +156,5 @@ ht-degree: 21%
 **我的[!DNL Target]请求返回/&#42;无显示 — 未授权的mbox主机&#42;/.**
 
 如果对未授权的主机发出[!DNL Target]请求，则该请求将以/&#42; no display - unauthorized mbox host &#42;/进行响应。
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-hosts.md}}

@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '647'
 ht-degree: 3%
@@ -64,3 +64,5 @@ ht-degree: 3%
 * **[!DNL Adobe Journey Optimizer]在网站访问后向符合条件的访客发送批量电子邮件以建议受欢迎的项目**：此用例基于访问网站的访客，但不查看任何特定项目。 电子邮件会批量发送给符合特定受众条件的所有访客，例如：
 
   假设访客未查看任何特定手表。 或许访客只是简单地点击了网站，并查看了类别页面或博客条目。 因此，[!DNL Target]配置文件没有有关最近查看的项目的具体信息。 在这种情况下，[!DNL Target Recommendations]使用[备用推荐](/help/main/c-recommendations/c-algorithms/backup-recs.md)，以便[!DNL Journey Optimizer]可以发送一封电子邮件，其中包含网站上的常用项目的图像和链接，以便让访客返回并可能进行购买。
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-ajo-recs-ajo-integration.md}}

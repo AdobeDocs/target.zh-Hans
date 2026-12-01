@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '695'
 ht-degree: 3%
@@ -89,3 +89,5 @@ ht-degree: 3%
 * **[!UICONTROL 按属性提升]**&#x200B;和&#x200B;**[!UICONTROL 提升集合]**：默认顺序基于`entity.value`属性，按降序数字排序。 随机排列顺序不适用。
 
 如果实体没有`entity.value`属性（例如，企业不销售产品），则可以将发布日期等数值传递到`entity.value`属性中。 然后，提升的项目按最近发布日期降序排序。 `entity.value`属性为double类型，不接受字符串。
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-t-create-recs-activity-adding-promotions.md}}

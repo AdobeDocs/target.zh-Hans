@@ -6,7 +6,7 @@ feature: Activities
 role: User
 level: Intermediate, Experienced
 badge: label="Beta" type="Informative"
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1632'
 ht-degree: 34%
@@ -182,3 +182,5 @@ ht-degree: 34%
 ![](assets/calculator-cja-analytics-4.png)
 
 该计算器提供了用于规划试验的估计值。 在决定活动运行的时长时，请将此结果与您的试验设计、预期流量、基线性能和统计要求结合使用。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-sample-size-calculator.md}}

@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '333'
 ht-degree: 74%
@@ -52,3 +52,5 @@ ht-degree: 74%
 以下视频演示了如何使用 Target 三步引导式工作流创建多变量测试。 对体验性能报表的介绍开始于 8:20。
 
 >[!VIDEO](https://video.tv.adobe.com/v/30337?captions=chi_hans)
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-multivariate-test-reports-experience-performance-report.md}}

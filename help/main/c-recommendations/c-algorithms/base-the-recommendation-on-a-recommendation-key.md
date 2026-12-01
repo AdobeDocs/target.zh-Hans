@@ -28,7 +28,7 @@ topic_v2:
     internal-label: Behavioral data
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '3740'
 ht-degree: 12%
@@ -245,3 +245,5 @@ if (tier) return tier;
 对于具有多种产品收藏集和多种网站行为的客户，弱网站亲和度可能会产生最佳结果。
 
 此逻辑可与以下推荐键一起使用： **[!UICONTROL 当前项目]**、**[!UICONTROL 上次购买的项目]**、**[!UICONTROL 上次查看的项目]**、**[!UICONTROL 查看次数最多的项目]**。
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-base-the-recommendation-on-a-recommendation-key.md}}

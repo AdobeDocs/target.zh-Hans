@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '3560'
 ht-degree: 10%
@@ -357,3 +357,5 @@ names.push("$escaper.escapeJavaScript($entity4.name)")
 * 如果通过信息源或API未收到更新，则经过60天后，已到期的实体可正确到期。 但是，过期后不会从&#x200B;**[!UICONTROL 目录搜索]**&#x200B;索引中删除过期的实体。 通过信息源或API删除的实体当前也不会从&#x200B;**[!UICONTROL 目录搜索]**&#x200B;索引中删除。 (IRI-857)
 * A/B活动和体验定位活动中的[!DNL Recommendations]选件不显示[!DNL Recommendations]托盘的可视预览。 (TGT-33426)
 * 标准列表（卡片）视图中显示的“自定义标准”信息源状态每十分钟刷新一次，在极少情况下可能会超过十分钟。 在“自定义标准”编辑视图中显示的状态是实时获取的，因此始终为最新。 (TGT-35896、TGT-36173)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-recommendations-faq-recommendations-faq.md}}

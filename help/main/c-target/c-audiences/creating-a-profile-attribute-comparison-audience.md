@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '444'
 ht-degree: 55%
@@ -80,3 +80,5 @@ ht-degree: 55%
 请观看以下视频，了解更多信息以及可使用此功能的情景：
 
 >[!VIDEO](https://video.tv.adobe.com/v/328065?captions=chi_hans)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-creating-a-profile-attribute-comparison-audience.md}}

@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '868'
 ht-degree: 30%
@@ -106,3 +106,5 @@ ht-degree: 30%
 * **如果您编辑使用基于[!DNL Analytics]的量度的活动（显示旋转器）时未加载报表包，**&#x200B;请将量度切换为[!DNL Target]个量度，然后再次切换为基于[!DNL Analytics]的量度。 此时，报表包应该可以成功加载。
 
 * **按照包含一项或多项A/B测试的MVT测试**&#x200B;来确定所需结果的最佳内容。 在确定哪些位置和内容最有助于您实现目标后，您便可以运行 A/B 测试以进一步细化结果。 例如，当您知道哪些位置最为重要时，请对照两个特定图像进行测试，或者比较call to action的措辞或颜色。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-best-practices.md}}

@@ -28,7 +28,7 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '1617'
 ht-degree: 29%
@@ -209,3 +209,5 @@ ht-degree: 29%
 此视频介绍如何将离线CRM、技术支持、销售点和其他营销数据导入[!DNL Experience Cloud People]服务，并使用访客已知ID将其与访客关联。
 
 >[!VIDEO](https://video.tv.adobe.com/v/17802t1/)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-working-with-customer-attributes.md}}

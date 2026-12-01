@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '503'
 ht-degree: 5%
@@ -81,3 +81,5 @@ jobCity - equals - the value/text stored in - profile.usersCity
 基于在网站上查看更多大粉丝的建议：
 
 ![大粉丝推荐](/help/main/c-recommendations/c-algorithms/assets/large-fans.png)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-profile-attribute-matching.md}}

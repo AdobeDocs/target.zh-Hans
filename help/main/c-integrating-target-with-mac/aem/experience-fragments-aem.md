@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '1449'
 ht-degree: 28%
@@ -195,3 +195,5 @@ ht-degree: 28%
 >已删除在4:54讨论的[!DNL AEM]深层链接功能。
 
 有关更多详细信息，请参阅&#x200B;*AEM Sites视频和教程*&#x200B;页面上的[将[!UICONTROL 体验片段]用于Adobe Target](https://experienceleague.adobe.com/docs/experience-manager-learn/sites/personalization/experience-fragment-target-offer-feature-video-use.html?lang=zh-Hans)。
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-aem-experience-fragments-aem.md}}

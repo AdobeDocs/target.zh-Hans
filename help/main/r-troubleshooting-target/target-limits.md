@@ -36,7 +36,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 78675558699fbebbce7e203beabc4e97da6e2d0b
 workflow-type: tm+mt
 source-wordcount: '1772'
 ht-degree: 73%
@@ -367,3 +367,5 @@ ht-degree: 73%
 * **建议的限制**：每个定位规则值 2500 个字符。
 * **建议限制**：各定位规则中每个受众 50,000 个唯一值。
 * **建议限制**：每个活动 100,000 个唯一定位规则值。
+
+{{$include /help/_includes/do-not-localize/r-troubleshooting-target/ai-augmented-target-limits.md}}

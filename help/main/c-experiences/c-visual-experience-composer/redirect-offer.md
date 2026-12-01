@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '433'
 ht-degree: 2%
@@ -74,3 +74,5 @@ ht-degree: 2%
 ## 已知问题
 
 at.js实施中的重定向活动可能会导致预览URL进入循环，并重复提供选件。 请改用[QA模式](/help/main/c-activities/c-activity-qa/activity-qa.md)预览和测试该活动。 此问题不会影响选件的实际交付。 (TGT-23019)
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-redirect-offer.md}}

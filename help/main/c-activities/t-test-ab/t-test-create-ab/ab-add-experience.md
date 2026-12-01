@@ -19,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '472'
 ht-degree: 25%
@@ -94,3 +94,5 @@ ht-degree: 25%
 ## 删除体验 {#delete-experience}
 
 在&#x200B;**[!UICONTROL 体验]**&#x200B;窗格中，单击体验旁边的&#x200B;**[!UICONTROL 更多]**&#x200B;图标（![更多图标](/help/main/assets/icons/MoreSmall.svg)），单击&#x200B;**[!UICONTROL 删除]**，然后单击&#x200B;**[!UICONTROL 删除]**&#x200B;以确认操作。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-ab-add-experience.md}}

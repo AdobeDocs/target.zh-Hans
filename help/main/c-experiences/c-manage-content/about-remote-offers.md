@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1148'
 ht-degree: 24%
@@ -180,3 +180,5 @@ ht-degree: 24%
 | 选件可以包含 JavaScript | 是 | 是 |
 | 选件 URL | 绝对或相对 | 相对 |
 | 请求计算机 | Adobe 服务器 | 带有访客 Cookie 的访客计算机 |
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-about-remote-offers.md}}

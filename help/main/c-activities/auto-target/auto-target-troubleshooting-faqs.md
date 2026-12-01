@@ -28,7 +28,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1841'
 ht-degree: 10%
@@ -202,3 +202,5 @@ Adobe不建议您在活动中途更改目标指标。 虽然可在活动期间�
 例如，一个活动拥有一个转化量度 (C1) 和一个其他量度 (A1)。 A1依赖于C1。 当访客首次进入活动，并且不满足转化A1和C1的条件时，由于成功量度依赖关系，量度A1未转化。 如果访客先转换C1，然后再转换A1，则A1仍不会转换，因为转换C1时，访客将会释放。
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-auto-target-auto-target-troubleshooting-faqs.md}}

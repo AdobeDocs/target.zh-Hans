@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '548'
 ht-degree: 55%
@@ -99,3 +99,5 @@ ht-degree: 55%
 对于选件内容中使用的选件参数(offer.name、offer.id)：
 
 如果该选件是体验上设置的多个选件之一，则上次添加的选件的值将填充参数的值。 这意味着，这些参数将在体验级别进行评估。
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-passing-profile-attributes-to-the-html-offer.md}}

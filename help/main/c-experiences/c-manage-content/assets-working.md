@@ -21,7 +21,7 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '794'
 ht-degree: 11%
@@ -80,3 +80,5 @@ ht-degree: 11%
 * 您可以删除包含任意数量的资产和子文件夹的整个文件夹。 此功能在[!DNL Target] UI以及[!DNL Adobe Experience Cloud Assets] UI中均可用。
 * 如果删除含有大量图像的文件夹，则在UI刷新以显示最终状态之前，后台运行的进程可能需要几分钟时间。 所需的时间与图像数量成正比，而与图像大小无关。 删除 2,000 张图像预计需要 10 分钟。 您可以继续执行其他工作，并稍后检查最终状态以验证删除操作。
 * 可以删除[!UICONTROL 图像选件库]中的非空文件夹。 如果该文件夹中的所有图像均未在任何活动中引用，则将删除整个文件夹及其内容。 如果在任何活动中引用了该文件夹中的某些图像，则会删除所有未引用的图像。 将保留引用的图像和包含这些图像的文件夹。
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-assets-working.md}}

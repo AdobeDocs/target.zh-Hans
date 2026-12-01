@@ -32,7 +32,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '2088'
 ht-degree: 6%
@@ -206,3 +206,5 @@ ht-degree: 6%
 每个会话评估一次&#x200B;**[!UICONTROL Automated Personalization]**&#x200B;活动。 如果存在符合特定体验条件的活动会话，并且在该会话中添加了新选件，则访客将看到新内容以及之前显示的选件。 这些访客之前符合这些体验的资格，因此在会话期间他们仍会看到这些体验。 要在每次访问页面时评估活动，请更改为&#x200B;**[!UICONTROL 体验定位]** (XT)活动类型。
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-automated-personalization-faq.md}}

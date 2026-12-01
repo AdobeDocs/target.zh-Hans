@@ -38,7 +38,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '2072'
 ht-degree: 12%
@@ -170,3 +170,5 @@ ht-degree: 12%
 **[!UICONTROL 自动定位]**&#x200B;还提供广泛的联机测试框架。 多臂老虎机是更大的在线测试框架的一部分，该框架允许[!DNL Adobe]数据科学家和研究人员了解其在真实世界条件下的持续改进的好处。 将来，此测试台将允许[!DNL Adobe]向数据精通的客户打开其机器学习平台，以便他们能够引入自己的模型来增强[!DNL Target]模型。
 
 有关报告的详细信息，请参阅[报告和自动定位](/help/main/c-activities/auto-target/reporting-and-auto-target.md)。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-auto-target-auto-target-to-optimize.md}}

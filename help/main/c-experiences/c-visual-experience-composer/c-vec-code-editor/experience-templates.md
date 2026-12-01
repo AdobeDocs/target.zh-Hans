@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '701'
 ht-degree: 21%
@@ -80,3 +80,5 @@ Adobe Marketing Cloud GitHub上当前提供以下模板： [Target-Experience-Te
 [功能区体验模板](https://github.com/Adobe-Marketing-Cloud/target-experience-templates/tree/master/ribbon)是插入网页最顶部的100%宽度功能区。 它通常用于指示闪购、免运费、安全或天气事件或其他重要公告。
 
 ![功能区模板：位于页面顶部的全宽功能区，带有文本查看我们正在运行的促销活动](assets/exp-template-ribbon.png)
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-c-vec-code-editor-experience-templates.md}}

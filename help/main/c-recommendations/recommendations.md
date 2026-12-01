@@ -28,7 +28,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '861'
 ht-degree: 66%
@@ -104,3 +104,5 @@ The *Introduction to Recommendations* webinar includes an in-depth exploration o
 
 [Introduction to Recommendations](https://adobecustomersuccess.adobeconnect.com/p8gt31drhs3e/?OWASP_CSRFTOKEN=4bd6cac5d0806167ee0a5449ba93d6300548d09c922bcb751c38973897a5703a)
 -->
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-recommendations.md}}

@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '1741'
 ht-degree: 26%
@@ -190,3 +190,5 @@ https://client_code.tt.omtrdc.net/m2/client_code/ubox/raw?mbox=mbox_name&mboxSes
 利用此选项，推荐服务器无法直接跟踪推荐的性能，也无法跨多个算法和模板组合拆分流量。 此外，推荐并未与访客配置文件绑定。
 
 有关下载 API 的更多信息，请参阅[旧版 API > 下载](/help/main/assets/adobe-recommendations-classic.pdf)。
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-recommendations-faq-integrating-recs-email.md}}

@@ -18,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '381'
 ht-degree: 34%
@@ -85,3 +85,5 @@ ht-degree: 34%
 ## 视频：将[!DNL Target]与[!DNL Campaign]集成
 
 >[!VIDEO](https://video.tv.adobe.com/v/3508014?captions=chi_hans)
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-campaign-and-target.md}}

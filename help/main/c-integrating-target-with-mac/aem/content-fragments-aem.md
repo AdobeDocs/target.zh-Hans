@@ -79,7 +79,7 @@ ht-degree: 13%
 
 ### 在活动中使用内容片段 {#consume-fragments}
 
-[!UICONTROL 内容片段]只能在使用基于表单的体验编辑器](/help/main/c-experiences/form-experience-composer.md)的[!DNL Target]活动中使用。 [*无法*&#x200B;在使用&#x200B;**[!UICONTROL 可视化体验编辑器]** (VEC)的[!DNL Target]活动中使用，因为[!UICONTROL 内容片段]在[!DNL Target]中导出为JSON，无法在使用[VEC](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md)创建的活动中使用。
+[!UICONTROL 内容片段]只能在使用基于表单的体验编辑器[&#128279;](/help/main/c-experiences/form-experience-composer.md)的[!DNL Target]活动中使用。 *无法*&#x200B;在使用&#x200B;**[!UICONTROL 可视化体验编辑器]** (VEC)的[!DNL Target]活动中使用，因为[!UICONTROL 内容片段]在[!DNL Target]中导出为JSON，无法在使用[VEC](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md)创建的活动中使用。
 
 >[!TIP]
 >

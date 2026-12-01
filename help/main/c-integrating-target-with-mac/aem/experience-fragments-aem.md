@@ -63,7 +63,7 @@ ht-degree: 15%
 | 版本 | 文档 |
 |---|---|
 | [!DNL AEM] as a Cloud Service | [与Adobe Target集成](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/sites/integrations/integrating-adobe-target){target=_blank} |
-| Adobe Developer | 使用Adobe I/O与Adobe Target集成[](https://experienceleague.adobe.com/docs/experience-manager-65/administering/integration/integration-target-ims-adobe-io.html){target=_blank} |
+| Adobe Developer | 使用Adobe I/O与Adobe Target集成[&#128279;](https://experienceleague.adobe.com/docs/experience-manager-65/administering/integration/integration-target-ims-adobe-io.html){target=_blank} |
 | [!DNL AEM] 6.5 | [选择加入Adobe Analytics和Adobe Target](https://experienceleague.adobe.com/docs/experience-manager-65/administering/integration/opt-in.html?lang=zh-Hans){target=_blank} |
 
 ### 第 2 步：创建体验片段

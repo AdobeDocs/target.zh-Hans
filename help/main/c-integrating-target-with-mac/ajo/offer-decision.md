@@ -92,7 +92,7 @@ ht-degree: 3%
 
 1. 单击&#x200B;**[!UICONTROL 替换内容]**，然后单击&#x200B;**[!UICONTROL 优惠决策]**。
 
-   仅编辑或创建[手动&#x200B;**[!UICONTROL A/B测试]**](/help/main/c-activities/t-test-ab/test-ab.md#types)或[**[!UICONTROL 体验定位]**](/help/main/c-activities/t-experience-target/experience-target.md) (XT)活动时，**[!UICONTROL &#x200B;优惠决策&#x200B;]**选项可用。 此选项不适用于其他活动类型。 菜单中的可用选项因所选元素而异。
+   仅编辑或创建[手动&#x200B;**[!UICONTROL A/B测试]**](/help/main/c-activities/t-test-ab/test-ab.md#types)或[**[!UICONTROL 体验定位]**](/help/main/c-activities/t-experience-target/experience-target.md) (XT)活动时，**[!UICONTROL &#x200B;优惠决策&#x200B;]**&#x200B;选项可用。 此选项不适用于其他活动类型。 菜单中的可用选项因所选元素而异。
 
    可视化体验编辑器中的![选项菜单](assets/options-menu.png)
 

@@ -31,7 +31,7 @@ ht-degree: 3%
 
 >[!BEGINSHADEBOX]
 
-**在此页面上：**&#x200B;了解更新的[!DNL Adobe Target]可视化体验编辑器&#x200B;]**(VEC)的选项：边栏、**[!UICONTROL &#x200B;设计&#x200B;]**画布、图像、文本和HTML的编辑选项以及DOM路径。**[!UICONTROL 
+**在此页面上：**&#x200B;了解更新的[!DNL Adobe Target]可视化体验编辑器&#x200B;**(VEC)的选项：边栏、**&#x200B;[!UICONTROL &#x200B;设计&#x200B;]&#x200B;**画布、图像、文本和HTML的编辑选项以及DOM路径。**
 
 >[!ENDSHADEBOX]
 

@@ -60,7 +60,7 @@ ht-degree: 10%
 
 >[!IMPORTANT]
 >
->此集成与Target]](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T)的[[!UICONTROL Adobe Analytics不同。 实施与支持的活动类型不同，并且集成不包括类似A4T的预建报表。 必须在[!DNL Customer Journey Analytics]中生成活动报告。 在对[!DNL Target]活动使用此集成之前，请仔细阅读此页面。
+>此集成与Target[&#128279;](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T)的Adobe Analytics不同。 实施与支持的活动类型不同，并且集成不包括类似A4T的预建报表。 必须在[!DNL Customer Journey Analytics]中生成活动报告。 在对[!DNL Target]活动使用此集成之前，请仔细阅读此页面。
 
 ## 开始之前 {#before-you-begin}
 

@@ -53,7 +53,7 @@ ht-degree: 9%
 
 +++ 目标量度无法访问高级设置
 
-对于使用[!DNL Analytics]作为报表源(A4T)的活动，目标量度在每次展示&#x200B;]**设置时使用**[!UICONTROL &#x200B;递增计数并保持用户处于活动中&#x200B;]**和**[!UICONTROL 。 这些设置是&#x200B;*不可配置的*。
+对于使用[!DNL Analytics]作为报表源(A4T)的活动，目标量度在每次展示&#x200B;**设置时使用**&#x200B;[!UICONTROL &#x200B;递增计数并保持用户处于活动中&#x200B;]&#x200B;**和**。 这些设置是&#x200B;*不可配置的*。
 
 有关详细信息，请参阅[指标定义 — A4T常见问题解答](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-metric-definition.md)中的“目标指标无法访问高级设置”。
 

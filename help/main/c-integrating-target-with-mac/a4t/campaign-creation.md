@@ -72,7 +72,7 @@ ht-degree: 11%
 
    要创建&#x200B;**[!UICONTROL 自动分配]**&#x200B;或&#x200B;**[!UICONTROL 自动定位]**&#x200B;活动，请参阅自动分配和自动定位活动支持[A4T](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md)。
 
-1. 在活动创建流程的&#x200B;**[!UICONTROL 设置]**&#x200B;步骤中，选择&#x200B;**[!UICONTROL Adobe Analytics]**并指定公司。
+1. 在活动创建流程的&#x200B;**[!UICONTROL 设置]**&#x200B;步骤中，选择&#x200B;**[!UICONTROL Adobe Analytics]**&#x200B;并指定公司。
    ![](assets/campaign_creation_1.png)
 
 1. 选择一个报表包。

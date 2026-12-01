@@ -82,7 +82,7 @@ JSON选件包含[!DNL Target]决策发送到SPA框架或服务器端集成的JSO
 
 ## 操作数组的结构 {#section_A54F7BB2B55D4B7ABCD5002E0C72D8C9}
 
-仅在使用基于表单的体验编辑器[创建的活动中支持JSON选件。 ](/help/main/c-experiences/form-experience-composer.md)目前，只能通过直接API或SDK调用使用JSON选件。
+仅在使用基于表单的体验编辑器[创建的活动中支持JSON选件。 &#x200B;](/help/main/c-experiences/form-experience-composer.md)目前，只能通过直接API或SDK调用使用JSON选件。
 
 传递给成功回调的操作是一个对象数组。 例如，单个JSON选件可以具有以下内容：
 

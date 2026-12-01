@@ -131,7 +131,7 @@ at.js 2.x通过`triggerView()`函数支持用于SPA的A4T，前提是已实施Ad
 
 ![“页面交付”选项对话框](/help/main/c-experiences/assets/page-delivery.png)
 
-使用上面显示的&#x200B;**[!UICONTROL 页面交付]**&#x200B;设置，当访客在包含`https://www.adobe.com/products`的任意URL上直接登陆`https://www.adobe.com` *或*&#x200B;时，[!DNL Target]活动符合条件并执行。 此配置适用于任何多页面应用程序，在该应用程序中，与页面的每次交互都会调用页面重新加载，因为at.js随后会检索符合用户导航到的URL条件的活动。
+使用上面显示的&#x200B;**[!UICONTROL 页面交付]**&#x200B;设置，当访客在包含`https://www.adobe.com/cn/products`的任意URL上直接登陆`https://www.adobe.com/cn` *或*&#x200B;时，[!DNL Target]活动符合条件并执行。 此配置适用于任何多页面应用程序，在该应用程序中，与页面的每次交互都会调用页面重新加载，因为at.js随后会检索符合用户导航到的URL条件的活动。
 
 SPA的工作方式不同，因此必须配置&#x200B;**[!UICONTROL 页面交付]**&#x200B;设置，以便允许将所有操作应用到SPA VEC活动中定义的视图。
 

@@ -134,7 +134,7 @@ SPA VEC不支持自动定位，但自动定位A/B活动仍可以在安装了at.j
 | --- | --- |
 | [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md) | 是 |
 | [Experience Cloud 受众](/help/main/c-integrating-target-with-mac/mmp.md) | 是 |
-| [客户属性](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html){target=_blank} | 是 |
+| [客户属性](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=zh-Hans){target=_blank} | 是 |
 | [AEM 体验片段](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md) | 是 |
 
 ## 受支持的功能 {#supported-features}

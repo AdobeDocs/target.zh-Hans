@@ -2,7 +2,7 @@
 keywords: 定位；AP报表；自动个性化报表；活动级别报表；选件级别报表；选件详细信息报表；常见问题解答
 description: 了解如何在Adobe Target中解释Automated Personalization摘要报表。 您可以从此报表切换到自动化区段和重要属性报表。
 title: 如何使用Automated Personalization摘要报表？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
 feature: Reports
 role: User
 level: Intermediate
@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '702'
 ht-degree: 20%
@@ -90,3 +90,5 @@ ht-degree: 20%
 >[!NOTE]
 >
 >在[!UICONTROL 选件级别]报表中记录的展示次数可能不是[!UICONTROL 活动级别]报表中记录的访问次数的精确整数倍。 这是由于通过Internet捕获报表数据流量时发生的细微差异（典型差异率低于5%）。 因此，当活动中的可用位置数量在激活活动后发生更改时，展示次数不会是准确的倍数。
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-personalization-reports-reports-ap.md}}

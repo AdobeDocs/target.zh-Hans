@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '416'
 ht-degree: 2%
@@ -56,6 +56,8 @@ ht-degree: 2%
 * 通过创建定位到这两个州的体验以及定位到自行车爱好者的第三个体验，向不同地理区域的受众交付特定于位置的内容。
 * 对三个体验重新排序，以确保向正确的受众交付正确的内容。
 
->[!VIDEO](https://video.tv.adobe.com/v/38307?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/22418/)
 
 观看视频后，请继续[创建体验定位活动](/help/main/c-activities/t-experience-target/t-xt-create/xt-create.md)。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-experience-target-experience-target.md}}

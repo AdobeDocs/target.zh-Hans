@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '387'
 ht-degree: 71%
@@ -45,3 +45,5 @@ ht-degree: 71%
 现在，我们要确保你这就开始正确地使用它。
 
 为了协助进行此过程，我们已创建了这个欢迎套件，其中包括关键信息、工具和资源，以帮助您准备并启动您的第一个 [!DNL Target] 活动。 从长远角度来看，这些内容也为构建成功的优化和个性化项目奠定基础。
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-1.md}}

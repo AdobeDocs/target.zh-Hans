@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '508'
 ht-degree: 39%
@@ -25,7 +25,7 @@ ht-degree: 39%
 
 自定义参数是[!DNL Adobe Target]中的mbox参数。 如果您将任何mbox参数传递给mbox，或者使用`targetPageParams`函数，则这些参数将显示在此处，以供在受众中使用。
 
-有关详细信息，请参阅[将参数传递到全局mbox](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html?lang=zh-Hans){target=_blank}。
+有关详细信息，请参阅[将参数传递到全局mbox](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html){target=_blank}。
 
 创建基于 mbox 参数的自定义受众时，`mboxParameter` 将不再提示您输入 `mboxName`。 mbox 名称现在是可选的。 通过这项更改，您可以使用多个 mbox 中的参数或引用尚未记录到 Edge 的参数。
 
@@ -88,4 +88,6 @@ ht-degree: 39%
 * 创建受众
 * 定义受众类别
 
->[!VIDEO](https://video.tv.adobe.com/v/3507778?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-custom-parameters.md}}

@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1382'
 ht-degree: 24%
@@ -99,7 +99,7 @@ ht-degree: 24%
 * Select适合的活动类型以实现您的目标。
 * 描述适用于所有活动类型的三步引导式工作流。
 
->[!VIDEO](https://video.tv.adobe.com/v/30323?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/17386)
 
 ### 正在创建多变量测试(9:25) ![教程徽章](/help/main/assets/tutorial.png)
 
@@ -108,4 +108,6 @@ ht-degree: 24%
 * 定义并设计多变量测试。
 * 创建多变量测试。
 
->[!VIDEO](https://video.tv.adobe.com/v/30337?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/17395)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-multivariate-testing.md}}

@@ -36,7 +36,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '1097'
 ht-degree: 21%
@@ -114,7 +114,7 @@ ht-degree: 21%
 
 >[!IMPORTANT]
 >
->**安全最佳实践**：如果您使用[!DNL Target]的ubox功能，此还将控制[重定向器](https://experienceleague.adobe.com/docs/target-dev/developer/implement-email/working-with-redirectors.html?lang=zh-Hans){target=_blank}可以导航到的域列表。 确保在实施中使用ubox时添加要重定向到的任何域。 如果未指定允许列表，[!DNL Adobe]将无法验证重定向URL并防止潜在的恶意重定向。
+>**安全最佳实践**：如果您使用[!DNL Target]的ubox功能，此还将控制[重定向器](https://experienceleague.adobe.com/docs/target-dev/developer/implement-email/working-with-redirectors.html){target=_blank}可以导航到的域列表。 确保在实施中使用ubox时添加要重定向到的任何域。 如果未指定允许列表，[!DNL Adobe]将无法验证重定向URL并防止潜在的恶意重定向。
 >
 >允许列表的优先级高于环境。 在使用“主机”功能之前清除所有主机，然后只有由“主机”允许列表允许的主机才会显示在主机列表中。 然后，您可以将主机移到所需的环境中。
 
@@ -156,3 +156,5 @@ ht-degree: 21%
 **我的[!DNL Target]请求返回/&#42;无显示 — 未授权的mbox主机&#42;/.**
 
 如果对未授权的主机发出[!DNL Target]请求，则该请求将以/&#42; no display - unauthorized mbox host &#42;/进行响应。
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-hosts.md}}

@@ -25,7 +25,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '396'
 ht-degree: 28%
@@ -51,3 +51,5 @@ ht-degree: 28%
 | [可视化体验编辑器 (VEC)](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md) | VEC 是 [!DNL Adobe Target] 的主要功能之一。 它是一个编辑器，允许营销人员和设计人员使用可视化界面创建和更改内容。 许多设计选择无需直接编辑代码即可作出。 也可以使用编辑器中提供的编辑选项来编辑HTML和JavaScript。 |
 | [基于表单的体验编辑器](/help/main/c-experiences/form-experience-composer.md) | 在基于表单的体验编辑器中，可采用非可视化方式创建体验。 它支持在电子邮件、网亭以及其他不适用于可视化体验编辑器的位置中交付[!DNL Target Standard]个A/B测试、体验定位、Automated Personalization和[!DNL Recommendations]活动。 |
 | [单页应用程序 (SPA) 可视化体验编辑器 (VEC)](/help/main/c-experiences/spa-visual-experience-composer.md) | 使用SPA VEC，营销人员能够独立创建测试并对SPA上的内容进行个性化，而无需持续依赖开发。 它可用于在常用框架（例如React和Angular）上创建A/B测试和体验定位(XT)活动。 |
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-experiences.md}}

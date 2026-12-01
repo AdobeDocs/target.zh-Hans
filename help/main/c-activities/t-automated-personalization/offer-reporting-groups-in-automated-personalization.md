@@ -2,7 +2,7 @@
 keywords: 自动个性化；选件；报表；组；报表组；ap
 description: 了解如何在[!DNL Adobe Target] [!UICONTROL Automated Personalization]活动中使用选件报表组。
 title: 我能否在[!UICONTROL Automated Personalization]活动中使用选件报表组？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
 feature: Reports
 role: User
 level: Intermediate, Experienced
@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '926'
 ht-degree: 3%
@@ -103,3 +103,5 @@ AP活动具有位置和选件（可建模）的组合。 当[!DNL Target]在报�
    ![优惠组：控制和目标](/help/main/c-reports/assets/offer-groups.png)
 
 有关使用&#x200B;**[!UICONTROL Automated Personalization]**&#x200B;报告（包括&#x200B;**[!UICONTROL 选件级别]**&#x200B;报告）的信息，请参阅[Automated Personalization摘要报告](/help/main/c-reports/personalization-reports/reports-ap.md)。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-offer-reporting-groups-in-automated-personalization.md}}

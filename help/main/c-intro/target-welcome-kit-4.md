@@ -39,7 +39,7 @@ topic_v2:
     internal-label: Administration
   - id: ff2b9b37-92e0-45fc-b853-379d44c08c89
     internal-label: Audience segmentation
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '2987'
 ht-degree: 71%
@@ -58,7 +58,7 @@ ht-degree: 71%
 
 **应了解的要点**：由于 [!DNL Target] 是一种开放而无特定要求的平台，它与多种不同的技术配合得都很好，因此可按多种不同的方式添加 CRM 或购买的数据。 这意味着可选择一种最适合您组织的方法。
 
-有关更多信息，请参阅[将数据纳入到 Target 中的方法](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html?lang=zh-Hans){target=_blank}。
+有关更多信息，请参阅[将数据纳入到 Target 中的方法](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html){target=_blank}。
 
 ## 提示 2：通过将 [!DNL Target] 受众融入其他 Adobe Experience Cloud 受众，可更深入地进行个性化。
 
@@ -230,3 +230,5 @@ ht-degree: 71%
 * 考虑转化的动机。
 * 处理转化的结果。
 * 确保 CTA 可见！
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-4.md}}

@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Web experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1119'
 ht-degree: 5%
@@ -87,7 +87,7 @@ SW可以缓存网页本身、静态资源（如JS、CSS、IMG和AJAX请求）及
 
 在[!DNL Chrome]中安装扩展后，可以在VEC中以可靠的方式加载网站，包括阻止iframe或尚未实施at.js的网站。
 
-1. 转到Chrome网上应用商店[&#128279;](https://chromewebstore.google.com/detail/adobe-experience-cloud-vi/kgmjjkfjacffaebgpkpcllakjifppnca)中的Adobe Target VEC助手浏览器扩展。
+1. 转到Chrome网上应用商店](https://chromewebstore.google.com/detail/adobe-experience-cloud-vi/kgmjjkfjacffaebgpkpcllakjifppnca)中的[Adobe Target VEC助手浏览器扩展。
 1. 单击&#x200B;**[!UICONTROL 添加到Chrome]** > **[!UICONTROL 添加扩展]**。
 1. 打开 [!DNL Target] 中的 VEC。
 1. 在VEC或[QA模式](/help/main/c-activities/c-activity-qa/activity-qa.md)中，单击[!DNL Chrome]工具栏中的VEC助手浏览器扩展图标（![VEC助手图标](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/assets/vec-help-extension.png)）。
@@ -120,3 +120,5 @@ SW可以缓存网页本身、静态资源（如JS、CSS、IMG和AJAX请求）及
   * 网站无法在VEC中加载。 此消息建议安装VEC助手浏览器扩展。
   * 尚未在网站上实施at.js。 此消息建议安装扩展。
   * 该扩展已启用并为加载提供支持。 如果必要，扩展会插入at.js库，或者有助于在VEC中可靠地打开网站，此时将显示消息。
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-vec-helper-browser-extension.md}}

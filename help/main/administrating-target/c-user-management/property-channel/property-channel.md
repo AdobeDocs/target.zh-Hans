@@ -2,7 +2,7 @@
 keywords: 工作区；管理属性；权限；产品配置；产品配置文件；角色；项目；观察者；编辑者；审批者；发布者
 description: 了解如何创建单独的工作区（产品配置文件），然后为各个页面、属性或网站为用户分配不同的角色和权限。
 title: 什么是企业用户权限？如何使用企业用户权限？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
 feature: Administration & Configuration
 role: Admin
 level: Intermediate, Experienced
@@ -47,7 +47,7 @@ topic_v2:
     internal-label: Optimization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '3255'
 ht-degree: 48%
@@ -350,7 +350,7 @@ Web 属性是一个规则库和一种嵌入代码。 Web 属性可以是一个�
 * 属性和工作区的概念，以及这些边界和分组如何工作以允许控制用户的访问权限级别
 * 贵组织需要考虑的不同属性示例
 
->[!VIDEO](https://video.tv.adobe.com/v/3421735?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/19042/)
 
 ### 办公时间：[!DNL Target]高级工作区
 
@@ -366,3 +366,5 @@ Web 属性是一个规则库和一种嵌入代码。 Web 属性可以是一个�
 >[!DNL Target] [!UICONTROL 管理]菜单UI（以前称为[!UICONTROL 安装程序]）已重新设计，以提供改进的性能、减少发布新功能时所需的维护时间并改善整个产品的用户体验。 以下视频中的信息正确；但是，选项可能位于不同的位置。
 
 >[!VIDEO](https://video.tv.adobe.com/v/23643/)
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-c-user-management-property-channel-property-channel.md}}

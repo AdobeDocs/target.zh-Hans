@@ -25,7 +25,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1004'
 ht-degree: 40%
@@ -152,4 +152,6 @@ ht-degree: 40%
 * 了解并生成&#x200B;**[!UICONTROL 转化]**、**[!UICONTROL 收入]**&#x200B;和&#x200B;**[!UICONTROL 参与度]**&#x200B;量度
 * 构建点击跟踪量度
 
->[!VIDEO](https://video.tv.adobe.com/v/3507823?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/17380)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-r-success-metrics-click-tracking.md}}

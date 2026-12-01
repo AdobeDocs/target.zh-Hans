@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1868'
 ht-degree: 12%
@@ -62,7 +62,7 @@ ht-degree: 12%
 
 1. 在活动的&#x200B;**[!UICONTROL 概述]**&#x200B;页面中，单击&#x200B;**[!UICONTROL 活动QA]**。
 
-   “概述”页面![&#128279;](../assets/activity-qa.png)的“活动位置”部分中的活动QA按钮
+   “概述”页面](../assets/activity-qa.png)的“活动位置”部分中的![活动QA按钮
 
 1. 设置&#x200B;**[!UICONTROL 匹配受众规则以查看体验]**&#x200B;以选择测试人员是否必须具有受众资格。 打开以确认受众匹配可正常工作，或关闭以检查活动的外观。
 
@@ -108,7 +108,7 @@ ht-degree: 12%
 
 ### [!DNL Adobe Experience Platform Web SDK]
 
-如果您的站点部署了[[!UICONTROL Platform Web SDK]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=zh-Hans){target=_blank}，则可以通过在站点上加载将`at_qa_mode`参数设置为空值的页面来手动强制自己退出。 例如：
+如果您的站点部署了[[!UICONTROL Platform Web SDK]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html){target=_blank}，则可以通过在站点上加载将`at_qa_mode`参数设置为空值的页面来手动强制自己退出。 例如：
 
 `https://www.mysite.com/?at_qa_mode=`
 
@@ -150,13 +150,13 @@ ht-degree: 12%
 
 +++ 具有“URL is”条件的活动
 
-如果在基于表单的编辑器[&#128279;](/help/main/c-experiences/form-experience-composer.md)中的[细化或可视化体验编辑器](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md)中的页面交付选项中创建活动时指定了“URL is”，则QA URL不起作用，因为&#x200B;**[!UICONTROL 活动QA]**&#x200B;会附加URL参数。 要解决此问题，请单击 QA URL 以转到您的网站，并从该 URL 中删除附加的参数，然后再加载新的 URL。
+如果在基于表单的编辑器](/help/main/c-experiences/form-experience-composer.md)中的[细化或可视化体验编辑器](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md)中的[页面交付选项中创建活动时指定了“URL is”，则QA URL不起作用，因为&#x200B;**[!UICONTROL 活动QA]**&#x200B;会附加URL参数。 要解决此问题，请单击 QA URL 以转到您的网站，并从该 URL 中删除附加的参数，然后再加载新的 URL。
 
 +++
 
 +++ 阻止第三方Cookie的浏览器(at.js 1.*x*)
 
-如果您有at.js 1.*x*，则在您使用Safari或其他阻止第三方Cookie的浏览器时，**[!UICONTROL 活动QA]**&#x200B;模式不会在页面之间持续存在。 在这些情况下，您必须将预览参数添加到您导航到的每个URL。 如果您实施了[CNAME](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/implement-cname-support-in-target.html?lang=zh-Hans){target=_blank}，则同样如此。
+如果您有at.js 1.*x*，则在您使用Safari或其他阻止第三方Cookie的浏览器时，**[!UICONTROL 活动QA]**&#x200B;模式不会在页面之间持续存在。 在这些情况下，您必须将预览参数添加到您导航到的每个URL。 如果您实施了[CNAME](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/implement-cname-support-in-target.html){target=_blank}，则同样如此。
 
 +++
 
@@ -198,7 +198,7 @@ ht-degree: 12%
 | `at_preview_evaluate_as_true_audience_ids` | 字符串 | 留空 | 应始终（在定位和报告级别）在[!DNL Target]请求的范围内评估为“true”的区段ID的下划线分隔(“_”)列表。 |
 | `_AT_Debug` | 字符串 | 窗口或控制台 | 控制台日志记录或新窗口。 |
 | `adobe_mc_ref` |  |  | 可将默认页面的引荐 URL 传递到新页面。 如果使用了 `AppMeasurement.js` 版本 2.1（或更高版本），则 [!DNL Adobe Analytics] 会将此参数值用作新页面上的引荐 URL。 |
-| `adobe_mc_sdid` |  |  | 将[!DNL Supplemental Data Id] (SDID)和[!DNL Experience Cloud Org Id]从默认页面传递到新页面。 通过传递这些ID，Target  (A4T)的Analytics可以将默认页面上的[!DNL Target]请求与新页面上的[!DNL Analytics]请求“拼合”在一起。 |
+| `adobe_mc_sdid` |  |  | 将[!DNL Supplemental Data Id] (SDID)和[!DNL Experience Cloud Org Id]从默认页面传递到新页面。 通过传递这些ID，Target ] (A4T)的[!UICONTROL Analytics可以将默认页面上的[!DNL Target]请求与新页面上的[!DNL Analytics]请求“拼合”在一起。 |
 
 +++
 
@@ -206,9 +206,9 @@ ht-degree: 12%
 
 [!DNL Target]支持以下JavaScript库：
 
-* [at.js 1.x](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=zh-Hans)
-* [at.js 2.x](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=zh-Hans)
-* [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=zh-Hans)
+* [at.js 1.x](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html)
+* [at.js 2.x](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html)
+* [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html)
 
 下表列出了各种活动类型，并指示每个库是否支持&#x200B;**[!UICONTROL 活动QA]**&#x200B;模式：
 
@@ -221,3 +221,5 @@ ht-degree: 12%
 | [!UICONTROL 体验定位] (XT) | 是 | 是 | 是 |
 | [!UICONTROL 多变量测试] (MVT) | 是 | 是 | 是 |
 | [!UICONTROL 推荐] | 是 | 是 | 是 |
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-activity-qa-activity-qa.md}}

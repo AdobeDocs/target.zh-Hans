@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '929'
 ht-degree: 7%
@@ -136,7 +136,7 @@ ht-degree: 7%
 
 **验证：**&#x200B;使用&#x200B;**[!UICONTROL 冲突]**&#x200B;选项卡查看其他活动是否正在运行。
 
-**注意：**&#x200B;**[!UICONTROL 冲突]**&#x200B;选项卡不适用于模板测试模块。
+**注意：****[!UICONTROL 冲突]**&#x200B;选项卡不适用于模板测试模块。
 
 **选项：**
 
@@ -211,3 +211,5 @@ ht-degree: 7%
 如果要在同一请求中发送这两个量度，可以使用&#x200B;**[!UICONTROL 高级设置]**&#x200B;来指定转化后访客保持相同的体验。
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-troubleshooting-activities-troubleshooting-activities.md}}

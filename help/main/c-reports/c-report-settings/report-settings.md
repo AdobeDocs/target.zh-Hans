@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '1937'
 ht-degree: 43%
@@ -153,7 +153,7 @@ Select要用于报表的环境（主机组）。 有关更多信息，请参阅[
 
 >[!NOTE]
 >
->如果您的组织使用[Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/landing/home.html?lang=zh-Hans){target=_blank} (AEP)将指标数据发送到[!DNL Target]，则AEP数据流中的环境应该与您的[!DNL Target]报表设置中的环境相匹配。
+>如果您的组织使用[Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/landing/home.html){target=_blank} (AEP)将指标数据发送到[!DNL Target]，则AEP数据流中的环境应该与您的[!DNL Target]报表设置中的环境相匹配。
 
 ### 重置报表数据
 
@@ -273,3 +273,5 @@ Select要用于报表的环境（主机组）。 有关更多信息，请参阅[
 如果将鼠标悬停在某个灰显的体验上，图形中会暂时显示与该体验对应的新绘制线条，该线条为灰色。
 
 假设您要显示体验R的绘制线，但不想看到体验P的绘制线。您可以单击体验P的名称以取消选择它，然后单击体验R的名称以将其选中，如下所示：
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-report-settings.md}}

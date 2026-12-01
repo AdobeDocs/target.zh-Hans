@@ -21,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '900'
 ht-degree: 16%
@@ -54,7 +54,7 @@ ht-degree: 16%
    >
    >默认情况下，VEC 不允许更改包含 JavaScript 的元素，如旋转横幅。 您可以禁用JavaScript以使用VEC更改这些元素。
 
-1. 若要创建其他体验，请单击“添加”**&#x200B;**（![“添加”按钮](/help/main/assets/icons/Add.svg)）。
+1. 若要创建其他体验，请单击“添加”****（![“添加”按钮](/help/main/assets/icons/Add.svg)）。
 
    此时会显示&#x200B;**[!UICONTROL 添加受众]**&#x200B;对话框。 要将体验定位到某个受众，请在添加体验之前选择该受众。
 
@@ -125,3 +125,5 @@ ht-degree: 16%
 * 更改页面的布局
 
 >[!VIDEO](https://video.tv.adobe.com/v/17399)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-experience-target-t-xt-create-xt-add-experience.md}}

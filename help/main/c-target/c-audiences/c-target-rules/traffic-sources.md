@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '268'
 ht-degree: 51%
@@ -30,7 +30,7 @@ ht-degree: 51%
 您可以组合多个流量源来创建一个复杂的目标规则。
 
 1. 在[!DNL Target]界面中，单击&#x200B;**[!UICONTROL 受众]** > **[!UICONTROL 创建受众]**。
-1. &#x200B;
+1. 
    1. 命名受众并添加可选描述。
 1. 将&#x200B;**[!UICONTROL 流量源]**&#x200B;拖放到受众生成器窗格中。
 
@@ -38,10 +38,10 @@ ht-degree: 51%
 
 1. 单击&#x200B;**[!UICONTROL 选择]**，然后选择以下选项之一：
 
-   * 来自百度&#x200B;**&#x200B;**
-   * 来自Bing **的**
-   * 来自Google **的**
-   * 来自Yahoo **的**
+   * 来自百度&#x200B;****
+   * 来自Bing ]**的**[!UICONTROL 
+   * 来自Google ]**的**[!UICONTROL 
+   * 来自Yahoo ]**的**[!UICONTROL 
    * **[!UICONTROL 引荐登陆页面： URL]**
    * **[!UICONTROL 反向链接登陆页面：域]**
    * **[!UICONTROL 引用登录页面：查询]**
@@ -60,4 +60,6 @@ ht-degree: 51%
 * 创建受众
 * 定义受众类别
 
->[!VIDEO](https://video.tv.adobe.com/v/3507778?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-traffic-sources.md}}

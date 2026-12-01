@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '938'
 ht-degree: 0%
@@ -33,7 +33,7 @@ ht-degree: 0%
 
 >[!IMPORTANT]
 >
->更新的[!UICONTROL 可视化体验编辑器]需要[!DNL Chrome Web Store]中提供的[!DNL Adobe Experience Cloud] [**[!UICONTROL 可视化编辑帮助程序&#x200B;]**&#x200B;扩展](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md)。
+>更新的[!UICONTROL 可视化体验编辑器]需要[!DNL Chrome Web Store]中提供的[!DNL Adobe Experience Cloud] [**[!UICONTROL 可视化编辑帮助程序&#x200B;]**扩展](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md)。
 
 在创建活动或编辑现有活动时显示VEC。
 
@@ -142,3 +142,5 @@ VEC中的![撤消图标](/help/main/c-experiences/c-visual-experience-composer/a
 * [[!UICONTROL 可视化体验编辑器]选项](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md)：说明更新的VEC UI及其选项。
 
 * [[!DNL Target] UI更新常见问题解答](/help/main/c-intro/updated-ui-faq.md)：解决有关新[!DNL Target] UI和[!UICONTROL 可视化体验编辑器] (VEC)的常见问题，包括导航更改、功能位置以及弃用临时UI版本切换。
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-vec-changes.md}}

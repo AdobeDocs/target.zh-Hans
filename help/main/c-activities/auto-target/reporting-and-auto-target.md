@@ -2,7 +2,7 @@
 keywords: 自动定位；定位；流量分配；常见问题解答；faq；疑难解答；故障诊断；报表；自动定位摘要报表；摘要报表；自动化区段；重要属性
 description: 了解如何在[!DNL Target]中解释[!UICONTROL 自动定位]活动报告。
 title: 如何解释[!UICONTROL 自动定位]报告？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
 feature: Auto-Target
 role: User
 level: Intermediate
@@ -28,7 +28,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '247'
 ht-degree: 5%
@@ -50,3 +50,5 @@ ht-degree: 5%
 | [重要属性报表](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md) | **[!UICONTROL 重要属性]**&#x200B;报表显示在不同的活动中，不同属性对于模型如何决定进行个性化的重要性如何。 它显示了影响模型的主要属性及其相对重要性。 |
 
 有关一般报告信息，请参阅[报告](/help/main/c-reports/reports.md)。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-auto-target-reporting-and-auto-target.md}}

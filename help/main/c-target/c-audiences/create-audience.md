@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '539'
 ht-degree: 50%
@@ -79,7 +79,7 @@ ht-degree: 50%
 
 1. （视情况而定）继续添加和定义所需属性。
 
-   若要创建另一个容器，请单击“添加容器”**&#x200B;**，或者只需将另一个属性拖入“受众生成器”窗格。 然后，您可以使用下拉列表调整运算符（AND或OR）。
+   若要创建另一个容器，请单击“添加容器”****，或者只需将另一个属性拖入“受众生成器”窗格。 然后，您可以使用下拉列表调整运算符（AND或OR）。
 
 1. 单击&#x200B;**[!UICONTROL 完成]**。
 
@@ -92,4 +92,6 @@ ht-degree: 50%
 * 创建受众
 * 定义受众类别
 
->[!VIDEO](https://video.tv.adobe.com/v/3507778?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-create-audience.md}}

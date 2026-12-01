@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '972'
 ht-degree: 78%
@@ -113,10 +113,12 @@ A4T 活动要求指定 Analytics 跟踪服务器。 请参阅[使用Analytics跟
 
 检查补充数据 ID 的最简单方法是使用 Adobe Experience Platform Debugger。
 
-如果您未安装调试程序，请参阅 [Adobe Experience Platform Debugger 简介](https://experienceleague.adobe.com/docs/platform-learn/tutorials/data-ingestion/web-sdk/introduction-to-the-experience-platform-debugger.html?lang=zh-Hans)。
+如果您未安装调试程序，请参阅 [Adobe Experience Platform Debugger 简介](https://experienceleague.adobe.com/docs/platform-learn/tutorials/data-ingestion/web-sdk/introduction-to-the-experience-platform-debugger.html)。
 
 ![调试程序](/help/main/c-integrating-target-with-mac/a4t/assets/debugger.png)
 
 如果 [!DNL Target] 调用中没有补充数据 ID，请确认 [!DNL VisitorAPI.js] 文件已在 [!DNL at.js] 之前加载。 如果 [!DNL Analytics] 调用中没有补充数据 ID，请确认 [!DNL Target] 调用是否在 [!DNL Analytics] 调用之前触发。
 
 有关更多信息，请参阅 [Analytics for Target 实施](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md#concept_CE78750AC2A4487D8ACD9369B3EAC85A)或联系[客户关怀团队](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)。
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-c-a4t-troubleshooting-a4t-troubleshooting.md}}

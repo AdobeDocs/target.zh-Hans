@@ -6,7 +6,7 @@ feature: Activities
 role: User
 level: Intermediate, Experienced
 badge: label="Beta" type="Informative"
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1632'
 ht-degree: 34%
@@ -165,7 +165,7 @@ ht-degree: 34%
 
    * **[!UICONTROL 变量]**：度量值的分布方式。 点进率通常具有低差异，每位用户的收入可能更高。 如果您不确定，请保留默认值 1。
 
-     在[Analytics文档](https://experienceleague.adobe.com/zh-hans/docs/analytics/components/calculated-metrics/calcmetrics-reference/cm-functions#variance)中了解如何计算&#x200B;**[!UICONTROL 差异]**
+     在[Analytics文档](https://experienceleague.adobe.com/en/docs/analytics/components/calculated-metrics/calcmetrics-reference/cm-functions#variance)中了解如何计算&#x200B;**[!UICONTROL 差异]**
 
      ![](assets/calculator-cja-analytics-2.png)
 
@@ -182,3 +182,5 @@ ht-degree: 34%
 ![](assets/calculator-cja-analytics-4.png)
 
 该计算器提供了用于规划试验的估计值。 在决定活动运行的时长时，请将此结果与您的试验设计、预期流量、基线性能和统计要求结合使用。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-sample-size-calculator.md}}

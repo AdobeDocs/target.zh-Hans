@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '478'
 ht-degree: 4%
@@ -115,3 +115,5 @@ ht-degree: 4%
 * 可使用任何CSS选择器，只要它唯一标识DOM中的元素即可。
 * 以上方法是[!DNL Target]使用的方法。 [!DNL Target]不强制采用此方法。 可以添加任何选择器，只要它唯一标识元素即可。
 * 可以在选择器中使用任何属性。 本文仅使用类名作为示例。
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-vec-selectors.md}}

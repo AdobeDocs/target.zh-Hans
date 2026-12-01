@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '944'
 ht-degree: 0%
@@ -116,3 +116,5 @@ ht-degree: 0%
 要停止加载页面，请在加载页面时单击&#x200B;**[!UICONTROL 取消加载]**。 在当前编辑会话期间，除非重新加载页面，否则此活动的页面仍保持卸载状态。
 
 单击&#x200B;**[!UICONTROL 重新加载]**&#x200B;以继续管理当前活动中的体验或添加新修改。
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-visual-experience-composer.md}}

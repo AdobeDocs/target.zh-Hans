@@ -21,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '488'
 ht-degree: 8%
@@ -71,3 +71,5 @@ ht-degree: 8%
 * 选择互斥受众。 如果访客符合多个受众的条件，则会返回所有这些受众的内容，并在页面上显示最后列出的受众内容。 这适用于在VEC中创建的活动。
 * 图表中定义的活动进入受众通过使用AND条件与体验受众相结合。 要进入活动，访客必须符合活动受众和其中一个体验受众的条件。
 * 将相同的受众作为报表中的区段进行添加。 这有助于您查看仅针对“浏览器lang ja_JP”的体验A与B高级别以及体验A与B较低级别的测试结果。 这仅适用于基于[!DNL Target]的报告，不适用于基于[!DNL Analytics]的报告。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-target-experience-to-multiple-audiences.md}}

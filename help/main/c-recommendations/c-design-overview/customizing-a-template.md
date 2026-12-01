@@ -2,7 +2,7 @@
 keywords: 自定义设计;Velocity;小数;逗号;自定义设计
 description: 了解如何使用开源[!DNL Velocity]设计语言自定义[!DNL Target]推荐中的推荐设计。
 title: 使用 Velocity 自定义设计
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
 feature: Recommendations
 role: Developer, User
 level: Intermediate, Experienced
@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '1086'
 ht-degree: 12%
@@ -292,3 +292,5 @@ sku: $entity3.prodId<br/> Price: $$entity3.value
   </div>
 </div>
 ```
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-design-overview-customizing-a-template.md}}

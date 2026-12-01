@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '891'
 ht-degree: 4%
@@ -151,4 +151,6 @@ ht-degree: 4%
 * 了解何时使用&#x200B;**[!UICONTROL 基于表单的体验编辑器]**，而不是&#x200B;**[!UICONTROL 可视化体验编辑器]**。
 * 使用细化来定位位置。
 
->[!VIDEO](https://video.tv.adobe.com/v/3507888?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/17390)
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-form-experience-composer.md}}

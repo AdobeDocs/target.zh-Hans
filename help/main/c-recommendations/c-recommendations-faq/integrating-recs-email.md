@@ -2,7 +2,7 @@
 keywords: 电子邮件;ESP;电子邮件服务提供商;rawbox;交付 API;仅限下载模板;电子邮件模板;批量处理;构建时电子邮件
 description: 了解如何将电子邮件与Adobe [!DNL Target Recommendations]集成，包括使用[!DNL Target]投放API、rawbox模板和仅限下载的模板。
 title: 如何将“推荐”与电子邮件集成？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
 feature: Recommendations
 role: Developer
 level: Experienced
@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '1741'
 ht-degree: 26%
@@ -97,7 +97,7 @@ curl -X POST \
 >
 >为每个电子邮件收件人（每个API调用）的`sessionId`以及`tntId`或`thirdPartyId`之一提供唯一值。 如果没有这些字段的唯一值，则由于在单个配置文件中会生成许多事件，API响应可能变慢或失败。
 
-有关详细信息，请参阅[交付API文档](https://experienceleague.adobe.com/docs/target-dev/developer/api/delivery-api/overview.html?lang=zh-Hans){target=_blank}。
+有关详细信息，请参阅[交付API文档](https://experienceleague.adobe.com/docs/target-dev/developer/api/delivery-api/overview.html){target=_blank}。
 
 ## 方法 2：使用 rawbox 电子邮件模板 {#rawbox}
 
@@ -190,3 +190,5 @@ https://client_code.tt.omtrdc.net/m2/client_code/ubox/raw?mbox=mbox_name&mboxSes
 利用此选项，推荐服务器无法直接跟踪推荐的性能，也无法跨多个算法和模板组合拆分流量。 此外，推荐并未与访客配置文件绑定。
 
 有关下载 API 的更多信息，请参阅[旧版 API > 下载](/help/main/assets/adobe-recommendations-classic.pdf)。
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-recommendations-faq-integrating-recs-email.md}}

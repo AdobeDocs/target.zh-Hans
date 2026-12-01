@@ -19,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '580'
 ht-degree: 0%
@@ -65,3 +65,5 @@ ht-degree: 0%
 ## 快速入门 {#get-started}
 
 准备好启动您的第一个&#x200B;**[!UICONTROL 自动分配]**&#x200B;活动吗？ 请参阅[创建自动分配活动](/help/main/c-activities/automated-traffic-allocation/create-auto-allocate-activity.md)和[自动分配概述](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md)。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-automated-traffic-allocation-faster-results-higher-revenue.md}}

@@ -2,7 +2,7 @@
 keywords: Automated Personalization；AP；故障诊断；故障诊断；模型；提升
 description: 探索您在Adobe Target中使用[!UICONTROL Automated Personalization] (AP)活动时可能面临的潜在挑战以及建议的解决方案。
 title: 如何为[!UICONTROL Automated Personalization]活动排除故障？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
 feature: Automated Personalization
 role: User
 level: Intermediate, Experienced
@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '771'
 ht-degree: 7%
@@ -97,3 +97,5 @@ ht-degree: 7%
 * 如果您更改了任何内容，请重新生成Experience URL链接，并与您的队友共享新链接。
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-ap-trouble.md}}

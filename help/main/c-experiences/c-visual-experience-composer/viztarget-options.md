@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '2045'
 ht-degree: 3%
@@ -31,7 +31,7 @@ ht-degree: 3%
 
 >[!BEGINSHADEBOX]
 
-**在此页面上：**&#x200B;了解更新的[!DNL Adobe Target]可视化体验编辑器&#x200B;**(VEC)的选项：边栏、**&#x200B;[!UICONTROL &#x200B;设计&#x200B;]&#x200B;**画布、图像、文本和HTML的编辑选项以及DOM路径。**
+**在此页面上：**&#x200B;了解更新的[!DNL Adobe Target]可视化体验编辑器&#x200B;]**(VEC)的选项：边栏、**[!UICONTROL &#x200B;设计&#x200B;]**画布、图像、文本和HTML的编辑选项以及DOM路径。**[!UICONTROL 
 
 >[!ENDSHADEBOX]
 
@@ -278,3 +278,5 @@ DOM路径显示选定元素的类型、ID和类。 在路径中向上或向下�
 * [了解 [!DNL Target] UI](/help/main/c-intro/understand-the-target-ui.md)：简要概述以熟悉[!DNL Target]，其中包含更深入的信息和分步说明的链接。
 * [[!UICONTROL 可视化体验编辑器]更改](/help/main/c-experiences/c-visual-experience-composer/vec-changes.md)： VEC旧版本和更新版本之间的差异。
 * [[!DNL Target] UI更新常见问题解答](/help/main/c-intro/updated-ui-faq.md)：有关新[!DNL Target] UI和[!UICONTROL 可视化体验编辑器] (VEC)的常见问题解答，包括导航更改、功能位置以及弃用临时UI版本切换。
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-viztarget-options.md}}

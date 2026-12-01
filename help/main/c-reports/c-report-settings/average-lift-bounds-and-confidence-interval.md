@@ -12,7 +12,7 @@ product_v2:
 feature_v2:
   - id: e8a43148-398f-56c7-9433-6564f96999c2
     internal-label: Reports
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '914'
 ht-degree: 59%
@@ -67,7 +67,7 @@ ht-degree: 59%
 
 还需要额外进行一些计算，才能得出计算提升度范围所需的输入值：
 
-* **t值：** 95%置信水平的临界统计量是1.96。 您可以在此处[&#128279;](https://en.wikipedia.org/wiki/T-statistic)了解有关t值的更多信息。
+* **t值：** 95%置信水平的临界统计量是1.96。 您可以在此处](https://en.wikipedia.org/wiki/T-statistic)了解有关[t值的更多信息。
 * **提升度方差：**&#x200B;需要知道体验 N 成功量度的标准误差和控制体验成功量度的标准误差，才能确定提升度方差；可使用下列公式计算此值（下列公式中的成功量度为转化）。
 
   ![提升度方差图像](assets/lift_variance.png)
@@ -123,3 +123,5 @@ ht-degree: 59%
 
 * 对于任何活动，当访问总次数或访客总数少于 30 时。
 * 对于[!UICONTROL 自动分配]活动，在某个体验达到60%的置信度之前，不显示提升度范围。
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-average-lift-bounds-and-confidence-interval.md}}

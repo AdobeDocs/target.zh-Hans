@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '548'
 ht-degree: 55%
@@ -35,7 +35,7 @@ ht-degree: 55%
 ## 商业案例
 
 * 促销折扣产品建议，以“填充”或“补充”上次购买的产品。 除了为目录中的每个项目创建单独的产品建议之外，您可以创建一个包含动态文本的产品建议，其会从轮廓中读取“上次购买的产品”并在产品建议中显示链接。
-* 一个访客通过 `keyword=world`&#x200B;`cup` 访问您的登陆页。 您在产品建议中显示词语 *World cup*。
+* 一个访客通过 `keyword=world``cup` 访问您的登陆页。 您在产品建议中显示词语 *World cup*。
 * 使用信息个性化推荐标签，例如(1)添加到访客购物车的最后一个项目(Nike Air Max 1000s)、(2)访客的颜色偏好（黑色）和(3)访客最喜爱的非鞋类别（连帽上衣）。 示例：“用这些炫酷的‘黑色’‘连帽衫’来搭配您的‘Nike Air Max 1000s’！”
 
 ## 技术优势
@@ -99,3 +99,5 @@ ht-degree: 55%
 对于选件内容中使用的选件参数(offer.name、offer.id)：
 
 如果该选件是体验上设置的多个选件之一，则上次添加的选件的值将填充参数的值。 这意味着，这些参数将在体验级别进行评估。
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-passing-profile-attributes-to-the-html-offer.md}}

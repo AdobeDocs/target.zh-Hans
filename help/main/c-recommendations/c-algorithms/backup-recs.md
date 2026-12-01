@@ -2,7 +2,7 @@
 keywords: 推荐;备用
 description: 了解如何在Adobe [!DNL Target Recommendations]中使用备份推荐。
 title: 使用备用推荐
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
 feature: Recommendations
 role: User
 level: Intermediate
@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '497'
 ht-degree: 18%
@@ -41,7 +41,7 @@ ht-degree: 18%
 
 >[!NOTE]
 >
->有关详细信息（包括说明使用&#x200B;**[!UICONTROL 部分设计渲染]**&#x200B;和&#x200B;**[!UICONTROL 同时或单独显示备份内容]**&#x200B;选项结果的矩阵），请参阅创建标准[&#128279;](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md#content)的备份内容部分。
+>有关详细信息（包括说明使用&#x200B;**[!UICONTROL 部分设计渲染]**&#x200B;和&#x200B;**[!UICONTROL 同时或单独显示备份内容]**&#x200B;选项结果的矩阵），请参阅创建标准](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md#content)的[备份内容部分。
 
 备用推荐功能始终使用网站上查看次数最多的项目，来填充使用算法数据后剩余的任何空位。 例如，一个设计被配置为显示五个推荐项目，但算法拥有的数据仅够填充五个版块中的两个。 然后，备用推荐功能会将其他三个版块中的查看次数最多的项目填满。
 
@@ -64,3 +64,5 @@ ht-degree: 18%
 使用备用建议通常是初始设置期间与实施团队讨论的一部分。 要在实施后更改备用推荐设置，请联系客户经理。
 
 未启用&#x200B;**[!UICONTROL 部分设计渲染]**（请参阅[备份内容](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md#content)）并且无法填充设计时，将改为显示备份推荐（启用时）或默认内容。
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-backup-recs.md}}

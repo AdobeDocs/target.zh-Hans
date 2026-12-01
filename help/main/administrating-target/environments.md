@@ -30,7 +30,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '711'
 ht-degree: 43%
@@ -73,7 +73,7 @@ ht-degree: 43%
 >
 >[!DNL Recommendations]如果主机变换主机组，则 用户必须重建自己的行为数据库和产品数据库。
 >
->如果在 [!DNL Adobe Experience Platform] 数据流[&#128279;](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=zh-Hans#target){target=_blank}中指定了默认环境，则此设置将覆盖[!DNL Target]中的设置。
+>如果在 [!DNL Adobe Experience Platform] 数据流](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=en#target){target=_blank}中指定了[默认环境，则此设置将覆盖[!DNL Target]中的设置。
 
 ## 更改环境的名称 {#section_9F5F94285F8E495E9CE69810CE94CA08}
 
@@ -117,3 +117,5 @@ ht-degree: 43%
 * “更新收藏集”对话框（[!UICONTROL 推荐>收藏集>编辑]）
 * “创建排除项”对话框（[!UICONTROL 推荐>排除项>新建]）
 * “更新排除项”对话框（[!UICONTROL 推荐>排除项>编辑]）
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-environments.md}}

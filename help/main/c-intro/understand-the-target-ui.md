@@ -29,7 +29,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '1443'
 ht-degree: 23%
@@ -136,7 +136,7 @@ ht-degree: 23%
 
 主动公告提醒您发生断电事件和维护事件。
 
-在[Adobe Status](https://status.adobe.com/zh-cn/)页面上可找到更深入的信息。
+在[Adobe Status](https://status.adobe.com/)页面上可找到更深入的信息。
 
 ### 配置通知和公告
 
@@ -153,7 +153,7 @@ ht-degree: 23%
 
    >[!NOTE]
    >
-   >[!UICONTROL 新版本]和内容的更新是唯一适用于[!DNL Target]的通知类别。 其他类别适用于其他[!DNL Adobe]解决方案。
+   >[!UICONTROL 新版本]和内容]的[!UICONTROL 更新是唯一适用于[!DNL Target]的通知类别。 其他类别适用于其他[!DNL Adobe]解决方案。
 
 1. Select您希望在浏览器中显示警报的通知。
 
@@ -227,3 +227,5 @@ ht-degree: 23%
 ## 可视化体验编辑器 (VEC)
 
 除了[!DNL Target] UI之外，您还应熟悉VEC UI。 有关详细信息，请参阅[[!DNL Visual Experience Composer] 选项](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md)。
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-understand-the-target-ui.md}}

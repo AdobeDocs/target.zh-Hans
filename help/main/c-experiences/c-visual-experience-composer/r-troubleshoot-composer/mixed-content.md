@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '624'
 ht-degree: 11%
@@ -94,3 +94,5 @@ ht-degree: 11%
 1. 滚动到&#x200B;**[!UICONTROL 不安全的内容]**&#x200B;并单击它。
 1. 在&#x200B;**[!UICONTROL 允许]**&#x200B;旁边，单击&#x200B;**[!UICONTROL 添加]**，输入允许不安全内容的站点，然后单击&#x200B;**[!UICONTROL 添加]**。
 1. 重新加载 VEC 页面。
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-mixed-content.md}}

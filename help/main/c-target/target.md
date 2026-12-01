@@ -18,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '321'
 ht-degree: 38%
@@ -48,4 +48,6 @@ ht-degree: 38%
 * 选择流量分配方法
 * 在不同的体验之间分配流量
 
->[!VIDEO](https://video.tv.adobe.com/v/3507597?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/17385)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-target.md}}

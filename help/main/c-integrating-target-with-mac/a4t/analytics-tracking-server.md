@@ -25,7 +25,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '710'
 ht-degree: 17%
@@ -48,7 +48,7 @@ ht-degree: 17%
 
 1. 从要创建活动的页面中，打开[!DNL Adobe Experience Platform Debugger]。
 
-   如果尚未安装调试器，请参阅[Adobe Experience Platform Debugger概述](https://experienceleague.adobe.com/docs/platform-learn/data-collection/debugger/overview.html?lang=zh-Hans)。
+   如果尚未安装调试器，请参阅[Adobe Experience Platform Debugger概述](https://experienceleague.adobe.com/docs/platform-learn/data-collection/debugger/overview.html)。
 
 1. 在左侧导航菜单中单击&#x200B;**[!UICONTROL Analytics]**。
 
@@ -95,3 +95,5 @@ ht-degree: 17%
    >[!NOTE]
    >
    >将Select [!UICONTROL Analytics作为您的[!UICONTROL 跟踪服务器]字段的活动报表Source]可用。
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-analytics-tracking-server.md}}

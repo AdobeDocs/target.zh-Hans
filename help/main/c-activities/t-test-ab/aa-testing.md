@@ -21,7 +21,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '915'
 ht-degree: 1%
@@ -85,3 +85,5 @@ A/A和A/B测试中常用的显着性水平为5%，对应于置信度为95%（置
 
 * [A/B 测试应该持续多长时间？](/help/main/c-activities/t-test-ab/sample-size-determination.md)
 * [A/B常见的十个隐患以及如何避免它们](/help/main/c-activities/t-test-ab/common-ab-testing-pitfalls.md)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-aa-testing.md}}

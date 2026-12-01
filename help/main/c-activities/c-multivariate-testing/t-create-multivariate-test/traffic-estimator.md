@@ -18,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '656'
 ht-degree: 8%
@@ -74,3 +74,5 @@ ht-degree: 8%
    * 延长测试持续时间。
 
 1. 调整这些数字，直到&#x200B;**[!UICONTROL 流量估算器]**&#x200B;指示您有足够的流量，然后相应地设计测试。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-t-create-multivariate-test-traffic-estimator.md}}

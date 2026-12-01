@@ -2,7 +2,7 @@
 keywords: 收藏集;定位
 description: 了解如何在[!DNL Target Recommendations]中使用产品或项目的集合。
 title: 如何在推荐活动中使用收藏集？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
 feature: Recommendations
 role: User
 level: Intermediate
@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '710'
 ht-degree: 8%
@@ -56,7 +56,7 @@ ht-degree: 8%
 
    >[!NOTE]
    >
-   >**[!UICONTROL 收藏集]**&#x200B;列表视图中为每个收藏集报告的“项目数”是指，在配置的默认“推荐”[主机组](/help/main/administrating-target/hosts.md)（环境）中与该收藏集的规则相匹配的产品数。 请参阅[设置](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=zh-Hans){target=_blank}以更改默认主机组。
+   >**[!UICONTROL 收藏集]**&#x200B;列表视图中为每个收藏集报告的“项目数”是指，在配置的默认“推荐”[主机组](/help/main/administrating-target/hosts.md)（环境）中与该收藏集的规则相匹配的产品数。 请参阅[设置](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank}以更改默认主机组。
 
 1. 单击&#x200B;**[!UICONTROL 创建收藏集]**。
 
@@ -105,3 +105,5 @@ After creating a search using "id > contains," for example, you can then click [
 1. 选择标准和设计后，在&#x200B;**[!UICONTROL 选项]**&#x200B;页面上选择所需的集合。
 
 1. （视情况而定）要更改现有活动的集合，请单击&#x200B;**[!UICONTROL 体验]**&#x200B;页面上的推荐位置，单击&#x200B;**[!UICONTROL 更改集合]**，然后选择所需的集合。
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-products-collections.md}}

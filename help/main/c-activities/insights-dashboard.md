@@ -12,7 +12,7 @@ product_v2:
 feature_v2:
   - id: 6efa6b7a-8062-5c41-aef4-b4853cc306ae
     internal-label: Activities
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '858'
 ht-degree: 1%
@@ -124,3 +124,4 @@ ht-degree: 1%
 
 **[!UICONTROL 随时间变化的活动]**&#x200B;图形可跟踪在选定时间范围内创建、修改和发布的活动数，以便您能够识别实验计划中的趋势、峰值或安静时段。
 
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-insights-dashboard.md}}

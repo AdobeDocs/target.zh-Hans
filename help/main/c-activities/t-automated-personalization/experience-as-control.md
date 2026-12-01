@@ -2,7 +2,7 @@
 keywords: 体验;控制;自动个性化;自动锁定
 description: 了解在[!DNL Adobe Target]中创建[!UICONTROL Automated Personalization] (AP)或[!UICONTROL 自动定位]活动时，如何选择要用作控制的体验。
 title: 如何在[!UICONTROL Automated Personalization]活动中使用特定体验作为控制？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
 feature: Automated Personalization, Auto-Target
 role: User
 level: Intermediate, Experienced
@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '801'
 ht-degree: 3%
@@ -81,7 +81,7 @@ ht-degree: 3%
 
 将特定体验指定为控制可为个性化流量提供一个在活动报表中与之进行比较的已知体验，例如您当前的默认体验。
 
-1. 创建或编辑[**[!UICONTROL Automated Personalization &#x200B;]**&#x200B;活动](/help/main/c-activities/t-automated-personalization/create-ap-activity.md#create-ap-activity)或[**[!UICONTROL 自动定位]**&#x200B;活动](/help/main/c-activities/auto-target/create-auto-target.md#create-auto-target-activity)时，根据需要配置体验。
+1. 创建或编辑[**[!UICONTROL Automated Personalization ]**活动](/help/main/c-activities/t-automated-personalization/create-ap-activity.md#create-ap-activity)或[**[!UICONTROL 自动定位]**&#x200B;活动](/help/main/c-activities/auto-target/create-auto-target.md#create-auto-target-activity)时，根据需要配置体验。
 
 1. 在&#x200B;**[!UICONTROL 定位]**&#x200B;页面（三步引导式工作流的步骤2）上，单击控制体验以在右侧窗格中显示&#x200B;**[!UICONTROL 控制]**&#x200B;选项。
 
@@ -98,3 +98,5 @@ ht-degree: 3%
 1. 继续使用&#x200B;**[!UICONTROL 目标和设置]**&#x200B;页面。
 
 活动上线后，其报表会将个性化流量与您选择的控制体验进行比较。 在更改实时活动之前，请查看[注意事项](#considerations)，因为某些更改会自动将控制重置为随机提供的体验。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-experience-as-control.md}}

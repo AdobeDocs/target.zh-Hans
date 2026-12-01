@@ -2,7 +2,7 @@
 keywords: 包含规则；包含标准；推荐；促销活动；促销活动；动态筛选；动态；参数匹配
 description: 了解如何通过比较项目（实体）与请求中的值（API或mbox）在Adobe [!DNL Target]推荐中动态筛选。
 title: 参数匹配
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
 feature: Recommendations
 role: User
 level: Intermediate
@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '311'
 ht-degree: 8%
@@ -52,3 +52,5 @@ ht-degree: 8%
 在访客查看的页面上，将显示移动设备产品。
 
 ![移动设备产品](/help/main/c-recommendations/c-algorithms/assets/phones.png)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-parameter-matching.md}}

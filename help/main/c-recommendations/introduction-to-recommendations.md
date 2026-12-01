@@ -2,7 +2,7 @@
 keywords: 推荐;简介;简介;网络研讨会;演示
 description: 了解Adobe [!DNL Target]中的“推荐”活动，这些活动根据以前的用户活动或其他算法自动显示可能让客户感兴趣的内容。
 title: “推荐”活动是什么？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
 feature: Recommendations
 role: User
 level: Beginner
@@ -34,7 +34,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '1633'
 ht-degree: 9%
@@ -149,3 +149,5 @@ ht-degree: 9%
 最后一步是应用在线业务规则，这些规则会根据访客对数字资产所做的操作，通过领域知识和当前上下文来增强算法。
 
 ![联机业务规则的插图。 内容：排除以前观看过的电影，从同一导演那里放映电影，并提升采用相同流派的电影。 产品：排除缺货产品，显示价格在5美元到500美元之间的项目，并提升来自同一品牌的项目。](/help/main/c-recommendations/assets/intro-18.png)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-introduction-to-recommendations.md}}

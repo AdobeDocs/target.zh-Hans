@@ -2,7 +2,7 @@
 keywords: 自动个性化；选件；定位；受众；定位规则；定位
 description: 了解如何使用[!UICONTROL Automated Personalization] (AP)活动将单个选件定位到特定受众。
 title: 如何定位[!UICONTROL Automated Personalization]选件？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
 feature: Automated Personalization
 role: User
 level: Intermediate
@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '494'
 ht-degree: 8%
@@ -85,3 +85,5 @@ ht-degree: 8%
 1. 单击&#x200B;**[!UICONTROL 完成]**。
 
 现在，定位规则适用于选定选件，因此只有属于已分配受众的访客才能看到这些选件。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-ap-target-offers.md}}

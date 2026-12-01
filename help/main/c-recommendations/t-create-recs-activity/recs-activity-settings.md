@@ -2,7 +2,7 @@
 keywords: 推荐;设置;名称;目标;优先级;持续时间;报表设置;其他元数据
 description: 了解如何配置用于描述和控制Adobe Target中的“推荐”活动的设置。
 title: 如何配置“推荐”活动设置？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
 feature: Recommendations
 role: User
 level: Intermediate
@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '488'
 ht-degree: 13%
@@ -97,4 +97,6 @@ ht-degree: 13%
 * 添加报表受众以创建报表过滤器。
 * 输入活动的注释。
 
->[!VIDEO](https://video.tv.adobe.com/v/3507951?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/17381)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-t-create-recs-activity-recs-activity-settings.md}}

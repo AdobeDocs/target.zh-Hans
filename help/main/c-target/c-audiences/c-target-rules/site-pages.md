@@ -18,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '930'
 ht-degree: 19%
@@ -137,7 +137,7 @@ ht-degree: 19%
 
   如果此行为不符合您的要求，请考虑执行以下操作之一：
 
-  * 将[mbox参数](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html?lang=zh-Hans){target=_blank}传递给[!DNL Target]以用于定位目的。
+  * 将[mbox参数](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html){target=_blank}传递给[!DNL Target]以用于定位目的。
   * 使用[A/B测试活动](/help/main/c-activities/t-test-ab/test-ab.md)而不是登陆页面活动。 A/B测试活动不会切换同一访客的体验。
   * 请改用[访客资料](/help/main/c-target/c-audiences/c-target-rules/visitor-profile.md)。
 
@@ -154,4 +154,6 @@ ht-degree: 19%
 * 创建受众
 * 定义受众类别
 
->[!VIDEO](https://video.tv.adobe.com/v/3507778?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-site-pages.md}}

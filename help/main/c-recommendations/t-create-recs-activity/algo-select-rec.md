@@ -2,7 +2,7 @@
 keywords: 推荐；推荐活动；标准；算法
 description: 了解如何选择要在Adobe [!DNL Target] Recommendations活动中使用的标准（用于确定要推荐的产品或内容的规则）。
 title: 如何为“推荐”活动使用Select标准？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
 feature: Recommendations
 role: User
 level: Intermediate
@@ -16,7 +16,7 @@ feature_v2:
 subfeature_v2:
   - id: ed58f4a1-16eb-4c8c-b505-be9da766a9ec
     internal-label: Recommendations
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '421'
 ht-degree: 62%
@@ -46,3 +46,5 @@ Select要在您的[!DNL Adobe Target Recommendations]活动中使用的[标准](
    * **兼容：**&#x200B;仅显示要求选定页面传递所需数据的标准。 并非每个标准都能在每个页面上正常运行。 页面或 mbox 需要传入 `entity.id` 或 `entity.categoryId`，才能兼容当前项目/当前类别推荐。 一般来说，最好只显示兼容的标准。 但是，如果您希望不兼容的标准也可用于活动，请清除&#x200B;**[!UICONTROL 兼容]**&#x200B;复选框。 可以在您的设置中禁用或启用此选项：**[!UICONTROL 推荐]** > **[!UICONTROL 设置]**。
 
 1. 单击&#x200B;**[!UICONTROL 下一步]**&#x200B;以显示[Select设计](/help/main/c-recommendations/c-design-overview/design-overview.md)对话框。
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-t-create-recs-activity-algo-select-rec.md}}

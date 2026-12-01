@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '556'
 ht-degree: 9%
@@ -43,7 +43,7 @@ ht-degree: 9%
 
 [!DNL Adobe Admin Console]中的系统管理员必须通过邀请您加入，将您添加为[!DNL Target]中的用户。 管理员还应将您添加到一个或多个特定于角色的产品配置文件（用户组）。 这两项任务均在[Adobe Admin Console](https://adminconsole.adobe.com)中完成。
 
-有关分步指南，请参阅Adobe企业文档中的[了解如何管理用户和产品配置文件](https://helpx.adobe.com/cn/enterprise/using/users.html)。
+有关分步指南，请参阅Adobe企业文档中的[了解如何管理用户和产品配置文件](https://helpx.adobe.com/enterprise/using/users.html)。
 
 管理员完成这些步骤后，您将收到一封邀请电子邮件。
 
@@ -94,3 +94,5 @@ ht-degree: 9%
 **自2025年4月22日起生效**：仅[!UICONTROL 产品]和[!UICONTROL 解决方案]管理员可以更新[[!UICONTROL 管理]](/help/main/administrating-target/administrating-target.md)部分中的设置，无论其在[!DNL Target]工作区中的角色如何。 没有此权限的用户对[!UICONTROL 管理]部分具有只读访问权限。
 
 此更改加强了组织对[!DNL Target]实例配置的控制，并有助于防止意外更新，这可能会影响测试和个性化团队之间的活动交付。
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-start-target.md}}

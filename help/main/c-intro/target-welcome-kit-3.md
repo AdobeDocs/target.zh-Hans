@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '726'
 ht-degree: 88%
@@ -112,3 +112,5 @@ ht-degree: 88%
 * 定义并执行计划以实现入选的体验。
 
 例如，如果您的 Lightbox 活动成功地提高了首次访客的购买量，那么您可能要继续开展此活动。 务必使用欢迎套件中包括的执行摘要模板将测试产生的价值传达给利益相关者和高管。 还要考虑如何重新应用这些学识；也许您可用另一个产品建议面向这些首次购买者，以从每位客户获得更多价值。
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-3.md}}

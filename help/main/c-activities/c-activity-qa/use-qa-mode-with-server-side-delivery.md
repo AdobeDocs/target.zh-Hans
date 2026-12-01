@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '429'
 ht-degree: 18%
@@ -87,3 +87,5 @@ ht-degree: 18%
 | evaluateAsFalseAudienceIds | ID 列表 | 空列表 | 在[!DNL Target]请求的范围内始终被评估为false的受众ID列表。 |
 | activityIndex | 整数 | Null. 不能为空。 | 加密令牌中的活动索引。 如果`activityIndex`为null或超出令牌中活动的边界，则会忽略它。 索引以1.<br>验证规则开头：至少需要一个活动索引，并且必须引用令牌中指定的活动。 |
 | experienceIndex | 整数 | Null | 如果指定，则在活动定义中按索引选择体验。 如果未指定或超出边界，它将返回到活动的体验选择器策略。 索引以1.<br>验证规则开头：该值可以为null，或者必须引用活动中的体验。 |
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-activity-qa-use-qa-mode-with-server-side-delivery.md}}

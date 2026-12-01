@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '951'
 ht-degree: 24%
@@ -92,10 +92,12 @@ ht-degree: 24%
 | [[!UICONTROL Automated Personalization]](/help/main/c-activities/t-automated-personalization/automated-personalization.md) (AP) | 有关AP活动的两个[!UICONTROL Automated Personalization摘要]报表的信息： [!UICONTROL 活动级别]报表和[!UICONTROL 选件级别]报表。 有关详细信息，请参阅[Automated Personalization摘要报表](/help/main/c-reports/personalization-reports/reports-ap.md)。<br>有关AT和AP活动的两个[!UICONTROL Personalization Insights]报表的信息： [!UICONTROL 自动化区段]报表和[!UICONTROL 重要属性]报表。 有关更多信息，请参阅[个性化洞察报告](/help/main/c-reports/c-personalization-insights-reports/personalization-insights-reports.md)。 |
 | [[!UICONTROL 多变量测试]](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md) (MVT) | 有关MVT活动的以下两个报表的信息：[!UICONTROL 体验性能]报表和[!UICONTROL 位置贡献]报表。 有关详细信息，请参阅[体验性能报表](/help/main/c-reports/multivariate-test-reports/experience-performance-report.md) (MVT)和[位置贡献报表](/help/main/c-reports/multivariate-test-reports/location-contribution-report.md) (MVT)。 |
 | [[!DNL Adobe Analytics] 作为Adobe Target的报表Source](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T) | 有关使用[!DNL Adobe Analytics]作为[!DNL Target] (A4T)的报表源的信息。 通过 A4T，您可以访问 [!DNL Target] 活动的 [!DNL Analytics] 报表。 有关更多信息，请参阅 [Analytics for Target (A4T) 报表](/help/main/c-reports/analytics-for-target-a4t-reporting.md)。 |
-| [[!DNL Target] 在 [!DNL Adobe Customer Journey Analytics]](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md)中报告 | 有关[Adobe Customer Journey Analytics](https://experienceleague.adobe.com/zh-hans/docs/customer-journey-analytics){target=_blank}与[!DNL Target]之间集成的信息，该集成为您的优化程序提供了强大的分析和省时的工具。 |
+| [[!DNL Target] 在 [!DNL Adobe Customer Journey Analytics]](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md)中报告 | 有关[Adobe Customer Journey Analytics](https://experienceleague.adobe.com/en/docs/customer-journey-analytics){target=_blank}与[!DNL Target]之间集成的信息，该集成为您的优化程序提供了强大的分析和省时的工具。 |
 
 ## 阻止来自指定IP地址的报表数据
 
 您可以阻止将来自指定 IP 地址的访客计入报表。 例如，此选项有助于阻止来自内部访客的报表数据。
 
 [联系客户关怀团队](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)以设置IP过滤器。 使用[Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE) (A4T)作为报表源时，此筛选不适用。
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-reports.md}}

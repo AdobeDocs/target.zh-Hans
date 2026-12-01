@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '4341'
 ht-degree: 75%
@@ -224,3 +224,5 @@ ht-degree: 75%
 * 在测试开始前计算样本量（访客数量）。
 * 等待达到计算的样本量之后再停止测试。
 * 在进行测试后分段或评估多个替代产品建议时调整置信度 - 例如，使用 Bonferroni 校正。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-common-ab-testing-pitfalls.md}}

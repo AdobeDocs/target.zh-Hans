@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '742'
 ht-degree: 18%
@@ -82,3 +82,4 @@ ht-degree: 18%
   >
   >如果必须交替使用这两种方法，请确保`setCustomerID`/`customerIds`使用的列表中的第一个ID是`thirdPartyId`/`mbox3rdPartyId`使用的ID，反之亦然。
 
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-3rd-party-id.md}}

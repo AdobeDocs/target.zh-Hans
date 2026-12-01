@@ -2,7 +2,7 @@
 keywords: 故障诊断;常见问题解答;FAQ;推荐;特殊字符;属性权重;内容相似度
 description: 查看有关[!DNL Target Recommendations]活动的常见问题和答案的列表。
 title: 可在何处找到关于[!DNL Recommendations]的问答？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
 feature: Recommendations
 role: User, Developer
 level: Intermediate
@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '3560'
 ht-degree: 10%
@@ -158,7 +158,7 @@ ht-degree: 10%
 
 可用的标准取决于当前类别。 创建推荐选件时，算法选取器根据类别ID显示标准。 如果应用标准的位置不包含类别ID，则算法选择器中不会提供某些标准。 如果使用了mbox中存在类别ID的位置，则标准选取器包含所有适用的标准。
 
-[!DNL Target]具有[筛选不兼容的标准](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=zh-Hans){target=_blank}设置，该设置控制算法选取器的智能筛选。 要访问&#x200B;**[!UICONTROL 筛选不兼容的标准]**&#x200B;设置，请单击&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL 推荐]**。
+[!DNL Target]具有[筛选不兼容的标准](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank}设置，该设置控制算法选取器的智能筛选。 要访问&#x200B;**[!UICONTROL 筛选不兼容的标准]**&#x200B;设置，请单击&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL 推荐]**。
 
 将“筛选不兼容的标准”选项突出显示的![Recommendations设置页面](assets/recs_settings_filter.png)
 
@@ -252,7 +252,7 @@ names.push("$escaper.escapeJavaScript($entity4.name)")
 
 +++ 在[!DNL Adobe Recommendations Classic]中创建的算法能否在[!DNL Recommendations Premium]中使用？
 
-[!DNL Recommendations Premium] 不支持 [!DNL Recommendations Classic] 中创建的算法。 旧算法可能在[!DNL Target Premium]中可用，但在[!DNL Target Premium] UI中停用或删除活动时，它可能会产生同步问题。 有关这两种解决方案之间差异的更多信息，请参阅 [!DNL Target Premium]&#x200B;[&#128279;](/help/main/c-recommendations/c-recommendations-faq/recommendations-classic-versus-recommendations-activities-target-premium.md)中的[!DNL Recommendations Classic] 与 [!DNL Recommendations] 活动。
+[!DNL Recommendations Premium] 不支持 [!DNL Recommendations Classic] 中创建的算法。 旧算法可能在[!DNL Target Premium]中可用，但在[!DNL Target Premium] UI中停用或删除活动时，它可能会产生同步问题。 有关这两种解决方案之间差异的更多信息，请参阅 [!DNL Target Premium]](/help/main/c-recommendations/c-recommendations-faq/recommendations-classic-versus-recommendations-activities-target-premium.md)中的[[!DNL Recommendations Classic] 与 [!DNL Recommendations] 活动。
 
 +++
 
@@ -357,3 +357,5 @@ names.push("$escaper.escapeJavaScript($entity4.name)")
 * 如果通过信息源或API未收到更新，则经过60天后，已到期的实体可正确到期。 但是，过期后不会从&#x200B;**[!UICONTROL 目录搜索]**&#x200B;索引中删除过期的实体。 通过信息源或API删除的实体当前也不会从&#x200B;**[!UICONTROL 目录搜索]**&#x200B;索引中删除。 (IRI-857)
 * A/B活动和体验定位活动中的[!DNL Recommendations]选件不显示[!DNL Recommendations]托盘的可视预览。 (TGT-33426)
 * 标准列表（卡片）视图中显示的“自定义标准”信息源状态每十分钟刷新一次，在极少情况下可能会超过十分钟。 在“自定义标准”编辑视图中显示的状态是实时获取的，因此始终为最新。 (TGT-35896、TGT-36173)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-recommendations-faq-recommendations-faq.md}}

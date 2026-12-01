@@ -2,7 +2,7 @@
 keywords: 故障诊断；常见问题解答；FAQ；自动个性化；控制；默认体验；最佳实践
 description: 在[!UICONTROL Adobe Target]中浏览有关[!UICONTROL Automated Personalization] (AP)活动的常见问题解答(FAQ)和答案列表。
 title: 如何查找有关[!UICONTROL Automated Personalization]活动的常见问题解答？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
 feature: Automated Personalization
 role: User
 level: Intermediate, Experienced
@@ -32,7 +32,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '2088'
 ht-degree: 6%
@@ -52,7 +52,7 @@ ht-degree: 6%
 +++ 设置[!UICONTROL Automated Personalization]活动的最佳实践是什么？
 
 * 请密切关注&#x200B;*活动形状*（位置数量×选件数量），而不仅仅是体验总数。 位置和选件的笛卡尔组合对创作时间性能的影响大于原始体验数。 为获得最佳性能和可管理性，请将&#x200B;**[!UICONTROL Automated Personalization]**&#x200B;和&#x200B;**[!UICONTROL 自动定位]**&#x200B;活动限制为4-6个位置，每个位置提供4-6个选件，如“Automated Personalization有哪些限制？”问题中所述。 在此部分中。 不建议使用较大的配置，这可能会导致在&#x200B;**[!UICONTROL 可视化体验编辑器]**&#x200B;中加载或编辑缓慢。
-* 若要个性化较低流量的页面，或对要个性化的体验进行结构性更改，请考虑使用[**[!UICONTROL 自动定位&#x200B;]**&#x200B;活动](/help/main/c-activities/auto-target/auto-target-to-optimize.md)，而不是&#x200B;**[!UICONTROL &#x200B; Automated Personalization &#x200B;]**。
+* 若要个性化较低流量的页面，或对要个性化的体验进行结构性更改，请考虑使用[**[!UICONTROL 自动定位&#x200B;]**活动](/help/main/c-activities/auto-target/auto-target-to-optimize.md)，而不是**[!UICONTROL  Automated Personalization ]**。
 * 请考虑在您计划于&#x200B;**[!UICONTROL Automated Personalization]**&#x200B;活动中使用的选件和位置之间运行&#x200B;**[!UICONTROL A/B测试]**&#x200B;活动，以确认位置和选件对优化目标有影响。 如果&#x200B;**[!UICONTROL A/B测试]**&#x200B;活动未能显示显着差异，则&#x200B;**[!UICONTROL Automated Personalization]**&#x200B;可能也无法生成提升。
 
   如果A/B...N测试显示体验之间没有统计学上的显着差异，则可能是以下一种或多种情况造成的：
@@ -206,3 +206,5 @@ ht-degree: 6%
 每个会话评估一次&#x200B;**[!UICONTROL Automated Personalization]**&#x200B;活动。 如果存在符合特定体验条件的活动会话，并且在该会话中添加了新选件，则访客将看到新内容以及之前显示的选件。 这些访客之前符合这些体验的资格，因此在会话期间他们仍会看到这些体验。 要在每次访问页面时评估活动，请更改为&#x200B;**[!UICONTROL 体验定位]** (XT)活动类型。
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-automated-personalization-faq.md}}

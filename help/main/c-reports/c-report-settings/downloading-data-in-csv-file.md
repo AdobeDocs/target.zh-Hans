@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '738'
 ht-degree: 35%
@@ -101,3 +101,5 @@ ht-degree: 35%
 * 下载的报表中不会记录没有关联数据的体验。
 * 在[!DNL Target]报表UI中应用的受众不会传递到下载的报表中。
 * 如果活动使用多个指标，则为以 .csv 文件形式下载而生成的报表不一致。 仅根据报告设置生成可下载的报告，并且该报告对于任何其他使用的指标都考虑相同的值。 事实来源始终为 [!DNL Target] UI 中显示的报表。
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-downloading-data-in-csv-file.md}}

@@ -5,8 +5,8 @@ title: 如何在使用[!DNL Adobe Journey Optimizer]的客户历程中使用[!DN
 feature: Integrations
 role: User
 level: Intermediate
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
-badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#beta newtab=true" tooltip="[!DNL Adobe Target]中有哪些Beta功能。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
+badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html#beta newtab=true" tooltip="[!DNL Adobe Target]中有哪些Beta功能。"
 hide: true
 hidefromtoc: true
 exl-id: 81bbbd51-47fc-4e23-a1cb-7c18fea1c159
@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '647'
 ht-degree: 3%
@@ -37,11 +37,11 @@ ht-degree: 3%
 
 要使用[!DNL Target Recommendations]和[!DNL Adobe Journey Optimizer]集成，您需要以下各项：
 
-* 使用[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/zh-hans/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank}实现的[[!DNL Adobe Target Premium]](/help/main/c-intro/intro.md#premium)。
+* 使用[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank}实现的[[!DNL Adobe Target Premium]](/help/main/c-intro/intro.md#premium)。
 
   此功能在[!DNL Target Standard]许可证中或者使用at.js或其他[!DNL Target] SDK实施[!DNL Target]时不可用。
 
-* [[!DNL Adobe Journey Optimizer]](https://experienceleague.adobe.com/zh-hans/docs/journey-optimizer/using/ajo-home){target=_blank} 更改报表包。
+* [[!DNL Adobe Journey Optimizer]](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/ajo-home){target=_blank} 更改报表包。
 
 ## 示例用例
 
@@ -55,7 +55,7 @@ ht-degree: 3%
 
 * **[!DNL Adobe Journey Optimizer]在网站访问后发送批量电子邮件，提醒访客查看了哪些项目**：此用例基于以下内容：访客访问网站，查看了各种项目，然后离开网站或应用程序，而不将项目放入购物车。
 
-  在指定时段后，[!DNL Journey Optimizer]中的自定义操作会调用[!DNL Target Recommendations]，以确定每个访客使用每个访客的[!DNL Adobe Experience Cloud Identifier] (EDID)、访客的[!DNL Target]配置文件和基于用户的[算法，查看了哪些项目。 &#x200B;](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md) [!DNL Adobe Journey Optimizer]随后向符合条件的受众的每个成员发送一封个性化电子邮件，其中包含每个访客查看项目的图像和链接，以便让访客返回并进行购买。
+  在指定时段后，[!DNL Journey Optimizer]中的自定义操作会调用[!DNL Target Recommendations]，以确定每个访客使用每个访客的[!DNL Adobe Experience Cloud Identifier] (EDID)、访客的[!DNL Target]配置文件和基于用户的[算法，查看了哪些项目。 ](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md)[!DNL Adobe Journey Optimizer]随后向符合条件的受众的每个成员发送一封个性化电子邮件，其中包含每个访客查看项目的图像和链接，以便让访客返回并进行购买。
 
   在此方案中，[!UICONTROL Experience Cloud访客ID] (ECID)和每个访客的[!DNL Target]配置文件的内容用于根据最近查看的算法生成推荐。
 
@@ -64,3 +64,5 @@ ht-degree: 3%
 * **[!DNL Adobe Journey Optimizer]在网站访问后向符合条件的访客发送批量电子邮件以建议受欢迎的项目**：此用例基于访问网站的访客，但不查看任何特定项目。 电子邮件会批量发送给符合特定受众条件的所有访客，例如：
 
   假设访客未查看任何特定手表。 或许访客只是简单地点击了网站，并查看了类别页面或博客条目。 因此，[!DNL Target]配置文件没有有关最近查看的项目的具体信息。 在这种情况下，[!DNL Target Recommendations]使用[备用推荐](/help/main/c-recommendations/c-algorithms/backup-recs.md)，以便[!DNL Journey Optimizer]可以发送一封电子邮件，其中包含网站上的常用项目的图像和链接，以便让访客返回并可能进行购买。
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-ajo-recs-ajo-integration.md}}

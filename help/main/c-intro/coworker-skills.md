@@ -8,9 +8,9 @@ level: Beginner, Intermediate
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
     internal-label: Target
-source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
+source-git-commit: 2a60094d269e48a76b0e19613e743038d9316d87
 workflow-type: tm+mt
-source-wordcount: '799'
+source-wordcount: '807'
 ht-degree: 2%
 ---
 
@@ -47,7 +47,7 @@ ht-degree: 2%
 
 **Target**&#x200B;插件下提供了以下技能：
 
-* **目标浏览**
+* **浏览目标实体**
 
   提供Target实体（包括活动、受众、选件和相关配置）的只读发现、检查和计数功能。
 
@@ -75,7 +75,7 @@ ht-degree: 2%
 
 >[!ENDSHADEBOX]
 
-* **目标设计**
+* **管理目标实体**
 
   创建和配置活动和选件，生成QA URL，以及创作或优化选件内容。
 
@@ -89,7 +89,7 @@ ht-degree: 2%
 
 >[!ENDSHADEBOX]
 
-* **目标VEC**
+* **Target可视化体验编辑器**
 
   创建和编辑可视化体验编辑器活动及其页面交付受众。
 
@@ -103,7 +103,7 @@ ht-degree: 2%
 
 >[!ENDSHADEBOX]
 
-* **目标设置**
+* **设置Target活动**
 
   指南完成A/B、体验定位或可视化体验编辑器活动创建，包括先决条件、计划、QA和激活。
 
@@ -131,7 +131,7 @@ ht-degree: 2%
 
 >[!ENDSHADEBOX]
 
-* **目标策略专家**
+* **目标策略**
 
   分析历史Target数据以了解入选模式，并推荐未来的测试。
 
@@ -145,7 +145,7 @@ ht-degree: 2%
 
 >[!ENDSHADEBOX]
 
-* **目标测试计算器**
+* **计算目标测试大小**
 
   规划A/B/n样本量、持续时间和可检测的转化和收入量度提升，并对多个比较进行Bonferroni校正。
 
@@ -173,7 +173,7 @@ ht-degree: 2%
 
 >[!ENDSHADEBOX]
 
-* **目标受众编辑器**
+* **撰写目标受众**
 
   根据自然语言描述或显式规则创建或编辑Target本地受众。
 
@@ -187,7 +187,7 @@ ht-degree: 2%
 
 >[!ENDSHADEBOX]
 
-* **目标推荐**
+* **管理Target推荐**
 
   管理和使用Target Recommendations活动和配置。
 
@@ -201,7 +201,7 @@ ht-degree: 2%
 
 >[!ENDSHADEBOX]
 
-* **目标推荐诊断**
+* **诊断目标推荐**
 
   诊断“推荐”交付、配置、目录和馈送问题。
 

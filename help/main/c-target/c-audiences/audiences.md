@@ -22,10 +22,10 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: e779571d172abdb677f6deaa92b790a422097fda
 workflow-type: tm+mt
-source-wordcount: '847'
-ht-degree: 27%
+source-wordcount: '1039'
+ht-degree: 22%
 ---
 # 创建受众入门
 
@@ -85,6 +85,23 @@ ht-degree: 27%
 使用[!UICONTROL 搜索受众]框搜索您的[!UICONTROL 受众]列表。 您可以搜索受众名称的任意部分，或将特定字符串用引号引住。
 
 您可以按受众名称或上次修改日期对“[!UICONTROL 受众]”列表进行排序。 要按名称或上次修改日期进行排序，请单击列标头，然后选择受众显示的顺序（升序或降序）。
+
+## 使用受众列表中的同事 {#coworker}
+
+如果您有权通过组织访问[!DNL Coworker]，则[!UICONTROL 受众]列表将在[!DNL Target]中创建的每个受众旁边提供一个&#x200B;**[!UICONTROL 咨询同事]**&#x200B;菜单。 菜单不适用于导入的受众、仅限该活动的受众或活动的受众选取器。
+
+![受众列表的辅助菜单](assets/audience_coworker.png){zoomable="yes"}
+
+选择以下项之一以打开[!DNL Coworker]，并询问有关该受众的问题：
+
+* **[!UICONTROL 解释此受众的规则]**：让[!DNL Coworker]用纯语言解释受众的规则。
+* **[!UICONTROL 创建改进的副本]**：让[!DNL Coworker]根据选定的受众创建新受众，并提出改进建议。 此项目仅当您能够编辑和复制受众时才可用。
+* **[!UICONTROL 查找重复或重叠的受众]**：让[!DNL Coworker]将该受众的规则与库中的其他受众进行比较，并建议是合并、保留还是删除这些受众。
+* **[!UICONTROL 检查此受众的使用位置]**：让[!DNL Coworker]列出使用该受众的活动，并标记对受众的更改将影响的实时活动。
+* **[!UICONTROL 向同事询问此受众]**：打开[!DNL Coworker]，将受众作为上下文，然后询问您自己的问题。
+
+
+有关可用技能的更多信息，请参阅[Adobe Target的同事技能](/help/main/c-intro/coworker-skills.md)。
 
 ## 查看受众定义 {#section_11B9C4A777E14D36BA1E925021945780}
 

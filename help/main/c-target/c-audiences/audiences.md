@@ -22,10 +22,10 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: e779571d172abdb677f6deaa92b790a422097fda
 workflow-type: tm+mt
-source-wordcount: '847'
-ht-degree: 27%
+source-wordcount: '1039'
+ht-degree: 22%
 ---
 # 创建受众入门
 
@@ -37,7 +37,7 @@ ht-degree: 27%
 * [创建特定于活动的受众](/help/main/c-target/creating-activity-only-audience.md)并定位它
 * [合并多个受众](/help/main/c-target/combining-multiple-audiences.md#concept_A7386F1EA4394BD2AB72399C225981E5)以创建临时受众
 
-您还可以在[!DNL Target]和其他[!DNL Adobe Experience Cloud]应用程序中将[!DNL Adobe Analytics]收集的受众数据用于实时定位和个性化。 请参阅&#x200B;*Experience Cloud中央界面组件*&#x200B;指南中的[Experience Cloud受众](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html?lang=zh-Hans&?lang=zh-Hans)。
+您还可以在[!DNL Target]和其他[!DNL Adobe Experience Cloud]应用程序中将[!DNL Adobe Analytics]收集的受众数据用于实时定位和个性化。 请参阅&#x200B;*Experience Cloud中央界面组件*&#x200B;指南中的[Experience Cloud受众](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html??lang=zh-Hans)。
 
 [!DNL Target]中有两种类型的受众：
 
@@ -63,7 +63,7 @@ ht-degree: 27%
 
   >[!NOTE]
   >
-  >使用[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=zh-Hans){target=_blank}的所有[!DNL Target]客户都可以使用[!DNL Adobe Experience Platform]源。 [!DNL Adobe Experience Platform]中可用的受众可以按原样使用，也可以将[与现有受众结合使用](/help/main/c-target/combining-multiple-audiences.md)。
+  >使用[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html){target=_blank}的所有[!DNL Target]客户都可以使用[!DNL Adobe Experience Platform]源。 [!DNL Adobe Experience Platform]中可用的受众可以按原样使用，也可以将[与现有受众结合使用](/help/main/c-target/combining-multiple-audiences.md)。
   >
   >用户在[!DNL Target]中必须具有[!UICONTROL 审批者]或更高状态才能在AEP/RTCDP ([!DNL Real-time Customer Data Platform])中配置[!DNL Target] [!UICONTROL 目标]卡。
   >
@@ -85,6 +85,23 @@ ht-degree: 27%
 使用[!UICONTROL 搜索受众]框搜索您的[!UICONTROL 受众]列表。 您可以搜索受众名称的任意部分，或将特定字符串用引号引住。
 
 您可以按受众名称或上次修改日期对“[!UICONTROL 受众]”列表进行排序。 要按名称或上次修改日期进行排序，请单击列标头，然后选择受众显示的顺序（升序或降序）。
+
+## 使用受众列表中的同事 {#coworker}
+
+如果您有权通过组织访问[!DNL Coworker]，则[!UICONTROL 受众]列表将在[!DNL Target]中创建的每个受众旁边提供一个&#x200B;**[!UICONTROL 咨询同事]**&#x200B;菜单。 菜单不适用于导入的受众、仅限该活动的受众或活动的受众选取器。
+
+![受众列表的辅助菜单](assets/audience_coworker.png){zoomable="yes"}
+
+选择以下项之一以打开[!DNL Coworker]，并询问有关该受众的问题：
+
+* **[!UICONTROL 解释此受众的规则]**：让[!DNL Coworker]用纯语言解释受众的规则。
+* **[!UICONTROL 创建改进的副本]**：让[!DNL Coworker]根据选定的受众创建新受众，并提出改进建议。 此项目仅当您能够编辑和复制受众时才可用。
+* **[!UICONTROL 查找重复或重叠的受众]**：让[!DNL Coworker]将该受众的规则与库中的其他受众进行比较，并建议是合并、保留还是删除这些受众。
+* **[!UICONTROL 检查此受众的使用位置]**：让[!DNL Coworker]列出使用该受众的活动，并标记对受众的更改将影响的实时活动。
+* **[!UICONTROL 向同事询问此受众]**：打开[!DNL Coworker]，将受众作为上下文，然后询问您自己的问题。
+
+
+有关可用技能的更多信息，请参阅[Adobe Target的同事技能](/help/main/c-intro/coworker-skills.md)。
 
 ## 查看受众定义 {#section_11B9C4A777E14D36BA1E925021945780}
 
@@ -141,6 +158,6 @@ Keep the following points in mind as you work with imported audiences:
 * 将活动定位到受众
 * 在活动中使用受众进行被动报告
 
->[!VIDEO](https://video.tv.adobe.com/v/30336?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/17398)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-audiences.md}}

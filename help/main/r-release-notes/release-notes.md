@@ -29,16 +29,39 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: dea59f06248d922b1b38be8dda89b985d8d05f13
+source-git-commit: af21c863c43314dab2c3c7f03e72b5c28d2f017d
 workflow-type: tm+mt
-source-wordcount: '673'
-ht-degree: 24%
+source-wordcount: '835'
+ht-degree: 20%
 ---
 # [!DNL Target]发行说明（当前版本）
 
 浏览[!DNL Adobe Target]中的最新功能、增强功能和修复。 这些发行说明还涵盖了[!DNL Target] API、SDK、[!DNL Adobe Experience Platform Web SDK]、at.js和其他平台组件（如果适用）的更新。
 
 问题编号（如TGT-12345）供[!DNL Adobe]内部使用。
+
+## [!DNL Target Standard/Premium] 26.12.1（2026年12月10日）
+
+<table>
+<thead>
+<tr>
+<th><strong>已将同事菜单添加到受众和选件库</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>如果您的组织有权访问[!DNL Coworker]，则<strong>受众</strong>库中的每个受众以及<strong>选件</strong>库中的每个代码选件现在都有一个<strong>咨询同事</strong>菜单。 选择一个问题以打开带有所选受众或选件相关提示的[!DNL Coworker]，或选择最后一个项目以开始与受众或选件聊天作为上下文。</p>
+<ul>
+<li>对于在[!DNL Target]中创建的受众，菜单可帮助您解释受众的规则，创建改进的副本，查找重复或重叠的受众，以及检查受众的使用位置。 有关详细信息，请参阅<a href="../c-target/c-audiences/audiences.md#coworker">使用受众列表中的同事</a>。</li>
+<li>对于代码选件，菜单可帮助您检查选件是否有错误，编写A/B测试变体，为受众个性化选件，将选件复制到另一个工作区，以及检查选件的使用位置。 有关详细信息，请参阅<a href="../c-experiences/c-manage-content/assets-working.md#coworker">使用代码选件库中的辅助进程</a>。</li>
+</ul>
+<img src="../r-release-notes/assets/offer-coworker.gif">
+<p>问题参考：TGT-56798</p>
+</td>
+</tr>
+</tbody>
+</table>
 
 ## [!DNL Target Standard/Premium] 26.11.1（2026年11月12日）
 

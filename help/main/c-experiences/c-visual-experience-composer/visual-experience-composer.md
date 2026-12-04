@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '944'
 ht-degree: 0%
@@ -29,23 +29,23 @@ ht-degree: 0%
 
 >[!BEGINSHADEBOX]
 
-**在此页面上：**&#x200B;了解如何打开[!UICONTROL 可视化体验编辑器] (VEC)、编辑体验和管理页面加载。
+**在此页面上：**&#x200B;了解如何打开&#x200B;**[!UICONTROL 可视化体验编辑器]** (VEC)、编辑体验和管理页面加载。
 
 >[!ENDSHADEBOX]
 
-[!DNL Adobe Target]中的[!UICONTROL 可视化体验编辑器] (VEC)是一个WYSIWYG编辑器，可直接在网站和移动网页上创建和测试个性化体验，而无需编辑代码。
+[!DNL Adobe Target]中的&#x200B;**[!UICONTROL 可视化体验编辑器]** (VEC)是一个WYSIWYG编辑器，可直接在网站和移动网页上创建和测试个性化体验，而无需编辑代码。
 
 [!DNL Target]活动的体验和选件是通过拖放元素、交换内容以及更改页面布局创建的。 该编辑器还提供了用于编辑HTML和JavaScript的选项。
 
 ## 浏览器要求 {#browser-requirements}
 
-[!DNL Adobe Target]接口支持[!DNL Safari]。 可在[!DNL Safari]中创建基于表单的活动，并具有除VEC和[!UICONTROL 增强型体验编辑器] (EEC)之外的所有功能。 如果在[!DNL Safari]中打开VEC，则覆盖将提示用户切换到[!DNL Google Chrome]以编辑体验。
+[!DNL Adobe Target]接口支持[!DNL Safari]。 可在[!DNL Safari]中创建基于表单的活动，并具有除VEC和&#x200B;**[!UICONTROL 增强型体验编辑器]** (EEC)之外的所有功能。 如果在[!DNL Safari]中打开VEC，则覆盖将提示用户切换到[!DNL Google Chrome]以编辑体验。
 
 诸如[!DNL Firefox]之类的浏览器可能会阻止包含混合内容的页面在VEC中显示，例如，安全站点内的非安全页面。 如果页面未显示，请单击浏览器地址栏中URL旁边的图标，然后单击&#x200B;**[!UICONTROL 在此页面上禁用保护]**。 此问题不会影响页面向网站访客显示的方式。
 
 ## 打开VEC {#open-the-vec}
 
-要设置默认在VEC中打开的页面，请在[!DNL Target] **[!UICONTROL 管理]** > **[!UICONTROL 可视化体验编辑器]**&#x200B;选项卡上输入默认的[!UICONTROL 可视化体验编辑器] URL。 如果未设置默认URL，则VEC会打开一个空白页面，其中可以指定URL。
+要设置默认在VEC中打开的页面，请在[!DNL Target] **[!UICONTROL 管理]** > **[!UICONTROL 可视化体验编辑器]**&#x200B;选项卡上输入默认的&#x200B;**[!UICONTROL 可视化体验编辑器]** URL。 如果未设置默认URL，则VEC会打开一个空白页面，其中可以指定URL。
 
 ![管理页面中突出显示了可视化体验编辑器选项卡，显示默认URL、增强型体验编辑器和加载混合内容设置](/help/main/c-experiences/c-visual-experience-composer/assets/vec-highlight-refresh.png)
 
@@ -105,7 +105,7 @@ ht-degree: 0%
 * 更正错误输入的页面URL
 * 在VEC中加载页面之前，启用或禁用JavaScript
 * 将模板测试规则添加到&#x200B;**[!UICONTROL 页面交付]**&#x200B;条件
-* 在通过EEC或仅iframe模式下加载页面时，覆盖全局[!UICONTROL 增强型体验编辑器] (EEC)切换开关
+* 在通过EEC或仅iframe模式下加载页面时，覆盖全局&#x200B;**[!UICONTROL 增强型体验编辑器]** (EEC)切换开关
 
 取消页面加载后，可以在活动中的体验之间进行切换，而无需等待页面加载完成。 单击&#x200B;**[!UICONTROL 重新加载]**&#x200B;以再次在VEC中显示页面。
 

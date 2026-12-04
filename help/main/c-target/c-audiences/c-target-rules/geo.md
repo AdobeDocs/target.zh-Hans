@@ -21,7 +21,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1079'
 ht-degree: 40%
@@ -40,18 +40,18 @@ ht-degree: 40%
 
 1. 单击&#x200B;**[!UICONTROL 选择]**，然后选择以下选项之一：
 
-   * [!UICONTROL 国家/地区]
-   * [!UICONTROL 状态]
-   * [!UICONTROL 城市]
-   * [!UICONTROL 邮政编码]
-   * [!UICONTROL 经度]
-   * [!UICONTROL 纬度]
-   * [!UICONTROL DMA]
-   * [!UICONTROL 移动运营商]
+   * **[!UICONTROL 国家/地区]**
+   * **[!UICONTROL 状态]**
+   * **[!UICONTROL 城市]**
+   * **[!UICONTROL 邮政编码]**
+   * **[!UICONTROL 经度]**
+   * **[!UICONTROL 纬度]**
+   * **[!UICONTROL DMA]**
+   * **[!UICONTROL 移动运营商]**
 
    访问者的地理信息是根据 [!DNL Target] 位置请求（mbox 请求）的原始 IP 地址确定的。 IP 到地理位置的解析是在新会话的第一次调用时完成的。 这意味着，如果访问者的 IP 地址在访问期间发生变化，地理信息仍基于第一次调用的 IP 地址。
 
-   对于[!UICONTROL 移动设备运营商]，[!DNL Target]使用IP地址注册数据（拥有IP地址块）通过[移动设备国家/地区代码(MCC)和移动设备网络代码(MNC)](https://www.mcc-mnc.com)来确定相应的移动设备运营商。
+   对于&#x200B;**[!UICONTROL 移动设备运营商]**，[!DNL Target]使用IP地址注册数据（拥有IP地址块）通过[移动设备国家/地区代码(MCC)和移动设备网络代码(MNC)](https://www.mcc-mnc.com)来确定相应的移动设备运营商。
 
 1. 指定运算符和相应的值。
 1. （可选）为受众设置其他规则。

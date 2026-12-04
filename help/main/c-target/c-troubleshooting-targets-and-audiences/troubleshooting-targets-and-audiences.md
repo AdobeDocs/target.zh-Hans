@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1007'
 ht-degree: 49%
@@ -51,11 +51,11 @@ Target对URL的评估有所不同，具体取决于您在创建活动时是使�
 
 除了URL上的受众定位之外，您还可以指定查询中可以包含的特定值。
 
-通过[!UICONTROL 模板规则]添加的受众URL定位和URL定位将评估为URL定位（请参阅下面的URL定位）。
+通过&#x200B;**[!UICONTROL 模板规则]**&#x200B;添加的受众URL定位和URL定位将评估为URL定位（请参阅下面的URL定位）。
 
 ### URL定位 {#url-targeting}
 
-若要在创建受众时应用URL定位，请单击将&#x200B;**[!UICONTROL 网站页面]**&#x200B;拖放到[!UICONTROL 创建受众]窗格中，单击&#x200B;**[!UICONTROL 网站页面]**，从第一个下拉列表中选择一个选项（[!UICONTROL 当前页面]、[!UICONTROL 上一页面]或[!UICONTROL 登陆页面]），从第二个下拉列表中选择[!UICONTROL URL]，指定计算器，然后指定所需的URL。
+若要在创建受众时应用URL定位，请单击将&#x200B;**[!UICONTROL 网站页面]**&#x200B;拖放到&#x200B;**[!UICONTROL 创建受众]**&#x200B;窗格中，单击&#x200B;**[!UICONTROL 网站页面]**，从第一个下拉列表中选择一个选项（**[!UICONTROL 当前页面]**、**[!UICONTROL 上一页面]**&#x200B;或&#x200B;**[!UICONTROL 登陆页面]**），从第二个下拉列表中选择&#x200B;**[!UICONTROL URL]**，指定计算器，然后指定所需的URL。
 
 ![网站页面>当前页面> URL](/help/main/c-target/c-troubleshooting-targets-and-audiences/assets/site-url.png)
 
@@ -92,7 +92,7 @@ URL定位会将URL转换为一组规则以进行评估：
 
 ## 如果用户符合某个活动的参加条件，而该活动包含多个体验且具有多个符合条件的受众，那么会显示哪个体验？ {#section_94A60B11212D48FD8AB0803C6C7E7253}
 
-用户将符合活动“[!UICONTROL Target]”页面上显示的第一个体验/受众的条件。
+用户将符合活动“**[!UICONTROL Target]**”页面上显示的第一个体验/受众的条件。
 
 例如，假设该体验/受众将Windows列为体验A，将iOS列为体验B，将加利福尼亚列为体验C。 来自加利福尼亚州的使用Windows设备的用户同时符合体验A（Windows受众）和体验C（加利福尼亚受众）的条件。 但由于在“Target”页面上的列表中，体验 A 显示在体验 C 上方，因此会向该用户显示体验 A。
 
@@ -108,7 +108,7 @@ URL定位会将URL转换为一组规则以进行评估：
 
 ## 为什么所有配置文件参数都没有显示在[!DNL Target]用户界面中？ {#section_3CD947D15C984EE9AD19550220E0E8BD}
 
-[!DNL Target] 限制每个 mbox 调用只能包含 50 个唯一的轮廓属性。 如果您需要将50个以上的配置文件属性传递到[!DNL Target]，则可以使用[!UICONTROL 配置文件更新] API方法来传递它们。 有关更多信息，请参阅 Adobe Target API 文档中的[配置文件更新](https://developers.adobetarget.com/api/#authentication-tokens)。
+[!DNL Target] 限制每个 mbox 调用只能包含 50 个唯一的轮廓属性。 如果您需要将50个以上的配置文件属性传递到[!DNL Target]，则可以使用&#x200B;**[!UICONTROL 配置文件更新]** API方法来传递它们。 有关更多信息，请参阅 Adobe Target API 文档中的[配置文件更新](https://developers.adobetarget.com/api/#authentication-tokens)。
 
 ## 为什么访客在AP活动中看到他们不应看到的体验？ {#section_41CECEAE0881446A8D9F3B016857914B}
 

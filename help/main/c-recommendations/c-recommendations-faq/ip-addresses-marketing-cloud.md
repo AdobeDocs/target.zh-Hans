@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '193'
 ht-degree: 19%
@@ -37,7 +37,7 @@ ht-degree: 19%
 >
 >[!DNL Target]团队当前正在更新用于下载[!DNL Recommendations]源的NAT网关地址。 实施IP列入允许列表时，请允许列表以下新的AWS主机。 现有主机将于2024年6月30日停用。 为确保平稳过渡，请允许列表所有九个地址。 无需急迫删除现有地址。
 
-访问客户的FTP服务器时，[!DNL Target] [!UICONTROL 推荐]活动使用以下AWS主机。
+访问客户的FTP服务器时，[!DNL Target] **[!UICONTROL 推荐]**&#x200B;活动使用以下AWS主机。
 
 **新主机**：
 
@@ -58,4 +58,4 @@ ht-degree: 19%
 | 俄勒冈 | `44.232.167.82` |
 | 俄勒冈 | `52.41.252.205` |
 
-[!DNL Target] [!UICONTROL 推荐] API也使用相同的AWS主机。
+[!DNL Target] **[!UICONTROL 推荐]** API也使用相同的AWS主机。

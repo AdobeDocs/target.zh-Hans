@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '3560'
 ht-degree: 10%
@@ -39,7 +39,7 @@ ht-degree: 10%
 
 +++ 通过API创建的[!DNL Recommendations]对象是否显示在[!DNL Target] UI中？
 
-是. 通过API创建的[!UICONTROL 推荐]对象（**[!UICONTROL 标准]**、**[!UICONTROL 设计]**、**[!UICONTROL 收藏集]**&#x200B;和&#x200B;**[!UICONTROL 排除项]**）在UI中可用，可以通过API或[!DNL Target]用户界面进行编辑。
+是. 通过API创建的&#x200B;**[!UICONTROL 推荐]**&#x200B;对象（**[!UICONTROL 标准]**、**[!UICONTROL 设计]**、**[!UICONTROL 收藏集]**&#x200B;和&#x200B;**[!UICONTROL 排除项]**）在UI中可用，可以通过API或[!DNL Target]用户界面进行编辑。
 
 +++
 
@@ -163,7 +163,7 @@ ht-degree: 10%
 将“筛选不兼容的标准”选项突出显示的![Recommendations设置页面](assets/recs_settings_filter.png)
 
 * 如果未启用&#x200B;**[!UICONTROL 筛选不兼容的标准]**&#x200B;设置，则[!DNL Target]不会筛选算法选取器中的算法，并且会显示所有算法。
-* 如果启用此设置，则在[!UICONTROL 可视化体验编辑器] (VEC)活动中，[!DNL Target]会从所选位置读取实体ID和类别ID。 然后，如果该位置中存在相应的值，则它根据`currentItem|currentCategory`显示算法。 因此，默认情况下，算法选择器中仅显示与所选位置兼容的算法。 通过选择条件时清除&#x200B;**[!UICONTROL 兼容]**&#x200B;复选框，仍可以查看不兼容的算法。
+* 如果启用此设置，则在&#x200B;**[!UICONTROL 可视化体验编辑器]** (VEC)活动中，[!DNL Target]会从所选位置读取实体ID和类别ID。 然后，如果该位置中存在相应的值，则它根据`currentItem|currentCategory`显示算法。 因此，默认情况下，算法选择器中仅显示与所选位置兼容的算法。 通过选择条件时清除&#x200B;**[!UICONTROL 兼容]**&#x200B;复选框，仍可以查看不兼容的算法。
 
   ![Select的“标准”屏幕中突出显示了兼容复选框](assets/compatible_checkbox.png)
 
@@ -176,7 +176,7 @@ ht-degree: 10%
 
 >[!NOTE]
 >
->**[!UICONTROL 筛选不兼容的标准]**&#x200B;设置仅适用于在[!UICONTROL 可视化体验编辑器] (VEC)中创建的活动。 此设置不适用于在&#x200B;**[!UICONTROL 基于表单的体验编辑器]**&#x200B;中创建的活动，因为[!DNL Target]没有位置上下文。
+>**[!UICONTROL 筛选不兼容的标准]**&#x200B;设置仅适用于在&#x200B;**[!UICONTROL 可视化体验编辑器]** (VEC)中创建的活动。 此设置不适用于在&#x200B;**[!UICONTROL 基于表单的体验编辑器]**&#x200B;中创建的活动，因为[!DNL Target]没有位置上下文。
 
 +++
 
@@ -351,7 +351,7 @@ names.push("$escaper.escapeJavaScript($entity4.name)")
 
 ## 已知问题 {#known-issues}
 
-以下是[!UICONTROL 推荐]活动的已知问题：
+以下是&#x200B;**[!UICONTROL 推荐]**&#x200B;活动的已知问题：
 
 * 当[!DNL Target]返回带有`getOffer()`的JSON选件时，它返回JSON类型。 但是，JSON [!DNL Recommendations]设计返回HTML类型。
 * 如果通过信息源或API未收到更新，则经过60天后，已到期的实体可正确到期。 但是，过期后不会从&#x200B;**[!UICONTROL 目录搜索]**&#x200B;索引中删除过期的实体。 通过信息源或API删除的实体当前也不会从&#x200B;**[!UICONTROL 目录搜索]**&#x200B;索引中删除。 (IRI-857)

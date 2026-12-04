@@ -31,10 +31,10 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
-source-wordcount: '1677'
-ht-degree: 55%
+source-wordcount: '1675'
+ht-degree: 54%
 ---
 # 内容交付故障诊断 {#content-trouble}
 
@@ -58,7 +58,7 @@ mboxTrace和mboxDebug可将营销活动数据和配置文件数据公开给外�
 
 * 至少&#x200B;**[!UICONTROL 编辑者]**&#x200B;权限（或&#x200B;**[!UICONTROL 审批者]**）
 
-  有关 [!DNL Target Standard] 客户的详细信息，请在“用户”**&#x200B;中参阅[指定角色和权限](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions)。 有关 [!DNL Target Premium] 客户的详细信息，请参阅[配置企业权限](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md)。
+  有关[!DNL Target Standard]客户的详细信息，请参阅[指定角色和权限](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions)。 有关 [!DNL Target Premium] 客户的详细信息，请参阅[配置企业权限](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md)。
 
 * 工作区/产品配置文件级别的管理员角色
 
@@ -197,7 +197,7 @@ Adobe Experience Cloud Debugger可帮助您了解[!DNL Target]实施。 您可�
 
 **[!UICONTROL 活动URL]**&#x200B;确定授予访客参加活动资格并向用户呈现活动体验的页面。 在活动创建期间出现提示时，键入完整的 URL 并不总是能确保在该网站页面上提供内容，尤其是当 URL 包含查询字符串参数时。
 
-默认情况下，[!UICONTROL 可视化体验编辑器] (VEC)会打开[可视化体验编辑器设置](/help/main/administrating-target/visual-experience-composer-set-up.md)中指定的页面。 您也可以在活动创建期间指定不同页面。
+默认情况下，**[!UICONTROL 可视化体验编辑器]** (VEC)会打开[可视化体验编辑器设置](/help/main/administrating-target/visual-experience-composer-set-up.md)中指定的页面。 您也可以在活动创建期间指定不同页面。
 
 要在VEC打开后显示其他页面，请单击&#x200B;**[!UICONTROL 配置齿轮图标]** >选择&#x200B;**[!UICONTROL 页面交付]** >然后在&#x200B;**[!UICONTROL 活动URL]**&#x200B;字段中指定所需URL。
 

@@ -12,10 +12,10 @@ product_v2:
 feature_v2:
   - id: 891742a5-242d-5099-966a-ca76c17cd2d2
     internal-label: Analytics for Target (A4T)
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1366'
-ht-degree: 90%
+source-wordcount: '1361'
+ht-degree: 89%
 ---
 # 在 A4T 中将夸大的访问数和访客数降至最低
 
@@ -77,7 +77,7 @@ Adobe 有一些客户遇到了 [!DNL Analytics] 中的部分数据比例较高�
 
 **部分数据点击量：**&#x200B;用户有时在页面上停留的时间长度不足以发送[!DNL Analytics]调用，但[!DNL Target]具有适当的MCID。 此场景导致部分数据点击（点击但未查看 [!DNL Analytics] 页面）。 如果这些用户返回您的网站并查看包含 [!DNL Analytics] 代码的页面，则正确地将其视为回访访客。 如果该页面上只有 [!DNL Analytics] 代码，则将已错失这些点击。 某些客户不想要这些点击的数据，因为他们夸大某些指标（访问次数）并缩减其他指标（每次访问的页面查看次数、每次访问停留的时间等等）。 您还将看到不含任何页面查看次数的访问次数。 但是，仍有正当理由保留这些数据。
 
-为了最大限度减少局部数据点击量，您可以加快页面加载速度，更新到最新版本的库，或者创建一个[虚拟报表包](https://experienceleague.adobe.com/docs/analytics/components/virtual-report-suites/vrs-workflow/vrs-create.html?lang=zh-Hans)以排除这些点击量。 有关分步说明，请参阅《Analytics 组件指南》**&#x200B;中的[创建虚拟报表套件](https://experienceleague.adobe.com/docs/analytics/components/virtual-report-suites/vrs-workflow/vrs-create.html?lang=zh-Hans)。
+为了最大限度减少局部数据点击量，您可以加快页面加载速度，更新到最新版本的库，或者创建一个[虚拟报表包](https://experienceleague.adobe.com/docs/analytics/components/virtual-report-suites/vrs-workflow/vrs-create.html?lang=zh-Hans)以排除这些点击量。 有关分步说明，请参阅[创建虚拟报表包](https://experienceleague.adobe.com/docs/analytics/components/virtual-report-suites/vrs-workflow/vrs-create.html?lang=zh-Hans)。
 
 下图显示了该虚拟报表包的区段定义：
 

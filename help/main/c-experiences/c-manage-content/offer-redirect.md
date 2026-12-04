@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '1076'
 ht-degree: 1%
@@ -44,13 +44,13 @@ ht-degree: 1%
 >
 >在启动使用重定向选件的测试之前，请咨询实施顾问。
 
-重定向选件会将访客发送到其他页面，而不是更改页面中的内容片段。 它适合两个完全不同的页面的比较，其中A/B测试将页面A与页面B进行比较。[!UICONTROL A/B测试]活动有两个体验：一个指向默认页面A，另一个使用重定向选件将访客发送到页面B。
+重定向选件会将访客发送到其他页面，而不是更改页面中的内容片段。 它适合两个完全不同的页面的比较，其中A/B测试将页面A与页面B进行比较。**[!UICONTROL A/B测试]**&#x200B;活动有两个体验：一个指向默认页面A，另一个使用重定向选件将访客发送到页面B。
 
 重定向选件运行可重定向浏览器的JavaScript代码。 该代码使用`window.location.replace();`方法，因此从中对访客进行重定向的页面不会存储在浏览器历史记录中。 因此，访客仍然可以使用浏览器的返回按钮。 要传递登陆页面的反向链接值，请使用HTML选件，而不是重定向选件。
 
 >[!NOTE]
 >
->* 可在&#x200B;**[!UICONTROL 选件]** > **[!UICONTROL 代码选件]**&#x200B;页面上或[基于表单的体验编辑器](/help/main/c-experiences/form-experience-composer.md)中创建重定向选件。 无法在[!UICONTROL 可视化体验编辑器] (VEC)中创建或应用这些内容，因为内容被插入到[!DNL Target]请求位置，这些位置很可能不适用于全局[!DNL Target]请求。
+>* 可在&#x200B;**[!UICONTROL 选件]** > **[!UICONTROL 代码选件]**&#x200B;页面上或[基于表单的体验编辑器](/help/main/c-experiences/form-experience-composer.md)中创建重定向选件。 无法在&#x200B;**[!UICONTROL 可视化体验编辑器]** (VEC)中创建或应用这些内容，因为内容被插入到[!DNL Target]请求位置，这些位置很可能不适用于全局[!DNL Target]请求。
 >
 >* 重定向选件不能在AJAX mbox (`mboxUpdate`)中使用。
 >
@@ -81,7 +81,7 @@ ht-degree: 1%
 
 ## 从[!UICONTROL 代码选件]页面创建重定向选件 {#create-from-code-offers}
 
-在[!UICONTROL 代码选件]页面上创建的重定向选件会将访客发送到不同的页面，例如在A/B测试中比较两个完全不同的页面。
+在&#x200B;**[!UICONTROL 代码选件]**&#x200B;页面上创建的重定向选件会将访客发送到不同的页面，例如在A/B测试中比较两个完全不同的页面。
 
 1. 单击&#x200B;**[!UICONTROL 选件]**，然后选择&#x200B;**[!UICONTROL 代码选件]**&#x200B;选项卡。
 
@@ -91,9 +91,9 @@ ht-degree: 1%
 
 1. 输入优惠的描述性名称。
 
-   描述性名称可帮助用户在[!UICONTROL Assets]库中快速找到选件。
+   描述性名称可帮助用户在&#x200B;**[!UICONTROL Assets]**&#x200B;库中快速找到选件。
 
-1. （视情况而定）对于[[!DNL Target Premium] 帐户](/help/main/c-intro/intro.md#premium)，请选择[工作区](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC)。
+1. （视情况而定）对于[[!DNL Target Premium] 帐户](/help/main/c-intro/intro.md#premium)，请选择[工作区](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#create-workspace)。
 
 1. 输入要重定向到的内容或目标的绝对URL。
 
@@ -119,7 +119,7 @@ ht-degree: 1%
 
 1. 输入优惠的描述性名称。
 
-   描述性名称可帮助用户在[!UICONTROL Assets]库中快速找到选件。
+   描述性名称可帮助用户在&#x200B;**[!UICONTROL Assets]**&#x200B;库中快速找到选件。
 
 1. 输入要重定向到的内容或目标的绝对URL。
 
@@ -131,9 +131,9 @@ ht-degree: 1%
 
 ## 在活动中使用重定向选件 {#use-redirect-offers}
 
-重定向选件与[[!UICONTROL 基于表单的体验编辑器]](/help/main/c-experiences/form-experience-composer.md)一起应用，该编辑器是一个用于创建体验和选件的非可视化界面。 当[!UICONTROL 可视化体验编辑器]不可用或不实用时，该编辑器在[!UICONTROL A/B测试]、[!UICONTROL 体验定位] (XT)、[!UICONTROL Automated Personalization] (AP)和[!UICONTROL 推荐]活动中非常有用，例如创建使用重定向选件的体验。 当前无法在[!UICONTROL 可视化体验编辑器] (VEC)中应用重定向选件。
+重定向选件与[[!UICONTROL 基于表单的体验编辑器]](/help/main/c-experiences/form-experience-composer.md)一起应用，该编辑器是一个用于创建体验和选件的非可视化界面。 当&#x200B;**[!UICONTROL 可视化体验编辑器]**&#x200B;不可用或不实用时，该编辑器在&#x200B;**[!UICONTROL A/B测试]**、**[!UICONTROL 体验定位]** (XT)、**[!UICONTROL Automated Personalization]** (AP)和&#x200B;**[!UICONTROL 推荐]**&#x200B;活动中非常有用，例如创建使用重定向选件的体验。 当前无法在&#x200B;**[!UICONTROL 可视化体验编辑器]** (VEC)中应用重定向选件。
 
-1. 在[!UICONTROL 基于表单的体验编辑器]中创建或编辑活动。
+1. 在&#x200B;**[!UICONTROL 基于表单的体验编辑器]**&#x200B;中创建或编辑活动。
 
    有关详细的分步说明，请参阅[基于表单的体验编辑器](/help/main/c-experiences/form-experience-composer.md)。
 

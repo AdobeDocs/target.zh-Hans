@@ -1,7 +1,7 @@
 ---
 keywords: 欢迎套件;target 欢迎套件;简介;简介;快速入门
 description: 使用执行摘要结果模板帮助您传达您的Adobe [!DNL Target]活动取得成功的情况。
-title: 如何与我的组织分享我的[!DNL Target]活动的结果？
+title: 第 8 章：传达您的活动结果
 feature: Overview
 role: User
 level: Beginner
@@ -21,17 +21,35 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
 workflow-type: tm+mt
-source-wordcount: '221'
-ht-degree: 61%
+source-wordcount: '230'
+ht-degree: 10%
 ---
-# 第 8 章：传达您的活动结果
 
-如果运行一项活动并取得了很好的结果，那么您需要与组织分享这些结果。 也许你刚刚获得了更多客户、提高了收入、通过减少呼叫中心致电而节省了资金或提升了平均订单价值。 向利益相关者展示您通过用 [!DNL Target] 进行优化和个性化，可为业务实现什么。
+# 第 8 章：传达您的活动结果 {#welcome-kit-8}
 
-在传达这些结果时，像讲故事一样处理它很有帮助。 为传达过程增加趣味，并清楚地解释它测试或个性化的是什么和这样做的原因，以及结果是什么。 使用查看结果的人容易理解的措辞和术语。
+>[!BEGINSHADEBOX]
 
-我们包括了一个 Microsoft PowerPoint 格式的[执行摘要结果模板](/help/main/assets/executive-summary.zip)。 用您组织的颜色方案和徽标为它重塑形象，然后用它展现您的第一个测试或个性化活动的结果。 它与Activity Planner一样，也以独立文件的形式与欢迎套件随附在一起，但我们在这里也添加了它的图像以及要包含在模板每个区域中的信息类型的示例。
+**在此页面上：**&#x200B;了解如何使用执行摘要结果模板将活动结果传达给组织。
+
+>[!ENDSHADEBOX]
+
+一项活动的结果，尤其是强有力的活动，需要与本组织分享。 例如，它们可能显示：
+
+* 获得更多客户
+* 收入增加
+* 通过减少呼叫中心呼叫节省资金
+* 较高的平均订单值
+
+共享这些结果向利益相关者展示使用[!DNL Target]进行优化和个性化可为业务实现什么。
+
+在传达结果时，将任务处理为讲故事会很有帮助：
+
+* 让故事变得有趣。
+* 清楚地解释测试或个性化的内容、原因以及结果。
+* 使用查看结果的人所理解的语言和术语。
+
+欢迎套件包括Microsoft PowerPoint中的[执行摘要结果模板](/help/main/assets/executive-summary.zip)。 使用组织的颜色方案和徽标为模板重塑品牌，并使用它来呈现第一次测试或个性化活动的结果。 与Activity Planner一样，该模板也作为独立文件包含在欢迎套件中。 下图显示了模板，其中包含要包括在每个区域中的信息类型的示例。
 
 ![执行摘要报告](/help/main/c-intro/assets/executive-summary-report.png)

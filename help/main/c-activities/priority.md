@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1043'
 ht-degree: 19%
@@ -64,7 +64,7 @@ ht-degree: 19%
 
 ## [!UICONTROL 基于表单的体验编辑器]和VEC {#section_4620253E1CE942DD830724C7822B175F}
 
-如果您的公司使用[!UICONTROL 基于表单的体验编辑器] *和* VEC，则可以交付多个[!UICONTROL 基于表单的体验编辑器]和VEC活动中的内容。 以前，基于表单的工作流中只能交付一个活动。 可投放的基于表单的活动数量不再有限制。
+如果您的公司使用&#x200B;**[!UICONTROL 基于表单的体验编辑器]** *和* VEC，则可以交付多个&#x200B;**[!UICONTROL 基于表单的体验编辑器]**&#x200B;和VEC活动中的内容。 以前，基于表单的工作流中只能交付一个活动。 可投放的基于表单的活动数量不再有限制。
 
 活动交付使用以下决策流程来确定：
 
@@ -74,7 +74,7 @@ ht-degree: 19%
 
    {{visitor-matching}}
 
-1. [!DNL Target]检查哪些匹配的活动具有最高优先级，以及该活动是在[!UICONTROL 基于表单的体验编辑器]中还是在在VEC中创建。
+1. [!DNL Target]检查哪些匹配的活动具有最高优先级，以及该活动是在&#x200B;**[!UICONTROL 基于表单的体验编辑器]**&#x200B;中还是在在VEC中创建。
 1. 如果基于表单的活动具有最高优先级，则其内容将与所有匹配VEC活动的内容一起返回。
 1. 如果VEC活动具有最高优先级，则会返回所有匹配VEC活动的内容，但不会返回任何基于表单的活动内容。
 1. 页面上运行的所有活动的结果会进行计数，并反映在报表中。

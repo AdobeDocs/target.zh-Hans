@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '388'
 ht-degree: 49%
@@ -31,15 +31,15 @@ ht-degree: 49%
 
 创建规则后，点击&#x200B;**[!UICONTROL 完成]**。 规则的概要会显示在您正在定位的级别的定位链接旁边。
 
-您可以通过添加更多条件或在其他类别中创建更多规则，来进一步优化规则。 例如，您只能定位从Google访问您网站的旧金山Firefox用户。 将[!UICONTROL 地域]类别设置为定位来自旧金山的用户，将[!UICONTROL 浏览器]类别设置为定位使用Firefox的用户，将[!UICONTROL 流量源]类别设置为定位来自[!UICONTROL Google]的用户。 跨类别创建的规则将与AND运算符相结合。
+您可以通过添加更多条件或在其他类别中创建更多规则，来进一步优化规则。 例如，您只能定位从Google访问您网站的旧金山Firefox用户。 将&#x200B;**[!UICONTROL 地域]**&#x200B;类别设置为定位来自旧金山的用户，将&#x200B;**[!UICONTROL 浏览器]**&#x200B;类别设置为定位使用Firefox的用户，将&#x200B;**[!UICONTROL 流量源]**&#x200B;类别设置为定位来自&#x200B;**[!UICONTROL Google]**&#x200B;的用户。 跨类别创建的规则将与AND运算符相结合。
 
 要创建包含跨类别的OR操作的复杂定位规则，请创建表达式目标。
 
 您还可以锁定自定义轮廓参数和 `user.` 参数。 添加受众时，拖放&#x200B;**[!UICONTROL 访客配置文件]**，然后选择要用于定位活动的参数。 如果未显示所需的参数，则该参数未由mbox触发。
 
-可使用搜索框来搜索“[!UICONTROL 受众]”列表。 您可以搜索受众名称的任意部分，或将特定字符串用引号引住。
+可使用搜索框来搜索“**[!UICONTROL 受众]**”列表。 您可以搜索受众名称的任意部分，或将特定字符串用引号引住。
 
-您可以按受众名称或上次修改日期对[!UICONTROL 受众]列表进行排序。 要按名称或上次修改日期进行排序，请单击列标头，然后选择受众显示的顺序（升序或降序）。
+您可以按受众名称或上次修改日期对&#x200B;**[!UICONTROL 受众]**&#x200B;列表进行排序。 要按名称或上次修改日期进行排序，请单击列标头，然后选择受众显示的顺序（升序或降序）。
 
 ## 培训视频：创建受众![教程徽章](/help/main/assets/tutorial.png)
 

@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '1278'
 ht-degree: 6%
@@ -51,7 +51,7 @@ ht-degree: 6%
 
 >[!NOTE]
 >
->可以在&#x200B;**[!UICONTROL 选件]** > **[!UICONTROL 代码选件]**&#x200B;页面或[基于表单的体验编辑器](/help/main/c-experiences/form-experience-composer.md)中创建远程选件。 无法在[!UICONTROL 可视化体验编辑器] (VEC)中创建或应用这些内容，因为内容被插入到[!DNL Target]请求位置，这些位置很可能不适用于全局[!DNL Target]请求。
+>可以在&#x200B;**[!UICONTROL 选件]** > **[!UICONTROL 代码选件]**&#x200B;页面或[基于表单的体验编辑器](/help/main/c-experiences/form-experience-composer.md)中创建远程选件。 无法在&#x200B;**[!UICONTROL 可视化体验编辑器]** (VEC)中创建或应用这些内容，因为内容被插入到[!DNL Target]请求位置，这些位置很可能不适用于全局[!DNL Target]请求。
 
 ## 使用远程选件的最佳实践 {#section_7718512D08E14121B6F6B8C38134F4BC}
 
@@ -71,7 +71,7 @@ ht-degree: 6%
 * 当选件与[!DNL Target]请求位于同一域中时，**[!UICONTROL Onsite Cached]**&#x200B;选项允许使用选件位置的相对URL。 当活动从暂存服务器移至生产服务器时，无需手动更改URL，即可访问内容。
 
 * 对于涉及服务器动态生成的数据的测试，**[!UICONTROL 现场动态]**&#x200B;选项可能是正确的选择。
-* 要仅测试现有远程选件内容的外观，请使用[!UICONTROL 可视化体验编辑器]更改从内容管理系统返回的内容的外观。
+* 要仅测试现有远程选件内容的外观，请使用&#x200B;**[!UICONTROL 可视化体验编辑器]**&#x200B;更改从内容管理系统返回的内容的外观。
 * [远程选件选择矩阵](#reference_B23BEDD29DDD47709A7651AFD27E776B)有助于选择最适合特定案例的选件类型。 如有疑问，请咨询客户代表。
 
 ## [!UICONTROL 现场缓存]和[!UICONTROL 现场动态] URL {#url-type}
@@ -126,7 +126,7 @@ ht-degree: 6%
 
 ## 从[!UICONTROL 代码选件]页面创建远程选件 {#create-from-code-offers}
 
-在[!UICONTROL 代码选件]页面上创建的远程选件引用了CMS或其他系统中托管的内容，因此[!DNL Target]可以在活动中提供此内容。
+在&#x200B;**[!UICONTROL 代码选件]**&#x200B;页面上创建的远程选件引用了CMS或其他系统中托管的内容，因此[!DNL Target]可以在活动中提供此内容。
 
 1. 单击&#x200B;**[!UICONTROL 选件]**，然后选择&#x200B;**[!UICONTROL 代码选件]**&#x200B;选项卡。
 1. 单击&#x200B;**[!UICONTROL 创建选件]** > **[!UICONTROL 远程选件]**。
@@ -135,9 +135,9 @@ ht-degree: 6%
 
 1. 在&#x200B;**[!UICONTROL 创建远程选件]**&#x200B;对话框中，输入选件的描述性名称。
 
-   描述性名称可帮助用户在[!UICONTROL 选件]库中快速找到该选件。
+   描述性名称可帮助用户在&#x200B;**[!UICONTROL 选件]**&#x200B;库中快速找到该选件。
 
-1. （视情况而定）对于[[!DNL Target Premium] 帐户](/help/main/c-intro/intro.md#premium)，请选择[工作区](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC)。
+1. （视情况而定）对于[[!DNL Target Premium] 帐户](/help/main/c-intro/intro.md#premium)，请选择[工作区](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#create-workspace)。
 
 1. SelectURL类型&#x200B;**[!UICONTROL 现场缓存]**&#x200B;或&#x200B;**[!UICONTROL 现场动态]**。 请参阅[现场缓存和现场动态URL](#url-type)。
 
@@ -163,9 +163,9 @@ ht-degree: 6%
 
 1. 输入优惠的描述性名称。
 
-   描述性名称可帮助用户在[!UICONTROL Assets]库中快速找到选件。
+   描述性名称可帮助用户在&#x200B;**[!UICONTROL Assets]**&#x200B;库中快速找到选件。
 
-1. （视情况而定）对于[[!DNL Target Premium] 帐户](/help/main/c-intro/intro.md#premium)，请选择[工作区](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC)。
+1. （视情况而定）对于[[!DNL Target Premium] 帐户](/help/main/c-intro/intro.md#premium)，请选择[工作区](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#create-workspace)。
 
 1. SelectURL类型&#x200B;**[!UICONTROL 现场缓存]**&#x200B;或&#x200B;**[!UICONTROL 现场动态]**。 请参阅[现场缓存和现场动态URL](#url-type)。
 
@@ -177,9 +177,9 @@ ht-degree: 6%
 
 ## 在活动中使用远程选件 {#use-remote-offers}
 
-远程选件通过[[!UICONTROL 基于表单的体验编辑器]](/help/main/c-experiences/form-experience-composer.md)来应用，该编辑器是一个用于创建体验和选件的非可视化界面。 当[!UICONTROL 可视化体验编辑器]不可用或不实用时，该编辑器在[!UICONTROL A/B测试]、[!UICONTROL 体验定位] (XT)、[!UICONTROL Automated Personalization] (AP)和[!UICONTROL 推荐]活动中非常有用，例如创建使用远程选件的体验。 当前无法在[!UICONTROL 可视化体验编辑器] (VEC)中应用远程选件。
+远程选件通过[[!UICONTROL 基于表单的体验编辑器]](/help/main/c-experiences/form-experience-composer.md)来应用，该编辑器是一个用于创建体验和选件的非可视化界面。 当&#x200B;**[!UICONTROL 可视化体验编辑器]**&#x200B;不可用或不实用时，该编辑器在&#x200B;**[!UICONTROL A/B测试]**、**[!UICONTROL 体验定位]** (XT)、**[!UICONTROL Automated Personalization]** (AP)和&#x200B;**[!UICONTROL 推荐]**&#x200B;活动中非常有用，例如创建使用远程选件的体验。 当前无法在&#x200B;**[!UICONTROL 可视化体验编辑器]** (VEC)中应用远程选件。
 
-1. 在[!UICONTROL 基于表单的体验编辑器]中创建或编辑活动。
+1. 在&#x200B;**[!UICONTROL 基于表单的体验编辑器]**&#x200B;中创建或编辑活动。
 
    有关详细的分步说明，请参阅[基于表单的体验编辑器](/help/main/c-experiences/form-experience-composer.md)。
 

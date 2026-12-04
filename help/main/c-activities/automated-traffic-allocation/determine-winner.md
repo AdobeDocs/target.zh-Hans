@@ -21,9 +21,9 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1357'
+source-wordcount: '1347'
 ht-degree: 3%
 ---
 # 解释[!UICONTROL 自动分配]报告 {#interpret-auto-allocate-reports}
@@ -106,7 +106,7 @@ ht-degree: 3%
 
 “尚未有入选者”和“入选者”徽章显示在&#x200B;**[!UICONTROL 活动]**&#x200B;列表的活动信息弹出窗口中。 在[!DNL Analysis Workspace]的&#x200B;**[!UICONTROL A4T]**&#x200B;面板中或在[!DNL Target]中查看同一报表时，它们不会显示。 如果A4T **[!UICONTROL 自动分配]**&#x200B;活动的[!DNL Target]报告显示入选者“星级”徽章，请忽略该徽章。
 
-有关此以及其他限制和注释的更多信息，请参阅[!UICONTROL 自动分配]和[!UICONTROL 自动定位]活动&#x200B;*的* A4T支持[自动分配](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md#aa)。
+有关此限制及其他限制和注释的更多信息，请参阅[自动分配](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md#aa)。
 
 +++
 

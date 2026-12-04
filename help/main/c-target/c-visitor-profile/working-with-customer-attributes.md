@@ -28,10 +28,10 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
-source-wordcount: '1617'
-ht-degree: 29%
+source-wordcount: '1572'
+ht-degree: 30%
 ---
 # 客户属性
 
@@ -49,8 +49,8 @@ ht-degree: 29%
 
 在处理客户属性和[!DNL Target]时请考虑以下信息：
 
-* 在使用[!DNL People]服务中的[!UICONTROL 客户属性]功能之前，您必须满足一些先决条件要求。 有关详细信息，请参阅&#x200B;*Experience Cloud界面和管理*&#x200B;指南的[客户属性](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/attributes.html?lang=zh-Hans#section_BD38693AFBF34926BA28E964963B4EA0)中的“上传客户属性的先决条件”。
-* 请注意，如&#x200B;*Experience Cloud界面和管理*&#x200B;指南中的[客户属性数据文件和源](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=cn)中所述，有关文件上传的限制。 作为最佳实践：
+* 在使用[!DNL People]服务中的&#x200B;**[!UICONTROL 客户属性]**&#x200B;功能之前，您必须满足一些先决条件要求。 有关详细信息，请参阅[客户属性](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/attributes.html?lang=zh-Hans#section_BD38693AFBF34926BA28E964963B4EA0)。
+* 了解文件上传的限制，如[客户属性数据文件和源](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=cn)中所述。 作为最佳实践：
 
   * 上载单个大型文件（在指定的[限制内](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=cn)）。 单个大文件优先于多个较小文件。
   * 如果必须将上载拆分为多个文件，请确保在提交新文件之前已完全处理这些文件。 在提交批次中的下一个文件之前，请确保批次中的每个文件均已完全处理。
@@ -79,7 +79,7 @@ ht-degree: 29%
 
 ![crm工作流](/help/main/c-target/c-visitor-profile/assets/crm_workflow.png)
 
-有关完成以下每项任务的详细说明，请参阅&#x200B;*Experience Cloud界面和管理*&#x200B;指南中的[创建客户属性来源并上传数据文件](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/t-crs-usecase.html?lang=zh-Hans)。
+有关完成以下每项任务的详细说明，请参阅[创建客户属性来源并上传数据文件](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/t-crs-usecase.html?lang=zh-Hans)。
 
 1. 创建数据文件。
 
@@ -138,7 +138,7 @@ ht-degree: 29%
 
 ### 创建定位受众
 
-在[!DNL Target]中，您可以在创建受众时从[!UICONTROL 访客配置文件]区域选择一个客户属性。 列表中的所有客户属性都有前缀 &lt; data_source_name >。 可根据需要，将这些属性与其他数据属性结合使用以构建受众。
+在[!DNL Target]中，您可以在创建受众时从&#x200B;**[!UICONTROL 访客配置文件]**&#x200B;区域选择一个客户属性。 列表中的所有客户属性都有前缀 &lt; data_source_name >。 可根据需要，将这些属性与其他数据属性结合使用以构建受众。
 
 ![Target 受众](/help/main/c-target/c-visitor-profile/assets/TargetAudience.png)
 
@@ -162,11 +162,11 @@ ht-degree: 29%
 
 ### 使用Experience Cloud ID服务
 
-如果您使用的是Experience Cloud ID服务，则必须设置客户ID和身份验证状态，以便在定位中使用客户属性。 有关详细信息，请参阅&#x200B;*Experience Cloud ID服务*&#x200B;指南中的[客户ID和身份验证状态](https://experienceleague.adobe.com/docs/id-service/using/reference/authenticated-state.html?lang=zh-Hans)。
+如果您使用的是Experience Cloud ID服务，则必须设置客户ID和身份验证状态，以便在定位中使用客户属性。 有关详细信息，请参阅[客户ID和身份验证状态](https://experienceleague.adobe.com/docs/id-service/using/reference/authenticated-state.html?lang=zh-Hans)。
 
 有关在[!DNL Target]中使用客户属性的更多信息，请参阅以下资源：
 
-* 在&#x200B;*Experience Cloud界面和管理*&#x200B;指南中[创建和上传客户属性数据](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-crs-usecase.html?lang=zh-Hans)
+* [创建并上传客户属性数据](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-crs-usecase.html?lang=zh-Hans)
 
 ## 客户经常遇到的问题 {#section_BE0F70E563F64294B17087DE2BC1E74C}
 

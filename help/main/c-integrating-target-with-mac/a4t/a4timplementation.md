@@ -29,10 +29,10 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1048'
-ht-degree: 4%
+source-wordcount: '1025'
+ht-degree: 5%
 ---
 # Analytics for [!DNL Target]实施 {#a4t-implementation}
 
@@ -71,11 +71,11 @@ ht-degree: 4%
 
 1. 实施Experience Cloud访客ID服务，该服务在[!DNL Adobe Experience Cloud]解决方案中标识用户。 实施或迁移到所需版本的Experience Cloud访客ID。
 
-   有关设置说明，请参阅&#x200B;*Experience Cloud访客ID服务*&#x200B;文档中的[为Target](https://experienceleague.adobe.com/docs/id-service/using/implementation/setup-target.html?lang=zh-Hans)实施Experience Cloud ID服务。
+   有关设置说明，请参阅[为Target实施Experience Cloud ID服务](https://experienceleague.adobe.com/docs/id-service/using/implementation/setup-target.html?lang=zh-Hans)。
 
 1. 更新 AppMeasurement for JavaScript 或 s_code。 实施或迁移到所需版本的appMeasurement.js。
 
-   有关新的实施，请参阅&#x200B;*JavaScript实施指南*&#x200B;中的[Analytics实施概述](https://experienceleague.adobe.com/docs/analytics/implementation/js/overview.html?lang=zh-Hans)。 有关迁移，请参阅同一指南中的[迁移到AppMeasurement for JavaScript](https://experienceleague.adobe.com/docs/analytics/implementation/js/migrate-from-hcode.html?lang=zh-Hans)。
+   有关新的实施，请参阅[JavaScript实施概述](https://experienceleague.adobe.com/docs/analytics/implementation/js/overview.html?lang=zh-Hans)。 对于迁移，请参阅[迁移到 AppMeasurement for JavaScript](https://experienceleague.adobe.com/docs/analytics/implementation/js/migrate-from-hcode.html?lang=zh-Hans)。
 
 1. 下载并更新at.js。 使用生产帐户实施或迁移到所需版本的at.js。 无需在代码中进行修改。
 
@@ -115,7 +115,7 @@ ht-degree: 4%
    }
    ```
 
-   然后，可以通过[数据插入API](https://helpx.adobe.com/cn/analytics/kb/data-insertion-api-post-method-adobe-analytics.html)将该有效负载转发到[!DNL Analytics]。 对于自动分配和自动定位活动，还必须转发sessionId。 有关详细信息，请参阅&#x200B;*Adobe Target SDK*&#x200B;指南中的[Analytics for Target (A4T)报表](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html?lang=zh-Hans){target=_blank}。
+   然后，可以通过[数据插入API](https://helpx.adobe.com/cn/analytics/kb/data-insertion-api-post-method-adobe-analytics.html)将该有效负载转发到[!DNL Analytics]。 对于自动分配和自动定位活动，还必须转发sessionId。 有关详细信息，请参阅[Analytics for Target (A4T)报表](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html?lang=zh-Hans){target=_blank}。
 
    +++
 

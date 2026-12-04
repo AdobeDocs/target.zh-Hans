@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1172'
+source-wordcount: '1167'
 ht-degree: 10%
 ---
 # 创建[!UICONTROL 自动分配]活动 {#create-auto-allocate-activity}
@@ -44,7 +44,7 @@ ht-degree: 10%
 
 >[!NOTE]
 >
->除了&#x200B;**[!UICONTROL 自动分配]** **[!UICONTROL A/B测试]**&#x200B;活动（本文中讨论）之外，[!DNL Target]还提供另外两种类型的&#x200B;**[!UICONTROL A/B测试]**&#x200B;活动： **[!UICONTROL 手动（默认）]**&#x200B;和&#x200B;**[!UICONTROL 自动定位]**。 查看&#x200B;*A/B测试概述*&#x200B;中的[A/B测试活动类型](/help/main/c-activities/t-test-ab/test-ab.md#types)。
+>除了&#x200B;**[!UICONTROL 自动分配]** **[!UICONTROL A/B测试]**&#x200B;活动（本文中讨论）之外，[!DNL Target]还提供另外两种类型的&#x200B;**[!UICONTROL A/B测试]**&#x200B;活动： **[!UICONTROL 手动（默认）]**&#x200B;和&#x200B;**[!UICONTROL 自动定位]**。 查看[A/B测试活动类型](/help/main/c-activities/t-test-ab/test-ab.md#types)。
 
 该活动遵循VEC中的三步引导式工作流：
 

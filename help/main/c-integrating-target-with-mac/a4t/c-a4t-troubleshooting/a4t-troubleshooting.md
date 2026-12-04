@@ -27,10 +27,10 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1016'
-ht-degree: 24%
+source-wordcount: '1011'
+ht-degree: 23%
 ---
 # 为 Analytics 与 [!DNL Target] Target 集成 (A4T) 排除故障 {#troubleshoot-a4t}
 
@@ -67,13 +67,13 @@ ht-degree: 24%
 
 **对于不特定于[!DNL Target]的量度应发生这种情况。**
 
-可以在报表中显示“[!UICONTROL 未指定]”事件行，具体取决于用于显示数据的指标。
+可以在报表中显示&#x200B;**[!UICONTROL 未指定]**&#x200B;事件行，具体取决于用于显示数据的指标。
 
-通常，在报表中选择了不特定于[!DNL Target]的常见量度（例如，**[!UICONTROL 页面查看次数]**、**[!UICONTROL 访问次数]**&#x200B;或&#x200B;**[!UICONTROL 独特访客]**）时，将显示此行。 在这种情况下，“[!UICONTROL 未指定]”行包括未与[!DNL Target]活动关联的所有页面查看次数、访问次数和独特访客。
+通常，在报表中选择了不特定于[!DNL Target]的常见量度（例如，**[!UICONTROL 页面查看次数]**、**[!UICONTROL 访问次数]**&#x200B;或&#x200B;**[!UICONTROL 独特访客]**）时，将显示此行。 在这种情况下，**[!UICONTROL 未指定]**&#x200B;行包括与[!DNL Target]活动无关联的所有页面查看次数、访问次数和独特访客。
 
-该行没有与[!DNL Target]关联的信息（例如，没有访客、访问次数或展示次数）。 有关更多信息，请参阅 *Analytics 技术说明*&#x200B;的[报表中的“未指定”、“无”、“其他”和“未知”](https://experienceleague.adobe.com/docs/analytics/technotes/unspecified.html?lang=zh-Hans)。
+该行没有与[!DNL Target]关联的信息（例如，没有访客、访问次数或展示次数）。 有关详细信息，请参阅报表[&#128279;](https://experienceleague.adobe.com/docs/analytics/technotes/unspecified.html?lang=zh-Hans)中的“未指定”、“无”、“其他”和“未知”。
 
-在报表中选择特定于[!DNL Target]的量度时，不显示“[!UICONTROL 未指定]”行。 完全避免报表中的行的唯一方法是在从该页面发送的每个请求上设置[!DNL Target]调用，这既不常见，也非必要。
+在报表中选择特定于[!DNL Target]的量度时，不显示&#x200B;**[!UICONTROL 未指定]**&#x200B;行。 完全避免报表中的行的唯一方法是在从该页面发送的每个请求上设置[!DNL Target]调用，这既不常见，也非必要。
 
 +++
 

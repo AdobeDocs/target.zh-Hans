@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1868'
 ht-degree: 12%
@@ -198,7 +198,7 @@ ht-degree: 12%
 | `at_preview_evaluate_as_true_audience_ids` | 字符串 | 留空 | 应始终（在定位和报告级别）在[!DNL Target]请求的范围内评估为“true”的区段ID的下划线分隔(“_”)列表。 |
 | `_AT_Debug` | 字符串 | 窗口或控制台 | 控制台日志记录或新窗口。 |
 | `adobe_mc_ref` |  |  | 可将默认页面的引荐 URL 传递到新页面。 如果使用了 `AppMeasurement.js` 版本 2.1（或更高版本），则 [!DNL Adobe Analytics] 会将此参数值用作新页面上的引荐 URL。 |
-| `adobe_mc_sdid` |  |  | 将[!DNL Supplemental Data Id] (SDID)和[!DNL Experience Cloud Org Id]从默认页面传递到新页面。 通过传递这些ID，Target  (A4T)的Analytics可以将默认页面上的[!DNL Target]请求与新页面上的[!DNL Analytics]请求“拼合”在一起。 |
+| `adobe_mc_sdid` |  |  | 将[!DNL Supplemental Data Id] (SDID)和[!DNL Experience Cloud Org Id]从默认页面传递到新页面。 通过传递这些ID，Target **(A4T)的** Analytics可以将默认页面上的[!DNL Target]请求与新页面上的[!DNL Analytics]请求“拼合”在一起。 |
 
 +++
 
@@ -214,12 +214,12 @@ ht-degree: 12%
 
 | 活动类型 | at.js 1.x | at.js 2.x | Platform Web SDK |
 | --- | --- | --- | --- |
-| [!UICONTROL A/B 测试] | 是 | 是 | 是 |
-| [!UICONTROL 自动分配] | 是 | 是 | 是 |
-| [!UICONTROL Auto-Target（自动定位）] | 是 | 是 | 是 |
-| [!UICONTROL Automated Personalization] (AP) | 是 | 是 | 是 |
-| [!UICONTROL 体验定位] (XT) | 是 | 是 | 是 |
-| [!UICONTROL 多变量测试] (MVT) | 是 | 是 | 是 |
-| [!UICONTROL 推荐] | 是 | 是 | 是 |
+| **[!UICONTROL A/B 测试]** | 是 | 是 | 是 |
+| **[!UICONTROL 自动分配]** | 是 | 是 | 是 |
+| **[!UICONTROL Auto-Target（自动定位）]** | 是 | 是 | 是 |
+| **[!UICONTROL Automated Personalization]** (AP) | 是 | 是 | 是 |
+| **[!UICONTROL 体验定位]** (XT) | 是 | 是 | 是 |
+| **[!UICONTROL 多变量测试]** (MVT) | 是 | 是 | 是 |
+| **[!UICONTROL 推荐]** | 是 | 是 | 是 |
 
 {{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-activity-qa-activity-qa.md}}

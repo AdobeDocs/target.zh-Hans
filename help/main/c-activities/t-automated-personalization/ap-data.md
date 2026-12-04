@@ -34,10 +34,10 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '2038'
-ht-degree: 48%
+source-wordcount: '2034'
+ht-degree: 49%
 ---
 # [!DNL Target]机器学习算法使用的数据 {#ap-data}
 
@@ -81,7 +81,7 @@ ht-degree: 48%
 
 可以从[!DNL Target]机器学习算法中阻止功能，防止在任何&#x200B;**[!UICONTROL Automated Personalization]**&#x200B;或&#x200B;**[!UICONTROL 自动定位]**&#x200B;模型或活动中使用这些功能。
 
-有关详细信息，请参阅&#x200B;*[!DNL Adobe Target]开发人员指南*&#x200B;中的[模型API()概述](https://experienceleague.adobe.com/docs/target-dev/developer/api/models-api/models-api.html?lang=zh-Hans){target=_blank}。
+有关详细信息，请参阅[模型API()概述](https://experienceleague.adobe.com/docs/target-dev/developer/api/models-api/models-api.html?lang=zh-Hans){target=_blank}。
 
 ## 设备和移动设备数据 {#device-mobile}
 

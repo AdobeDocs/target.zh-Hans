@@ -33,7 +33,7 @@ topic_v2:
     internal-label: Privacy
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 9c7c554226cd4d49bf99af12f26cc89abde7d3aa
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1141'
 ht-degree: 40%
@@ -68,13 +68,13 @@ ht-degree: 40%
 
 | 实施 | 解决方案 | 用例已启用 |
 | --- | --- | --- |
-| [!UICONTROL at.js] | [!DNL Adobe Audience Manager] (AAM) 和[!DNL Target] | 下一个会话个性化 |
-| [!UICONTROL at.js] | [!DNL RTCDP]（Premium 或 Ultimate）和[!DNL Target] | 下一个会话个性化 |
-| [!UICONTROL at.js] | [!DNL RTCDP]（任何 SKU），[!DNL AAM]，和[!DNL Target] | 下一个会话个性化 |
+| **[!UICONTROL at.js]** | [!DNL Adobe Audience Manager] (AAM) 和[!DNL Target] | 下一个会话个性化 |
+| **[!UICONTROL at.js]** | [!DNL RTCDP]（Premium 或 Ultimate）和[!DNL Target] | 下一个会话个性化 |
+| **[!UICONTROL at.js]** | [!DNL RTCDP]（任何 SKU），[!DNL AAM]，和[!DNL Target] | 下一个会话个性化 |
 | [!DNL Adobe Experience Platform Web SDK] 或 [!DNL Experience Platform Server-Side API] | [!DNL RTCDP]（任何 SKU）和 [!DNL Target] | <ul><li>下一个会话个性化</li><li>通过 Edge 实现同一页面个性化</li><li>共享片段时强制执行治理</li></ul> |
 | [!DNL Adobe Experience Platform Web SDK] 或 [!DNL Experience Platform Server-Side API] | [!DNL RTCDP]（任何 SKU），[!DNL AAM]，和[!DNL Target] | <ul><li>下一个会话个性化<ul><li>[!DNL AAM] 区段</li><li>通过 [!DNL AAM] 的第三方片段</li></ul></li><li>通过 Edge 实现同一页面个性化<ul><li>[!DNL RTCDP] 区段</li><li>共享片段时强制执行治理</li></ul></li></ul> |
-| [!UICONTROL at.js]和[!DNL Platform Web SDK]的组合 | [!DNL RTCDP]（任何 SKU）和 [!DNL Target] | <ul><li>下一个会话个性化<ul><li>对于使用[!UICONTROL at.js]的所有页面</li></ul></li><li>同一页面个性化<ul><li>对于带有 [!DNL Platform Web SDK] 的所有页面</li></ul></li></ul> |
-| [!UICONTROL at.js]和[!DNL Platform Web SDK]的组合 | [!DNL RTCDP]（任何 SKU），[!DNL AAM]，和[!DNL Target] | <ul><li>下一个会话个性化<ul><li>对于使用[!UICONTROL at.js]的所有页面</li><li>[!DNL AAM] 区段</li><li>通过 [!DNL AAM] 的第三方片段</li></ul></li></ul> |
+| **[!UICONTROL at.js]**&#x200B;和[!DNL Platform Web SDK]的组合 | [!DNL RTCDP]（任何 SKU）和 [!DNL Target] | <ul><li>下一个会话个性化<ul><li>对于使用&#x200B;**[!UICONTROL at.js]**&#x200B;的所有页面</li></ul></li><li>同一页面个性化<ul><li>对于带有 [!DNL Platform Web SDK] 的所有页面</li></ul></li></ul> |
+| **[!UICONTROL at.js]**&#x200B;和[!DNL Platform Web SDK]的组合 | [!DNL RTCDP]（任何 SKU），[!DNL AAM]，和[!DNL Target] | <ul><li>下一个会话个性化<ul><li>对于使用&#x200B;**[!UICONTROL at.js]**&#x200B;的所有页面</li><li>[!DNL AAM] 区段</li><li>通过 [!DNL AAM] 的第三方片段</li></ul></li></ul> |
 
 ## 片段评估时间 {#segment-evaluation-time}
 
@@ -83,7 +83,7 @@ ht-degree: 40%
 | 场景 | Edge 片段（毫秒评估） | 流式处理片段（分钟评估） | 批次片段评估 |
 | --- | --- | --- | --- |
 | 来自 [!DNL Adobe Experience Platform] SDK 的事件/数据 | 是 | 是 | 不适用 |
-| 来自[!UICONTROL at.js]的事件 | 否 | 是 | 不适用 |
+| 来自&#x200B;**[!UICONTROL at.js]**&#x200B;的事件 | 否 | 是 | 不适用 |
 | 来自 [!DNL Target Mobile] SDK 的事件 | 否 | 是 | 不适用 |
 | 批次上传事件 | 否 | 否 | 是 |
 | 来自离线数据的事件（流） | 否 | 是 | 是 |

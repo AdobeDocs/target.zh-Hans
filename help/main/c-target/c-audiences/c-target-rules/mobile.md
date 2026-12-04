@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '829'
 ht-degree: 31%
@@ -32,7 +32,7 @@ ht-degree: 31%
 
 在[!DNL Adobe Target]中创建受众以根据移动设备、设备类型、设备供应商、屏幕维度等参数定位移动设备。
 
-例如，您可能希望向使用手机访问您页面的用户显示与使用计算机访问您页面时显示的内容不同的内容。 在这种情况下，您可以选择[!UICONTROL 移动设备]受众，然后选择&#x200B;**[!UICONTROL 是移动电话]**&#x200B;选项。 然后，您可以添加任何对您而言重要的特定详细信息，例如手机类型、屏幕大小（以像素为单位）等等。
+例如，您可能希望向使用手机访问您页面的用户显示与使用计算机访问您页面时显示的内容不同的内容。 在这种情况下，您可以选择&#x200B;**[!UICONTROL 移动设备]**&#x200B;受众，然后选择&#x200B;**[!UICONTROL 是移动电话]**&#x200B;选项。 然后，您可以添加任何对您而言重要的特定详细信息，例如手机类型、屏幕大小（以像素为单位）等等。
 
 移动设备定位是由 [DeviceAtlas](https://deviceatlas.com/device-data/user-agent-tester) 提供的，属于 DotMobi 的一个服务。 DeviceAtlas 是一种综合的移动设备数据库，它基于从众多来源收集的数据构建，其中包括制造商和网络运营商。 然后，系统对这些数据进行确认、交叉引用和验证，以构建准确的大型移动设备数据库。
 
@@ -88,7 +88,7 @@ ht-degree: 31%
 
 ### 定位运行iOS 12.2或更高版本的设备
 
-由于iOS 12.2中引入的新更改，使用由[!UICONTROL 设备营销名称]和[!UICONTROL 设备模型]定义的规则创建受众以指定iPhone模型的工作受到影响。 [!DNL Target]无法再定位安装了iOS 12.2（或更高版本）的iPhone的用户。 但是，如果这些用户没有iOS 12.2（或更高版本），则iPhone模型定位将继续正常工作。
+由于iOS 12.2中引入的新更改，使用由&#x200B;**[!UICONTROL 设备营销名称]**&#x200B;和&#x200B;**[!UICONTROL 设备模型]**&#x200B;定义的规则创建受众以指定iPhone模型的工作受到影响。 [!DNL Target]无法再定位安装了iOS 12.2（或更高版本）的iPhone的用户。 但是，如果这些用户没有iOS 12.2（或更高版本），则iPhone模型定位将继续正常工作。
 
 iOS 12.2（或更高版本）更新不会影响以下模型的识别，因为这些模型不支持升级到iOS 12.2：iPhone、iPhone 3G、iPhone 3GS、iPhone 4、iPhone 4s、iPhone 5、iPhone 5c、iPad、iPad 2、iPad / Retina显示屏、iPad Retina（第4代）、iPod Touch 4和iPod Touch 5。
 

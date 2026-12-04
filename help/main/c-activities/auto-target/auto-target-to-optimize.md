@@ -38,7 +38,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '2072'
 ht-degree: 12%
@@ -148,7 +148,7 @@ ht-degree: 12%
 
 当您想要定义整个体验、使用全套&#x200B;**[!UICONTROL 可视化体验编辑器]** (VEC)功能或者对您的页面进行结构性更改时，请考虑&#x200B;**[!UICONTROL 自动定位]**，而不是&#x200B;**[!UICONTROL Automated Personalization]**。
 
-| | [!UICONTROL Auto-Target（自动定位）] | [!UICONTROL 自动个性化] |
+| | **[!UICONTROL Auto-Target（自动定位）]** | **[!UICONTROL 自动个性化]** |
 |---|---|---|
 | **体验定义** | 您可以定义包含多项更改的整个体验。 | 单个选件会自动组合在一起以形成体验。 |
 | **[!UICONTROL 可视化体验编辑器]功能** | **[!UICONTROL 自动定位]**&#x200B;嵌入到A/B活动工作流中，因此可以从更成熟且功能齐全的VEC中获益。 您还可以使用[QA链接](/help/main/c-activities/c-activity-qa/activity-qa.md)。 | 不支持自定义代码编辑器、多个体验受众和其他功能。 |

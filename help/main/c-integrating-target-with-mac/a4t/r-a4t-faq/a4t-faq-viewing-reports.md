@@ -25,16 +25,16 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
-source-wordcount: '2641'
+source-wordcount: '2627'
 ht-degree: 14%
 ---
 # 查看报表 - A4T 常见问题解答 {#a4t-faq-viewing-reports}
 
 >[!BEGINSHADEBOX]
 
-**在此页面上：**&#x200B;了解有关在使用[!DNL Analytics]作为[!DNL Target] (A4T)的报表源（包括[!DNL Analysis Workspace]、计数和归因、持久性和[!UICONTROL 自动定位]活动）时查看报表的常见问题解答。
+**在此页面上：**&#x200B;了解有关在使用[!DNL Analytics]作为[!DNL Target] (A4T)的报表源（包括[!DNL Analysis Workspace]、计数和归因、持久性和&#x200B;**[!UICONTROL 自动定位]**&#x200B;活动）时查看报表的常见问题解答。
 
 >[!ENDSHADEBOX]
 
@@ -46,7 +46,7 @@ ht-degree: 14%
 
 [!DNL Analysis Workspace]可用于分析[!DNL Target]活动和体验。 [Analytics for Target面板](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/a4t-panel.html?lang=zh-Hans)最多可显示三个成功量度的提升和置信度。 表格和可视化图表可用于进一步分析数据。
 
-有关详细信息和示例，请打开由[!UICONTROL Adobe Experience League]提供的[Analytics &amp; Target： Analysis最佳实践教程](https://express.adobe.com/page/Lo3Spm4oBOvwF/)。
+有关详细信息和示例，请打开由&#x200B;**[!UICONTROL Adobe Experience League]**&#x200B;提供的[Analytics &amp; Target： Analysis最佳实践教程](https://express.adobe.com/page/Lo3Spm4oBOvwF/)。
 
 +++
 
@@ -105,7 +105,7 @@ ht-degree: 14%
 * 当用户符合活动条件并从[!DNL Target]返回内容时，将触发上述量度。 这并不一定意味着用户查看了该产品建议。 如果活动体验未显示且用户未向下滚动页面，则表示该选件由[!DNL Target]提供，但用户未查看。
 * **[!UICONTROL 活动展示次数]**（由[!DNL Target]测量）与&#x200B;**[!UICONTROL 实例]**（由[!DNL Analytics]测量）相等，除非同一活动的同一页面上有多个mbox调用。 这会导致“活动展示次数”被计入多次，而“实例”只被计入一次。
 
-有关详细信息，请参阅&#x200B;*Analysis Workspace教程*&#x200B;中的[如何在Adobe Target中为自动定位活动设置A4T报告](https://experienceleague.adobe.com/docs/target-learn/tutorials/integrations/set-up-a4t-reports-in-analysis-workspace-for-auto-target-activities.html?lang=zh-Hans)。
+有关详细信息，请参阅[如何在Analysis Workspace中为自动定位活动设置A4T报表](https://experienceleague.adobe.com/docs/target-learn/tutorials/integrations/set-up-a4t-reports-in-analysis-workspace-for-auto-target-activities.html?lang=zh-Hans)。
 
 +++
 
@@ -113,7 +113,7 @@ ht-degree: 14%
 
 [!DNL Reports & Analytics]将同接触归因模型应用于“活动展示次数”和“活动转化次数”，而[!DNL Analysis Workspace]显示原始量度，由于[!DNL Target]维度的持久性，这些量度可能会虚增。
 
-要计算[!DNL Analysis Workspace]中准确的&#x200B;**[!UICONTROL 活动展示次数]**&#x200B;和&#x200B;**[!UICONTROL 活动转化次数]**&#x200B;量度，请确保这两个量度都应用了&#x200B;**[!UICONTROL 同一接触]**&#x200B;归因模型。 可以通过单击列设置齿轮，启用&#x200B;**[!UICONTROL 非默认归因模型]**，然后选择&#x200B;**[!UICONTROL 同一联系]**&#x200B;来应用模型。 有关归因的详细信息，请参阅&#x200B;*Attribution IQ工具指南*&#x200B;中的[Analytics概述](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/attribution.html?lang=zh-Hans)。
+要计算[!DNL Analysis Workspace]中准确的&#x200B;**[!UICONTROL 活动展示次数]**&#x200B;和&#x200B;**[!UICONTROL 活动转化次数]**&#x200B;量度，请确保这两个量度都应用了&#x200B;**[!UICONTROL 同一接触]**&#x200B;归因模型。 可以通过单击列设置齿轮，启用&#x200B;**[!UICONTROL 非默认归因模型]**，然后选择&#x200B;**[!UICONTROL 同一联系]**&#x200B;来应用模型。 有关归因的详细信息，请参阅[Attribution IQ概述](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/attribution.html?lang=zh-Hans)。
 
 +++
 
@@ -200,7 +200,7 @@ ht-degree: 14%
 
 这两种体验在转换之前均被看到，因此它们都会获得订单的“点数”。 但是，系统中只发生了一个订单，总数反映了这一点。 对于[!DNL Target]报表，不会将[!DNL Target]活动与另一个活动进行比较，以查看哪个活动更成功，因此用户看到的所有活动获得点数并不重要。 比较单个活动中两个项目的结果。 用户不可能在同一活动中看到不同的体验，因此订单信用交叉污染并不重要。
 
-有关详细信息，请参阅&#x200B;*Analytics管理员指南*&#x200B;中的[转化变量(eVar)](https://experienceleague.adobe.com/docs/analytics/admin/admin-tools/conversion-variables/conversion-var-admin.html?lang=zh-Hans)。
+有关详细信息，请参阅[转化变量(eVar)](https://experienceleague.adobe.com/docs/analytics/admin/admin-tools/conversion-variables/conversion-var-admin.html?lang=zh-Hans)。
 
 +++
 
@@ -244,7 +244,7 @@ A4T活动停用后的报表中的展示次数来源可以是QA模式流量。 [!
 
 * 通常，作为最佳实践，报告窗口应从活动的开始日期开始。
 * 如果转换发生在报表窗口之外，则该转换在[!DNL Analytics]中不可见。
-* 当处于[!UICONTROL 自动定位]活动的“目标”流量部分时，访客可能会在不同会话间看到不同的体验。 例如，访客的配置文件或上下文可能已更改，而[!DNL Target]的机器学习算法决定访客更可能在新体验上转化。 随着访客从体验移至体验，所看到的每个体验的访问计数都会增加。 这不同于常规A/B测试活动，在常规测试活动中，体验会在访问期间对访客产生粘性。
+* 当处于&#x200B;**[!UICONTROL 自动定位]**&#x200B;活动的“目标”流量部分时，访客可能会在不同会话间看到不同的体验。 例如，访客的配置文件或上下文可能已更改，而[!DNL Target]的机器学习算法决定访客更可能在新体验上转化。 随着访客从体验移至体验，所看到的每个体验的访问计数都会增加。 这不同于常规A/B测试活动，在常规测试活动中，体验会在访问期间对访客产生粘性。
 * 如果访客在多次访问中看到多个体验，则任何转化始终会归因于访客看到的最后一次体验。 如前所述，访客看到的每个体验的访问计数都会递增。 在[!DNL Adobe Analytics]报表的&#x200B;**[!UICONTROL 目标]**&#x200B;维度下查看体验时，这可能会人为降低每个体验的转化率。
 
 +++

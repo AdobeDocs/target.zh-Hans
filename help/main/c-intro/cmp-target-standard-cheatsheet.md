@@ -1,7 +1,7 @@
 ---
 keywords: Target Standard;faq;常见问题解答;速查表;备忘单
-description: 浏览关于使用[!DNL Target]中各项功能的常见问题解答列表，以及信息和链接以了解更多信息。
-title: 可在何处找到优化和个性化问题的答案？
+description: 浏览有关使用Adobe [!DNL Target]中各项功能的常见问题解答，并提供指向更多信息的链接。
+title: Target 优化和个性化常见问题解答
 feature: Overview
 role: User
 level: Beginner, Intermediate
@@ -47,380 +47,305 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
-source-wordcount: '2918'
-ht-degree: 48%
+source-wordcount: '2434'
+ht-degree: 23%
 ---
-# Target 优化和个性化常见问题解答
+# Target 优化和个性化常见问题解答 {#target-faq}
 
-浏览有关使用[!DNL Adobe Target]功能的常见问题解答。 了解如何优化实验、个性化体验以及通过直接链接访问有用的资源以获得更深入的见解。
+>[!BEGINSHADEBOX]
 
-## 一般信息 {#section_CE5713B5AAC341C9A75586C107797FA3}
+**在此页面上：**&#x200B;查找有关[!DNL Adobe Target]功能的常见问题解答，以及指向更多信息的链接。
 
-**在哪里可以找到有关更新的[!DNL Target] UI和[!UICONTROL 可视化体验编辑器] (VEC)的信息？**
+>[!ENDSHADEBOX]
 
-+++查看详细信息
+此常见问题解答回答了有关在[!DNL Adobe Target]中优化实验、个性化体验和查找有用资源的常见问题。 每个答案都链接到提供更深入见解的主题。
 
-该用户界面按符合逻辑并且便于用户使用的形式进行排列，以帮助您充分利用 [!DNL Target]。 以下简要概述可帮助您熟悉[!DNL Target]和VEC，并提供更深入的信息和分步说明的链接。
+## 一般信息 {#general}
 
-有关详细信息，请参阅[了解 [!DNL Target] UI](/help/main/c-intro/understand-the-target-ui.md)。
++++ 可在何处找到有关更新的[!DNL Target] UI和可视化体验编辑器(VEC)的信息？
+
+用户界面按逻辑和用户友好的格式排列，以帮助充分利用[!DNL Target]。 以下简要概述介绍了[!DNL Target]和VEC，并提供了更深入的信息和分步说明的链接。
+
+有关详细信息，请参阅[了解 [!DNL Target] 用户界面](/help/main/c-intro/understand-the-target-ui.md)。
 
 +++
 
-**如何查看其他客户利用[!DNL Target]获得更好的结果？**
++++ 如何查看其他客户利用[!DNL Target]获得更好的结果？
 
-+++查看详细信息
 探索真实的[客户成功案例](https://www.adobe.com/in/marketing-cloud/target/resources.html#x)，了解组织如何使用[!DNL Target]来推动优化、个性化体验并实现可衡量的业务成果。
 
 +++
 
-**我可以在何处了解最新的[!DNL Target]功能？**
++++ 我可以在何处了解最新的[!DNL Target]功能？
 
-+++查看详细信息
-保持[!DNL Target]版本的最新状态。
+以下发行说明涵盖[!DNL Target]版本：
 
-* **最新版本**：查看[[!DNL Target] 发行说明（当前版本）](/help/main/r-release-notes/release-notes.md)，了解有关新增功能、增强功能和错误修复的详细信息。
-* **即将发布的版本**：访问[[!DNL Target] 发行说明（预发行版本）](/help/main/r-release-notes/target-release-notes.md)以预览即将发布的版本。
-* **先前版本**：浏览[先前版本](/help/main/r-release-notes/release-notes-for-previous-releases.md)的发行说明，了解历史更新和变更。
-
-+++
-
-**[!DNL Adobe]是否有社区/论坛，以便我可以找到关于[!DNL Target]的答案和更多信息？**
-
-+++查看详细信息
-在[Target社区论坛](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community?profile.language=zh-Hans){target=_blank}中与其他[!DNL Target]从业人员联系。 与使用[!DNL Target]推动个性化和实验的其他人分享您的专业知识、提出问题并开展协作。 一个欣欣向荣的社区有赖于积极的参与。 您的见解和经验可以帮助他人成功。 快速入门，贡献内容，找到您需要的答案。
+* **最新版本：** [[!DNL Target] 发行说明（当前版本）](/help/main/r-release-notes/release-notes.md)介绍了新增功能、增强功能和错误修复。
+* **即将发布的版本：** [[!DNL Target] 发行说明（预发行版本）](/help/main/r-release-notes/target-release-notes.md)预览即将发布的版本。
+* **早期版本：** [早期版本的发行说明](/help/main/r-release-notes/release-notes-for-previous-releases.md)列出了历史更新和更改。
 
 +++
 
-**[!DNL Target]支持哪些浏览器？**
++++ [!DNL Adobe]是否有社区/论坛，以便我可以找到关于[!DNL Target]的答案和更多信息？
 
-+++查看详细信息
-有关更多详情，请阅读我们的[支持的浏览器](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html?lang=zh-Hans){target=_blank}矩阵图。 请注意，支持的界面有两方面：[!DNL Target Standard/Premium]以及桌面/设备上的最终用户浏览器支持。
-
-[!DNL Target]接口支持[!DNL Safari]。 您可以在[!DNL Safari]中创建基于表单的活动，并使用所有功能，但[!DNL Safari]不支持的[!UICONTROL 可视化体验编辑器] (VEC)和[!UICONTROL 增强型体验编辑器] (EEC)除外。 要在VEC或EEC中编辑体验，请使用[!DNL Google Chrome]。
+[Target社区论坛](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community?profile.language=zh-Hans){target=_blank}连接[!DNL Target]名从业者。 成员共享专业知识、提出问题并与使用[!DNL Target]推动个性化和实验的其他人协作。 一个欣欣向荣的社区有赖于积极的参与，因此贡献见解和经验有助于其他人取得成功。
 
 +++
 
-## 活动 {#section_CB95B3BF9934445DB98E8A7E22FC2CF6}
++++ [!DNL Target]支持哪些浏览器？
 
-**我是否可以执行一种严格且具有统计意义的活动，在使用控制体验的同时找到入选和落选的体验？**
+[支持的浏览器](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html?lang=zh-Hans){target=_blank}矩阵包含更多详细信息。 支持包括两个方面：[!DNL Target Standard]和[!DNL Target Premium]界面，以及桌面和设备上的最终用户浏览器支持。
 
-+++查看详细信息
+[!DNL Target]接口支持[!DNL Safari]。 可以在[!DNL Safari]中创建基于表单的活动，它具有&#x200B;**[!UICONTROL 可视化体验编辑器]** (VEC)和&#x200B;**[!UICONTROL 增强型体验编辑器]** (EEC)之外的所有功能，但[!DNL Safari]不支持这些功能。 要在VEC或EEC中编辑体验，请使用[!DNL Google Chrome]。
+
++++
+
+## 活动 {#activities}
+
++++ 我是否可以执行一种严格且具有统计意义的活动，在使用控制体验的同时找到入选和落选的体验？
+
 使用 [A/B 测试](/help/main/c-activities/t-test-ab/test-ab.md#test-ab)（“手动定位”选项）以及[样本量计算器](/help/main/c-activities/t-test-ab/sample-size-determination.md#section_6B8725BD704C4AFE939EF2A6B6E834E6)以获得最佳结果。
 
 +++
 
-**我如何知道应在何时停止活动？**
++++ 我如何知道应在何时停止活动？
 
-+++查看详细信息
-过早停止活动可能会导致错误的结论。 了解[常见隐患以及如何避免它们](/help/main/c-activities/t-test-ab/common-ab-testing-pitfalls.md#section_DF01A97275E44CA5859D825E0DE2F49F)。 另请参阅 [A/B 测试应该持续多长时间](/help/main/c-activities/t-test-ab/sample-size-determination.md)？
+过早停止活动可能会导致错误的结论。 有关详细信息，请参阅[常见隐患以及如何避免它们](/help/main/c-activities/t-test-ab/common-ab-testing-pitfalls.md#section_DF01A97275E44CA5859D825E0DE2F49F)和[A/B测试应该持续多长时间？](/help/main/c-activities/t-test-ab/sample-size-determination.md)
 
 +++
 
-**如果时间较短，我如何执行活动，以及我是否可以优化目标以进行测试？**
++++ 如果时间较短，我如何执行活动？在测试时如何优化我的目标？
 
-+++查看详细信息
 查看[个报告以确定入选体验](/help/main/c-activities/automated-traffic-allocation/determine-winner.md#interpret-auto-allocate-reports)。
 
 +++
 
-**我是否可以执行一个活动，在该活动中采用一定程度的个性化作为该活动的一部分？**
++++ 我是否可以执行一个活动，在该活动中采用一定程度的个性化作为该活动的一部分？
 
-+++查看详细信息
-查看[自动定位](/help/main/c-activities/auto-target/auto-target-to-optimize.md)活动类型。
-
-+++
-
-**我如何知道哪类活动最适合我的需求？**
-
-+++查看详细信息
-请阅读[Target活动指南](/help/main/c-activities/target-activities-guide.md)以了解哪些场景中由[!DNL Target]提供的每个选项都有意义。
-
-请务必考虑使用[推荐活动](/help/main/c-recommendations/recommendations.md)。
+[自动定位](/help/main/c-activities/auto-target/auto-target-to-optimize.md)活动类型提供此级别的个性化。
 
 +++
 
-**我如何才能发现页面上的哪些元素组合对页面的成功有帮助？每个元素可以提供多大的帮助？**
++++ 我如何知道哪类活动最适合我的需求？
 
-+++查看详细信息
-在元素归因分析中试试我们的[全因子多变量 (MVT) 活动](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md#get-started-mvt)，看看它是否符合您的需求。
-
-请注意，流量需求会随着 MVT 活动而增加。
+[Target活动指南](/help/main/c-activities/target-activities-guide.md)介绍了[!DNL Target]提供的每个选项都有意义的情况。 另外还考虑[推荐活动](/help/main/c-recommendations/recommendations.md)。
 
 +++
 
-**我是否可以在页面结构不同的情况下跨多个页面运行活动？ 我是否可以在其他位置应用选件（例如，结帐funnel）？**
++++ 我如何才能发现页面上的哪些元素组合对页面的成功有帮助？每个元素可以提供多大的帮助？
 
-+++查看详细信息
-尝试使用[多页面活动功能](/help/main/c-experiences/c-visual-experience-composer/multipage-activity.md#multipage-activity)，该功能允许您在体验中使用多个页面。
-
-+++
-
-**我如何确保一旦实现目标（主要或次要）后，用户不会再次进入该活动，而是会看到不同的活动？**
-
-+++查看详细信息
-通过使用每个目标都提供的[高级设置](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_E2FE441AFB324E498793ABB025ED9974)选项可轻松实现此目的。 您可以决定用户实现目标后的情况，以及您希望如何增加计数。
-
-而在这种情况下，您可以选择“递增计数、释放用户并阻止再次进入”以及“默认/其他活动内容”以实现该目标。 您也可以了解一下其他选项。
+[全因子多变量(MVT)活动](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md#get-started-mvt)通过元素贡献分析显示哪些元素组合对成功有贡献。 请注意，流量需求会随着 MVT 活动而增加。
 
 +++
 
-**我在我的活动中创建了多个目标。 我是否可以创建一系列目标作为漏斗以用于报表和分析？ 例如，我想在用户实现目标A时考虑目标B，以便我可以跟踪特定funnel的数字。**
++++ 我是否可以在页面结构不同的情况下跨多个页面运行活动？ 我是否可以在不同位置应用选件（例如签出漏斗）？
 
-+++查看详细信息
-[!DNL Target]可通过我们的[!UICONTROL 量度依赖关系]功能稳健地实现这一目标。 只需[添加其他成功量度的依赖关系](/help/main/c-activities/r-success-metrics/success-metrics.md#section_7CE95A2FA8F5438E936C365A6D43BC5B)即可。 您可以选择“已实现”和“未实现”等选项，同时还可以通过多种方式组合量度以创建所需的任意组合。
-
-+++
-
-**我要如何设立一个活动来实现我的目标？**
-
-+++查看详细信息
-实现[目标](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md)的步骤如下。
-
-首先应了解您想要在哪个方面进行优化。 是[!UICONTROL 收入]、[!UICONTROL 转化]还是[!UICONTROL 参与]？ 您可以在目标区域中找到这些选项。 对于每个选项，您可以进一步定义当用户在您的网站上执行何种操作时，即表示您的目标已实现。
-
-三步引导式工作流步骤3中的[!UICONTROL 主要目标]设置可实现此目的。 您还可以添加其他目标，这有助于您获得更好的报表。
+[多页面活动功能](/help/main/c-experiences/c-visual-experience-composer/multipage-activity.md#multipage-activity)允许在体验中使用多个页面。
 
 +++
 
-**我是否可以安排在固定时间开始和结束活动？**
++++ 我如何确保一旦实现目标（主要或次要）后，用户不会再次进入该活动，而是会看到不同的活动？
 
-+++查看详细信息
+可用于每个目标的[高级设置](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_E2FE441AFB324E498793ABB025ED9974)选项使这一点成为可能。 这些选项决定用户达到目标后会出现什么情况，以及计数如何递增。
+
+对于这种情况，请选择“递增计数、释放用户并阻止再次进入”以及“默认/其他活动内容”。 其他选项也值得检查。
+
++++
+
++++ 我能否创建一系列目标作为funnel以用于报表和分析？ 例如，目标B是否只会在用户实现目标A时计数？
+
+**[!UICONTROL 量度依赖关系]**&#x200B;功能提供此功能。 若要进行设置，[添加对其他成功量度的依赖项](/help/main/c-activities/r-success-metrics/success-metrics.md#section_7CE95A2FA8F5438E936C365A6D43BC5B)。 诸如“已实现”和“未实现”之类的选项可以通过多种方式组合以创建所需的任意组合。
+
++++
+
++++ 我要如何设立一个活动来实现我的目标？
+
+[目标](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md)定义如何设置活动以实现其目标。
+
+首先确定要优化的内容：**[!UICONTROL 收入]**、**[!UICONTROL 转化]**&#x200B;或&#x200B;**[!UICONTROL 参与]**。 您可以在目标区域中找到这些选项。 对于每个活动，定义用户在网站上采取的操作，以限定是否已实现目标。
+
+此操作可通过三步引导式工作流步骤3中的&#x200B;**[!UICONTROL 主要目标]**&#x200B;设置完成。 还可以添加其他目标，以改进报告。
+
++++
+
++++ 我是否可以安排在固定时间开始和结束活动？
+
 通过指定开始日期和结束日期，使用三步活动工作流的[!UICONTROL 目标和设置]&#x200B;[&#128279;](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_DCBDC354261F420EBD4B43EA34947BAC)步骤中的计划功能。
 
-请记住激活该活动。 只有实时活动才遵守指定的计划。 达到结束日期后，活动将进入[!UICONTROL 已结束]状态。
+请记住激活该活动，因为只有实时活动才遵守指定的计划。 达到结束日期后，活动将进入&#x200B;**[!UICONTROL 已结束]**&#x200B;状态。
 
 +++
 
-**我是否可以仅对[!UICONTROL 定位]步骤进行更改，而不是执行整个三步引导式工作流进行编辑？**
++++ 我是否可以仅在“定位”步骤中进行更改，而不是执行整个三步引导式工作流进行编辑？
 
-+++查看详细信息
-您可以轻松地执行此操作，方法是[从[!UICONTROL 活动概述]页面](/help/main/c-activities/edit-activity.md#section_176180DAD17E40CEA441903F39E0AA1C)直接进入您选择的所需步骤，然后使用[!UICONTROL 保存并关闭]选项退出该步骤。
-
-+++
-
-**我是否可以停留在特定步骤、不断修改活动（例如产品建议文本或自定义代码），然后在另一个选项卡中执行 QA？**
-
-+++查看详细信息
-这是可能的。 只需[使用可用的[!UICONTROL 保存]选项即可进行增量更改而不退出步骤](/help/main/c-activities/edit-activity.md#section_29EE2ECA6B88473A8F9AC5600FFBB174)。
+[直接从[!UICONTROL 活动概述]页面](/help/main/c-activities/edit-activity.md#section_176180DAD17E40CEA441903F39E0AA1C)进入所需的步骤，然后使用&#x200B;**[!UICONTROL 保存并关闭]**&#x200B;选项退出该步骤。
 
 +++
 
-**如何预览和 QA 我刚刚创建的活动？**
++++ 我是否可以停留在特定步骤、不断修改活动（例如选件文本或自定义代码），然后在另一个选项卡中执行 QA？
 
-+++查看详细信息
-使用我们的[强大的 QA 模式功能](/help/main/c-activities/c-activity-qa/activity-qa.md)来执行 QA。 您可以与您的 QA 团队分享链接，还可以对包括报表在内的端到端活动进行测试，以充分确保活动开始后，会按照预期和经过测试的方式运行。
-
-+++
-
-**如何使用[!DNL Target]的决策功能接收可用于单页应用程序(SPA)或服务器端集成的体验/选件？**
-
-+++查看详细信息
-使用包含 [JSON 产品建议](/help/main/c-experiences/c-manage-content/create-json-offer.md#create-json-offers)的[基于表单的活动](/help/main/c-experiences/form-experience-composer.md#form-experience-composer)的强大功能来实现您的目标。
+是. [使用[!UICONTROL 保存]选项进行增量更改而不退出步骤](/help/main/c-activities/edit-activity.md#section_29EE2ECA6B88473A8F9AC5600FFBB174)。
 
 +++
 
-**我可以设置一些活动的优先顺序吗？**
++++ 如何预览和 QA 我刚刚创建的活动？
 
-+++查看详细信息
-使用[!DNL Target]三步引导式工作流步骤3 （目标和设置页面）上提供的[!UICONTROL 优先级]设置来[定义活动的优先级](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_DCBDC354261F420EBD4B43EA34947BAC)。
+使用[QA模式功能](/help/main/c-activities/c-activity-qa/activity-qa.md)执行QA。 可以与QA团队共享链接，并且可以端到端地测试活动（包括报表），以确保该活动按预期方式运行并在上线后经过测试。
+
++++
+
++++ 如何使用[!DNL Target]的决策功能接收单页应用程序(SPA)或服务器端集成的体验或选件？
+
+使用带有[JSON选件](/help/main/c-experiences/c-manage-content/create-json-offer.md#create-json-offers)的[基于表单的活动](/help/main/c-experiences/form-experience-composer.md#form-experience-composer)。
+
++++
+
++++ 我可以设置一些活动的优先顺序吗？
+
+使用[!DNL Target]三步引导式工作流步骤3（**[!UICONTROL 目标和设置]**&#x200B;页面）中的&#x200B;**[!UICONTROL 优先级]**&#x200B;设置来[定义活动的优先级](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_DCBDC354261F420EBD4B43EA34947BAC)。
 
 有两种选项：
 
-* 默认选项，共三个等级（低 / 中 / 高）
-* 自定义选项，范围从 0 到 999。 对于自定义，请启用[!UICONTROL 细粒度优先级]功能（[!UICONTROL 管理] > [!UICONTROL 可视化体验编辑器]）。
+* 默认，具有三个级别（低、Medium、高）
+* 自定义选项，范围从 0 到 999。 对于自定义，请启用&#x200B;**[!UICONTROL 细粒度优先级]**&#x200B;功能（**[!UICONTROL 管理]** > **[!UICONTROL 可视化体验编辑器]**）。
 
 +++
 
-## 受众 {#section_FA6314777ABC46D8B198D6F388051460}
+## 受众 {#audiences}
 
-**我是否可以在活动中创建特定于该活动的受众区段？ 我不认为应在[!UICONTROL 受众库]中创建此类受众，因为没有可以重复使用的因素。**
++++ 我是否可以在活动中创建特定于该活动的受众区段？ 此类受众不应在受众库中创建，因为这样将无法重复使用。
 
-+++查看详细信息
-改用我们的[仅限该活动的受众功能](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483)来定义活动的本地受众。
-
-+++
-
-**我如何根据用户的位置来进行锁定？**
-
-+++查看详细信息
-尝试使用[地理位置受众](/help/main/c-target/c-audiences/c-target-rules/geo.md#concept_5B4D99DE685348FB877929EE0F942670)。 阅读有关此功能的准确度级别信息。
+[仅限该活动的受众功能](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483)定义该活动的本地受众。
 
 +++
 
-**我是否可以根据会话页面上的某些属性来锁定用户？**
++++ 我如何根据用户的位置来进行定位？
 
-+++查看详细信息
-最佳方式是使用 mbox 和[自定义受众](/help/main/c-target/c-audiences/c-target-rules/custom-parameters.md#concept_C4C6E00D7C5A4BE9B72D471DB2E3027B)来提供合适的体验。
-
-+++
-
-**我是否可以根据跨多个访问的访客属性提供体验？ 我可以随机将流量拆分为两个存储桶吗？**
-
-+++查看详细信息
-尝试使用[轮廓脚本功能](/help/main/c-target/c-visitor-profile/profile-parameters.md#concept_8C07AEAB0A144FECA8B4FEB091AED4D2)。 它是使体验个性化的一种有效方式；但是，它要求您编写代码。
+[地理位置受众](/help/main/c-target/c-audiences/c-target-rules/geo.md#concept_5B4D99DE685348FB877929EE0F942670)根据位置定位用户。 本页还介绍了此功能的准确度级别。
 
 +++
 
-**我能否启动只有少数访客的活动？**
++++ 我是否可以根据会话页面上的某些属性来定位用户？
 
-+++查看详细信息
-使用Target三步引导式工作流步骤2 [中提供的百分比分配控件（“定位”页面）](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-audience.md#select-audience)来确定要如何设置活动。
-
-+++
-
-**我也有[!DNL Adobe Analytics]并希望将其与[!DNL Target]一起使用。 将这两种解决方案集成之后，我可以获得哪些关键功能？**
-
-+++ 查看详细信息
-请了解一下产品的以下几个方面：
-
-* [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)
-* [客户属性](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=zh-Hans)
-* [受众](/help/main/c-integrating-target-with-mac/mmp.md)
+最佳方式是使用mbox和[自定义受众](/help/main/c-target/c-audiences/c-target-rules/custom-parameters.md#concept_C4C6E00D7C5A4BE9B72D471DB2E3027B)来提供合适的体验。
 
 +++
 
-## 体验 {#section_5959536B8D6A4BEA8FAA1273338F3451}
++++ 我是否可以根据多次访问中的访客属性提供体验？ 我是否可以将流量随机拆分成两部分？
 
-**我是否可以在页面结构相同的情况下跨多个页面运行活动？**
-
-+++查看详细信息
-使用[模板规则](/help/main/c-experiences/c-visual-experience-composer/temtest.md#similar-pages)，将许多结构类似的页面包含到活动中，同时仍通过提供的单个 URL 创建体验。
+[配置文件脚本功能](/help/main/c-target/c-visitor-profile/profile-parameters.md#concept_8C07AEAB0A144FECA8B4FEB091AED4D2)是一种强大的个性化体验方式，尽管它需要编写代码。
 
 +++
 
-**我厌烦了当我尝试在[!UICONTROL 可视化体验编辑器] (VEC)中加载我的页面时，一直看到“允许您的浏览器加载脚本”消息。 怎样才能让我不再看到这条消息？**
++++ 我能否启动只有少数访客的活动？
 
-+++查看详细信息
-这是因为您的网站具有混合内容 — 它是一个同时获取HTTP和HTTPS资源的网站。 请让您的 IT 团队将网站内容全部移到 HTTPS。
-
-在此之前，请按照[在浏览器中启用混合内容](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/mixed-content.md#mixed-content)中的说明操作，以允许浏览器加载混合内容。 这是目前大多数浏览器采用的一种安全功能。
+使用Target三步引导式工作流（“定位”页面）[&#128279;](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-audience.md#select-audience)的步骤2中的百分比分配控件来确定如何设置活动。
 
 +++
 
-**我可以在我的网站上尝试[!UICONTROL 可视化体验编辑器] (VEC)，即使尚未部署[!DNL Target] at.js库吗？**
+## 体验 {#experiences}
 
-+++查看详细信息
++++ 我是否可以在页面结构相同的情况下跨多个页面运行活动？
+
+[模板规则](/help/main/c-experiences/c-visual-experience-composer/temtest.md#similar-pages)在活动中包含许多结构相似的页面，而体验仍是在提供的单个URL上创建的。
+
++++
+
++++ 在可视化体验编辑器(VEC)中加载我的页面时，如何避免出现“允许您的浏览器加载脚本”消息？
+
+出现该消息是因为网站具有混合内容，这意味着它同时获取HTTP和HTTPS资源。 请求IT团队完全迁移到HTTPS。
+
+在此之前，请按照[在浏览器中启用混合内容](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/mixed-content.md#mixed-content)中的说明来允许浏览器加载混合内容。 消息是大多数现代浏览器的安全功能。
+
++++
+
++++ 即使尚未部署[!DNL Target] at.js库，是否仍可以在我的网站上尝试使用可视化体验编辑器(VEC)？
+
 尝试使用[增强型体验编辑器](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec)加载页面。
 
 +++
 
-**为什么我的网站没有在[!UICONTROL 可视化体验编辑器] (VEC)中加载？**
++++ 为什么我的网站没有在可视化体验编辑器 (VEC) 中加载？
 
-+++查看详细信息
-尝试使用我们的帮助页面中列出的[故障诊断信息](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshoot-composer.md#troubleshoot-composer)。 如果这些方法都不起作用，请联系 [Adobe 支持](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)。
+尝试[疑难解答信息](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshoot-composer.md#troubleshoot-composer)。 如果这些方法都不起作用，请联系[Adobe支持](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)。
 
-此外，我们还提供了[基于表单的方法](/help/main/c-experiences/form-experience-composer.md#form-experience-composer)，这些方法可以帮助您。
-
-另请阅读[增强型体验编辑器](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec)何时以及为何有用。 您可能需要联系IT部门以[Adobe的代理服务器](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#vec-best-practices)。
+[基于表单的方法](/help/main/c-experiences/form-experience-composer.md#form-experience-composer)也可以取消阻止该工作。 [增强型体验编辑器](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec)也很有用，IT部门可能需要[Adobe代理服务器](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#vec-best-practices)。
 
 +++
 
-**我有一个响应网站。 在创建活动时，如何确定要使用的关键设备？**
++++ 我有一个响应网站。 在创建活动时，如何确定要使用的关键设备？
 
-+++查看详细信息
-尝试使用[移动设备视区](/help/main/c-experiences/c-visual-experience-composer/mobile-viewports.md#mobile-viewports)功能。 请注意，只有在启用[!UICONTROL 增强型体验编辑器]后才能使用该功能。
-
-+++
-
-**我有多个域。 其中一个域需要启用[!UICONTROL 增强型体验编辑器]，而其他域则需要禁用它。 我该如何处理？**
-
-+++查看详细信息
-您始终可以使用活动级别[&#128279;](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec)的增强型体验编辑器选项来覆盖默认设置（[!UICONTROL 管理] > [!UICONTROL 可视化体验编辑器]）。
+使用[移动设备视区](/help/main/c-experiences/c-visual-experience-composer/mobile-viewports.md#mobile-viewports)功能。 请注意，只有在启用&#x200B;**[!UICONTROL 增强型体验编辑器]**&#x200B;后才能使用该功能。
 
 +++
 
-**为什么我看不到交换图像的选项？**
++++ 我有多个域。 一个域需要启用增强型体验编辑器，而其他域需要禁用该编辑器。 我该如何处理？
 
-+++查看详细信息
-联系 Adobe 以[确保已为 Scene7 设置您的帐户](/help/main/administrating-target/scene7-settings.md#task_37AD0768EFBA4E588955FE3D5DD670A5)。 配置完毕后，您将可以轻松地将图像与其他图像进行交换。
-
-+++
-
-**我想在两个不同的体验之间进行测试，例如现金折扣与百分比折扣，但我希望能够正确锁定体验（针对来自不同国家/地区的人员显示不同的区域设置文本或不同货币）。 我该如何处理？**
-
-+++查看详细信息
-您可以使用我们的[多个体验版本功能](/help/main/c-activities/t-test-ab/t-test-create-ab/target-experience-to-multiple-audiences.md#use-case)轻松实现此目的。 请注意此类测试中有关交付的细微差别。
+使用活动级别[&#128279;](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec)的增强型体验编辑器选项覆盖默认设置（**[!UICONTROL 管理]** > **[!UICONTROL 可视化体验编辑器]**）。
 
 +++
 
-**如何查看我在[!UICONTROL 可视化体验编辑器] (VEC)中所做的修改？**
++++ 为什么我看不到交换图像的选项？
 
-+++查看详细信息
-[代码编辑器](/help/main/c-experiences/c-visual-experience-composer/c-vec-code-editor/vec-code-editor.md#vec-code-editor)中会始终显示您所做的更改。 [!UICONTROL 修改]选项卡显示应用于选件的CSS选择器或mbox。
-
-请注意，CSS 选择器是一个 Sizzle 选择器。 您可以使用此部分进行细微的修改或快速删除某些选件。
+联系Adobe以[确保已为Scene7](/help/main/administrating-target/scene7-settings.md#configure-scene7)设置帐户。 配置帐户后，图像可以与其他图像交换。
 
 +++
 
-**我希望将 JavaScript 作为实验/活动的一部分进行传递，以便实时对某些动态元素进行修改，或者只需将调用发送到第三方解决方案。 我该如何处理？**
++++ 我想测试两种不同的体验，例如现金折扣与百分比折扣，并正确定位它们（对于来自不同国家/地区的人员具有不同的区域设置文本或货币）。 我该如何处理？
 
-+++查看详细信息
-其中一种方法是使用[自定义代码编辑器](/help/main/c-experiences/c-visual-experience-composer/c-vec-code-editor/vec-code-editor.md#vec-code-editor)。 使用此方法在该区域输入您的 JavaScript，然后它将会得到交付。 根据您的需要，您可以选择将其交付到标头或主体的顶部。
+使用[多个体验版本功能](/help/main/c-activities/t-test-ab/t-test-create-ab/target-experience-to-multiple-audiences.md#use-case)。 请注意此类测试中有关交付的细微差别。
 
 +++
 
-**为什么我无法通过[!UICONTROL 可视化体验编辑器] (VEC)中的登录页面，或进入我没有特定URL、深藏在其中的页面？**
++++ 如何查看我在可视化体验编辑器(VEC)中所做的修改？
 
-+++查看详细信息
-使用[!UICONTROL 编辑]和[!UICONTROL 浏览]功能，导航至所选页面并开始创建您的体验。
+[代码编辑器](/help/main/c-experiences/c-visual-experience-composer/c-vec-code-editor/vec-code-editor.md#vec-code-editor)始终显示更改。 **[!UICONTROL 修改]**&#x200B;选项卡显示应用于选件的CSS选择器或mbox。
+
+CSS选择器是一个大小选择器。 可使用此部分进行细微的修改或快速删除某些选件。
+
++++
+
++++ 我希望将JavaScript作为实验或活动的一部分进行传递，以便即时修改动态元素或向第三方解决方案发送调用。 我该如何处理？
+
+一种方法是使用[自定义代码编辑器](/help/main/c-experiences/c-visual-experience-composer/c-vec-code-editor/vec-code-editor.md#vec-code-editor)。 在编辑器中输入的JavaScript将随体验一起提供，无论是在主体的头部还是顶部，具体取决于需要。
+
++++
+
++++ 为什么我在可视化体验编辑器(VEC)中无法前往登录页面，或无法到达我没有特定URL、深埋在站点中的页面？
+
+使用&#x200B;**[!UICONTROL 撰写]**&#x200B;和&#x200B;**[!UICONTROL 浏览]**&#x200B;功能导航到所选页面并开始创建体验。
 
 ![设计和浏览切换](/help/main/c-experiences/c-visual-experience-composer/assets/design-browse-mode.png)
 
 +++
 
-**我是前[!DNL Target Classic]用户。 我是否可以在某些用例中使用我的 mbox？**
++++ 我是前[!DNL Target Classic]用户。 我是否可以在某些用例中使用我的 mbox？
 
-+++查看详细信息
-使用[基于表单的方法](/help/main/c-experiences/form-experience-composer.md#form-experience-composer)来创建活动。
-
-+++
-
-**为何我没有看到我想要看到的产品建议/体验，反而看到了一些其他的活动？**
-
-+++查看详细信息
-使用我们的[调试器](/help/main/c-activities/c-troubleshooting-activities/content-trouble.md#debugging-tools)并检查是否存在[活动冲突](/help/main/c-experiences/c-visual-experience-composer/activity-collisions.md#activity-collisions)。
+使用[基于表单的方法](/help/main/c-experiences/form-experience-composer.md#form-experience-composer)创建活动。
 
 +++
 
-## 产品建议 {#section_A547B1EAD0B34FD38D3B87AAF62E3963}
+## 产品建议 {#offers}
 
-**我不想尝试进行细微的更改，而是想要测试一个全新的、完全不同的页面。 我希望将用户引导至登陆页面，例如一个新发布的产品。 我该如何处理？**
++++ 我想测试一个全新的、完全不同的页面，而不是进行细微更改，例如，通过将用户定向到新发布的登陆页面。 我该如何处理？
 
-
-+++查看详细信息
-我们提供了[重定向 URL 功能](/help/main/c-experiences/c-manage-content/offer-redirect.md#create-redirect-offers)，可让您将用户重定向到所选页面（包含或不包含当前查询参数）。
+[重定向URL功能](/help/main/c-experiences/c-manage-content/offer-redirect.md#create-redirect-offers)将用户重定向到所选页面，无论是否包含当前查询参数。
 
 +++
 
-**为什么 QA 过程中未进行内容交付？**
++++ 为什么 QA 过程中未进行内容交付？
 
-+++查看详细信息
-您的网站可能会在元素上具有动态ID、重复ID或动态类。 您可能必须在帐户级别（或者在活动级别，如果问题特定于域或页面）评估网站首选项的选项。 请参阅 [CSS 选择器](/help/main/administrating-target/visual-experience-composer-set-up.md#css)。
-
-+++
-
-**为何我没有看到我想要看到的产品建议/体验，反而看到了一些其他的活动？**
-
-+++查看详细信息
-使用我们的[调试器](/help/main/c-activities/c-troubleshooting-activities/content-trouble.md#debugging-tools)并检查是否存在[活动冲突](/help/main/c-experiences/c-visual-experience-composer/activity-collisions.md#activity-collisions)。
+该网站可能具有动态ID、重复ID或元素上的动态类。 在这种情况下，如果问题特定于域或页面，请在帐户级别或活动级别评估站点首选项选项。 有关详细信息，请参阅[CSS选择器](/help/main/administrating-target/visual-experience-composer-set-up.md#css)。
 
 +++
 
-**我能否使用[!UICONTROL Target]的决策功能接收可用于单页应用程序(SPA)或服务器端集成的体验/选件？**
+## 报表 {#reports}
 
-+++查看详细信息
-使用包含 [JSON 产品建议](/help/main/c-experiences/c-manage-content/create-json-offer.md#create-json-offers)的[基于表单的活动](/help/main/c-experiences/form-experience-composer.md#form-experience-composer)的强大功能来实现您的目标。
++++ 我也有[!DNL Adobe Analytics]，并希望将其与[!DNL Target]一起使用。 将这两种解决方案集成提供了哪些关键功能？
 
-+++
-
-## 报表（包括 Analytics for Target—A4T） {#section_8AECC69BEEB7422E894E7EC44A50BA0A}
-
-**我也有[!DNL Adobe Analytics]并希望将其与[!DNL Target]一起使用。 将这两种解决方案集成之后，我可以获得哪些关键功能？**
-
-+++查看详细信息
-请了解一下产品的以下几个方面：
+集成的以下方面提供了关键功能：
 
 * [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)
 * [客户属性](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=zh-Hans)
@@ -428,76 +353,69 @@ ht-degree: 48%
 
 +++
 
-**我是否可以根据多个用户区段对报表进行细分？**
++++ 我是否可以根据多个用户区段对报表进行细分？
 
-+++查看详细信息
-有关信息，请参考三步引导式活动工作流步骤3中的[!UICONTROL 目标和设置]页面上提供的[报表的受众功能](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_13119392051044FBA6387D9B3B1C43CF)。
+三步引导式活动工作流步骤3中的&#x200B;**[!UICONTROL 目标和设置]**&#x200B;页面上的[报表的受众功能](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_13119392051044FBA6387D9B3B1C43CF)提供了此功能。 最多可以添加50个此类区段以及应用点（**[!UICONTROL 活动条目]**&#x200B;或特定量度），以便进行强大的切片和切片。
 
-您可以选择添加50个此类区段以及应用程序点（[!UICONTROL 活动条目]或特定量度），以便进行有效的细分。
-
-请注意，[!DNL Target]会在您添加这些受众之后收集这方面的数据，因此，如果您在运行测试之前未添加区段，那就不好了。
+请注意，[!DNL Target]仅在添加这些受众之后才收集这些受众的数据，因此必须在测试运行之前添加区段。
 
 +++
 
-**我无法在运行活动之前定义受众。 我发现[!DNL Target]活动中报表受众的这一方面很具限制性。 怎样才可以让这个过程更轻松一点？**
++++ 我无法在运行活动之前定义受众。 如何降低[!DNL Target]活动中报表受众的限制条件？
 
-+++查看详细信息
-这就涉及 [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t) 的方便之处。 如果您有[!DNL Adobe Analytics]，只需将源选择为[!DNL Analytics]即可，这将消除此限制。 现在，您可以随时对任何受众执行分析，而无需预先定义报表受众。
-
-+++
-
-**我是否可以执行离线报表计算？**
-
-+++查看详细信息
-使用[!UICONTROL 报表]页面上的[将报表导出为CSV和将订单详细信息下载到CSV选项](/help/main/c-reports/c-report-settings/downloading-data-in-csv-file.md)来下载所需的报表数据。
+[Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)删除此限制。 使用[!DNL Adobe Analytics]，选择[!DNL Analytics]作为源。 然后，可以在任何时间点对任何受众执行分析，并且无需预先定义报表受众。
 
 +++
 
-**我是否可以更改用于评估报表的控制体验，或将计数方法从[!UICONTROL 访客]更改为[!UICONTROL 访问]？**
++++ 我是否可以执行离线报表计算？
 
-+++查看详细信息
-使用[&#128279;](/help/main/c-reports/c-report-settings/report-settings.md#concept_4BB6A7FDAB6F4806A632F9CD989B8BFA)报表页面上的“设置”齿轮可进行这些更改。 阅读更多有关这些设置的信息，了解计算结果的差异。
-
-+++
-
-**我应如何解读报表？**
-
-+++查看详细信息
-[!DNL Target]团队尝试通过以下功能制作尽可能直观的报表：[置信区间栏、提升度范围、显着性/置信度和多个量度选项、表和图形视图、运行平均值等等](/help/main/c-reports/c-report-settings/report-settings.md#concept_4BB6A7FDAB6F4806A632F9CD989B8BFA)，以便进行有效且简便的报表分析。 如果您使用[Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)活动对受众进行进一步分析，则可以查看[!DNL Analytics]。
+使用&#x200B;**[!UICONTROL 报表]**&#x200B;页面上的[将报表导出为CSV和将订单详细信息下载到CSV选项](/help/main/c-reports/c-report-settings/downloading-data-in-csv-file.md)来下载所需的报表数据。
 
 +++
 
-## 响应令牌 {#section_C2A7118B4B62482A9D630C2212112A3D}
++++ 我是否可以更改用于评估报表的控制体验？或者将计数方法从“访客”更改为“访问次数”？
 
-**我是否可以与第三方系统（如[!DNL Google Analytics]或[!DNL ClickTal]e）进行集成，以将提供的活动信息传递给最终用户以供分析？**
-
-+++查看详细信息
-我们的[响应令牌功能](/help/main/administrating-target/response-tokens.md#concept_2B21B222F6A344D68CA5929817E836C4)也为我们提供了解决方案。
+使用报表页面[&#128279;](/help/main/c-reports/c-report-settings/report-settings.md#section_D99CE462107D45CABE0960F820E1E972)上的设置齿轮进行这些更改。 设置描述说明了计算方式的差异。
 
 +++
 
-## 故障排除 {#section_6B8B4DC62AE34066A8C55915E9EC6C19}
++++ 我应如何解读报表？
 
-**如何知道[!DNL Target]的可用性状态？**
-
-+++查看详细信息
-使用[Adobe系统状态页面](/help/main/r-release-notes/system-status-updates.md#concept_5CBDF506BEFA40E483CC7DE0DA915EAD)查看[!DNL Adobe]产品和[!DNL Experience Cloud]解决方案（包括[!DNL Target]）的状态。 此页面可帮助您确定您遇到的问题是否因系统更新或日常维护所致。
+[!DNL Target]报表设计为尽可能直观，具有的功能包括[置信区间栏、提升度范围、重要性和置信度、多个量度选择、表和图形视图、运行平均值等等](/help/main/c-reports/c-report-settings/report-settings.md#section_D99CE462107D45CABE0960F820E1E972)，以便进行强大而简单的报表分析。 对于[Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)活动，[!DNL Analytics]允许对受众进行进一步分析。
 
 +++
 
-**你们是否提供故障诊断指南？**
+## 集成和API {#integrations-apis}
 
-+++查看详细信息
-很抱歉您遇到了问题。 查看[Target疑难解答](/help/main/r-troubleshooting-target/troubleshooting-target.md#reference_A9DB82675D044BD8861F6752A4EE6839)以获取许多疑难解答主题的链接。
++++ 我是否可以与第三方系统（如[!DNL Google Analytics]或[!DNL ClickTale]）集成以将交付给最终用户的活动信息传递给最终用户以供分析？
+
+[响应令牌功能](/help/main/administrating-target/response-tokens.md#response-tokens)提供此功能。
 
 +++
 
-## [!DNL Target] API {#section_714E85EFF6E3400389EF2E40D538E1DA}
++++ 在哪里可以了解有关[!DNL Target] API的更多信息？
 
-**我可以在何处了解有关[!DNL Target] API的更多信息？**
+[交付API、NodeJS SDK和推荐API文档](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html?lang=zh-Hans){target=_blank}提供了有关API的详尽文档。
 
-+++查看详细信息
-我们提供了关于 API 的详尽文档。 请参阅[交付 API、NodeJS SDK 和推荐 API 文档](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html?lang=zh-Hans){target=_blank}。
++++
+
+## 故障排除 {#troubleshooting}
+
++++ 我如何知道[!DNL Target]的可用性状态？
+
+[Adobe系统状态页面](/help/main/r-release-notes/system-status-updates.md#concept_5CBDF506BEFA40E483CC7DE0DA915EAD)显示[!DNL Adobe]产品和[!DNL Experience Cloud]解决方案（包括[!DNL Target]）的状态。 此页面可帮助确定问题是由系统更新还是例行维护所致。
+
++++
+
++++ 你们是否提供故障诊断指南？
+
+[Target疑难解答](/help/main/r-troubleshooting-target/troubleshooting-target.md#troubleshoot-target)链接到许多疑难解答主题。
+
++++
+
++++ 为何我没有看到我想要看到的选件或体验，反而看到了一些其他的活动？
+
+使用[调试器](/help/main/c-activities/c-troubleshooting-activities/content-trouble.md#debugging-tools)并检查[活动冲突](/help/main/c-experiences/c-visual-experience-composer/activity-collisions.md#activity-collisions)。
 
 +++
 

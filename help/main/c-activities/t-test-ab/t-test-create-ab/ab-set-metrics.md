@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '421'
 ht-degree: 25%
@@ -36,7 +36,7 @@ ht-degree: 25%
 
 >[!ENDSHADEBOX]
 
-在[!DNL Adobe Target] A/B、[!UICONTROL 体验定位] (XT)或[!UICONTROL 多变量测试] (MVT)活动中使用量度来确定访问何时被视为成功。 有关成功指标的详细信息，请参阅[成功指标](/help/main/c-activities/r-success-metrics/success-metrics.md#overview)。
+在[!DNL Adobe Target] A/B、**[!UICONTROL 体验定位]** (XT)或&#x200B;**[!UICONTROL 多变量测试]** (MVT)活动中使用量度来确定访问何时被视为成功。 有关成功指标的详细信息，请参阅[成功指标](/help/main/c-activities/r-success-metrics/success-metrics.md#overview)。
 
 >[!NOTE]
 >

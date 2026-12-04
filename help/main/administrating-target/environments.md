@@ -1,7 +1,7 @@
 ---
 keywords: 环境；故障诊断；最佳实践；ubox；重定向；重定向；白名单；黑名单；；阻止列表
-description: 了解如何使用Adobe [!DNL Target]中的环境来整理您的站点和生产前环境，以便轻松管理和分隔报表。
-title: 什么是环境？如何使用环境？
+description: 了解如何使用Adobe [!DNL Target]中的环境来整理站点和预生产环境，以便轻松管理和分隔报表。
+title: 环境
 feature: Administration & Configuration
 role: Admin
 level: Intermediate
@@ -30,92 +30,99 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
-source-wordcount: '711'
-ht-degree: 43%
+source-wordcount: '712'
+ht-degree: 9%
 ---
-# 环境
+# 环境 {#environments}
 
-可组织您的网站和预生产环境，以便轻松管理和分隔报表。
+>[!BEGINSHADEBOX]
 
-为方便管理，可将多个主机捆绑在一起并将其放置到环境中。 例如，您可以将数十个主机分组到两个或三个环境中。 预设环境包括[!UICONTROL 生产]、[!UICONTROL 暂存]和[!UICONTROL 开发]。 您可以根据需要添加新环境，以及对环境进行重命名。
+**在此页面上：**&#x200B;了解如何添加、重命名和删除环境、设置默认报表环境以及按环境筛选“推荐”收藏集和排除项。
 
-一个环境（默认环境）已预命名为[!UICONTROL 生产]。 此默认环境无法删除，即使您将其重命名也是如此。 [!DNL Target] 将此环境视为您将在其中提供批准的最终活动和测试的位置。
+>[!ENDSHADEBOX]
 
-从新网站或域收到[!DNL Target]请求时，这些新域始终出现在[!UICONTROL 生产]环境中。 [!UICONTROL 生产]环境无法更改其设置，因此可以保证未知站点或新站点只看到处于活动状态且准备就绪的内容。 通过主机管理，您在激活测试和开发环境中的新活动和内容之前，还可以轻松地确保这些活动和内容的质量。
+组织站点和预生产环境，以便轻松管理和分隔报表。
+
+为方便管理，可将多个主机捆绑在一起并将其放置到环境中。 例如，可以将数十台主机分组到两个或三个环境中。 预设环境为&#x200B;**[!UICONTROL 生产]**、**[!UICONTROL 暂存]**&#x200B;和&#x200B;**[!UICONTROL 开发]**。 可以添加新环境，也可以重命名现有环境。
+
+一个环境（默认环境）已预命名为&#x200B;**[!UICONTROL 生产]**。 无法删除此默认环境，即使已重命名它也是如此。 [!DNL Target]假定这是提供批准的最终活动和测试的地方。
+
+从新网站或域收到[!DNL Target]请求时，该域始终显示在&#x200B;**[!UICONTROL 生产]**&#x200B;环境中。 无法更改&#x200B;**[!UICONTROL 生产]**&#x200B;环境的设置，因此可以保证未知站点或新站点只看到处于活动状态且准备就绪的内容。 在激活活动之前，主机管理还可以确保测试、暂存和开发环境中新活动和内容的质量。
 
 {{permissions-update}}
 
 要管理环境，请单击&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL 环境]**。
 
-## 添加环境 {#section_32097D0993724DF3A202D164D3F18674}
+## 管理环境 {#manage-environments}
 
-1. 从[!UICONTROL 环境]列表中，单击&#x200B;**[!UICONTROL 添加环境]**。
+>[!NOTE]
+>
+>无法删除&#x200B;**[!UICONTROL 生产]**&#x200B;环境，但可以重命名该环境。
+
+新环境组主机超出预设&#x200B;**[!UICONTROL 生产]**、**[!UICONTROL 暂存]**&#x200B;和&#x200B;**[!UICONTROL 开发]**&#x200B;环境，以便于管理和分隔报表。 当不再需要环境时，也可以重命名或删除环境。
+
+要添加环境，请执行以下操作：
+
+1. 从&#x200B;**[!UICONTROL 环境]**&#x200B;列表中，单击&#x200B;**[!UICONTROL 添加环境]**。
+
+   ![](assets/env_create_1.png)
+
 1. 为环境指定一个描述性名称。
-1. 为环境指定所需的活跃模式：“[!UICONTROL 活跃活动]”或“[!UICONTROL 活跃和不活跃的活动]”。
 
-   如果指定[!UICONTROL 活动和不活动的活动]，则来自此环境的主机还会显示不活动的活动。
+1. 为环境指定所需的活跃模式：“**[!UICONTROL 活跃活动]**”或“**[!UICONTROL 活跃和不活跃的活动]**”。
+
+   当指定&#x200B;**[!UICONTROL 活动和不活动的活动]**&#x200B;时，此环境中的主机还会显示不活动的活动。
+
+   ![](assets/env_create_2.png)
 
 1. 单击&#x200B;**[!UICONTROL 保存]**。
 
-## 设置默认报表环境 {#section_4F8539B07C0C45E886E8525C344D5FB0}
+1. 要管理您创建的&#x200B;**[!UICONTROL 环境]**，请单击&#x200B;**[!UICONTROL 编辑]**&#x200B;图标。
 
-您可以选择要用于所有活动报表的默认环境。
+   ![](assets/env_create_3.png)
 
-如果您使用[!UICONTROL 生产]作为默认值，则所有未知主机都会自动添加到此处，并且默认报表视图中包含来自这些主机的报表数据。 而创建“精简”环境则可确保仅包含您的核心网站/域。
+1. 要在不再需要某个环境时将其删除，请单击&#x200B;**[!UICONTROL 删除]**&#x200B;图标。
 
-要为报表设置默认环境，请执行以下操作：
+1. 单击&#x200B;**[!UICONTROL 删除]**&#x200B;以确认删除。
 
-1. 从[!UICONTROL 环境]列表中，单击星形图标
+## 设置默认报表环境 {#default-environment}
+
+一个环境可以选作所有活动报表的默认环境。 当&#x200B;**[!UICONTROL 生产]**&#x200B;为默认值时，所有未知主机都会自动添加到该处，并且来自这些主机的报表数据包含在默认报表视图中。 相反，创建“干净”环境可确保仅包含核心站点和域。
+
+要设置默认报表环境，请从&#x200B;**[!UICONTROL 环境]**&#x200B;列表中，单击星形图标。
+
+![](assets/env_create_4.png)
 
 >[!NOTE]
 >
 >[!DNL Recommendations]如果主机变换主机组，则 用户必须重建自己的行为数据库和产品数据库。
 >
->如果在 [!DNL Adobe Experience Platform] 数据流[&#128279;](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=zh-Hans#target){target=_blank}中指定了默认环境，则此设置将覆盖[!DNL Target]中的设置。
+>在 [!DNL Adobe Experience Platform] 数据流[&#128279;](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=zh-Hans#target){target=_blank}中指定默认环境时，此设置将覆盖[!DNL Target]中的设置。
 
-## 更改环境的名称 {#section_9F5F94285F8E495E9CE69810CE94CA08}
-
-1. 从[!UICONTROL 环境]列表中，单击&#x200B;**[!UICONTROL 编辑]**&#x200B;图标。
-1. 更改环境名称。
-1. 单击&#x200B;**[!UICONTROL 保存]**。
-
-## 删除环境 {#section_737F8869612047868D03FC755B1223D3}
-
-如果您不再需要某个环境，您可以删除该环境。
-
-1. 从[!UICONTROL 环境]列表中，单击&#x200B;**[!UICONTROL 删除]**&#x200B;图标。
-1. 单击&#x200B;**[!UICONTROL 删除]**&#x200B;以确认删除。
-
->[!NOTE]
->
->您无法删除[!UICONTROL 生产]环境，但可以对其进行重命名。
-
-## [!BADGE Premium]{type=Positive url="/help/main/c-intro/intro.md#premium newtab=true" tooltip="查看Target Premium中包含的内容。"}推荐：按环境（主机组）筛选收藏集和排除项
-
-您可以预览选定环境（主机组）的“推荐”收藏集和排除项内容。
+## [!BADGE Premium]{type=Positive url="/help/main/c-intro/intro.md#premium newtab=true" tooltip="查看Target Premium中包含的内容。"}推荐：按环境（主机组）筛选收藏集和排除项 {#recs-environment}
 
 {{premium-note}}
 
-环境可用于为不同用途而分隔目录中的可用项。 例如，您可以将主机组用于[!UICONTROL 开发]和[!UICONTROL 生产]环境、不同品牌或不同地理位置。 默认情况下，“目录搜索”、“收藏集”和“排除项”中的预览结果均基于默认的主机组。 （也可以使用“环境”筛选器选择其他主机组来预览结果。） 默认情况下，新添加的项目在所有主机组中都可用，除非在创建或更新项目时指定了环境ID。
+可以为选定环境（主机组）预览“推荐”收藏集和排除项的内容。 环境可用于为不同用途而分隔目录中的可用项，例如&#x200B;**[!UICONTROL 开发]**&#x200B;和&#x200B;**[!UICONTROL 生产]**&#x200B;环境、不同品牌或不同地理位置。
+
+默认情况下，“目录搜索”、“收藏集”和“排除项”中的预览结果基于默认主机组。 通过使用&#x200B;**[!UICONTROL 环境]**&#x200B;筛选器，可以选择其他主机组来预览结果。 更改选定的环境后，单击&#x200B;**[!UICONTROL 搜索]**&#x200B;以更新返回的结果。
+
+默认情况下，新添加的项目在所有主机组中都可用，除非在创建或更新项目时指定了环境ID。
 
 >[!NOTE]
 >
 >交付的推荐取决于请求中指定的主机组或环境ID。
 
+当产品不可见时，请确保使用正确的主机组。 例如，当建议案设置为使用暂存环境并且主机组设置为暂存时，可能需要在暂存环境中重新创建收藏集才能显示产品。 要查看每个环境中提供了哪些产品，请在每个环境中使用“目录搜索”。
 
-如果您看不到产品，请确保您使用的是正确的主机组。 例如，如果您将推荐设置为使用测试环境并将您的主机组设置为“测试”，则您可能需要在测试环境中重新创建收藏集，之后才会显示产品。 要查看每个环境中提供了哪些产品，请在每个环境中使用“目录搜索”。 您还可以预览选定环境（主机组）的“推荐”收藏集和排除项内容。
+**[!UICONTROL 环境]**&#x200B;筛选器可从[!DNL Target] UI中的以下位置访问：
 
->[!NOTE]
->更改选定的环境后，必须单击“搜索”以更新返回的结果。
-
-[!UICONTROL 环境]筛选器可从Target UI中的以下位置访问：
-
-* 目录搜索（[!UICONTROL 推荐>目录搜索]）
-* “创建收藏集”对话框（[!UICONTROL 推荐>收藏集>新建]）
-* “更新收藏集”对话框（[!UICONTROL 推荐>收藏集>编辑]）
-* “创建排除项”对话框（[!UICONTROL 推荐>排除项>新建]）
-* “更新排除项”对话框（[!UICONTROL 推荐>排除项>编辑]）
+* 目录搜索（**[!UICONTROL 推荐]** > **[!UICONTROL 目录搜索]**）
+* 创建收藏集对话框（**[!UICONTROL 推荐]** > **[!UICONTROL 收藏集]** > **[!UICONTROL 新建]**）
+* “更新收藏集”对话框（**[!UICONTROL 推荐]** > **[!UICONTROL 收藏集]** > **[!UICONTROL 编辑]**）
+* “创建排除项”对话框（**[!UICONTROL 推荐]** > **[!UICONTROL 排除项]** > **[!UICONTROL 新建]**）
+* “更新排除项”对话框（**[!UICONTROL 推荐]** > **[!UICONTROL 排除项]** > **[!UICONTROL 编辑]**）
 
 {{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-environments.md}}

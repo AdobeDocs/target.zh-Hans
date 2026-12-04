@@ -29,9 +29,9 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '2420'
+source-wordcount: '2411'
 ht-degree: 8%
 ---
 # [!UICONTROL 可视化体验编辑器]最佳实践和限制 {#vec-best-practices}
@@ -65,7 +65,7 @@ ht-degree: 8%
 
 +++ 如果[!UICONTROL 增强型体验编辑器]未在网站的安全页面上加载，则允许列表IP地址。
 
-对用于&#x200B;**[!UICONTROL 增强型体验编辑器]**&#x200B;代理的[!DNL Adobe]服务器的IP地址进行列入允许列表可解决加载问题。 仅活动编辑需要这些IP地址。 站点的访客不需要进行列入允许列表。 IP地址在[中列出。在&#x200B;*与增强型体验编辑器*&#x200B;相关的问题疑难解答中，EEC无法加载在公共IP](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshooting-issues-related-to-the-enhanced-experience-composer-eec.md#eec-ip-addresses)上不可访问的内部QA URL。
+对用于&#x200B;**[!UICONTROL 增强型体验编辑器]**&#x200B;代理的[!DNL Adobe]服务器的IP地址进行列入允许列表可解决加载问题。 仅活动编辑需要这些IP地址。 站点的访客不需要进行列入允许列表。 IP地址列在[EEC无法加载在公共IP](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshooting-issues-related-to-the-enhanced-experience-composer-eec.md#eec-ip-addresses)上不可访问的内部QA URL。
 
 +++
 

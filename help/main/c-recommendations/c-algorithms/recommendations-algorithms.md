@@ -33,7 +33,7 @@ topic_v2:
     internal-label: Behavioral data
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
 workflow-type: tm+mt
 source-wordcount: '2755'
 ht-degree: 0%
@@ -102,7 +102,7 @@ ht-degree: 0%
   * **项目相似度计算**：核心计算步骤。 [!DNL Target]计算所有候选项目对之间的对数似然比相似度，并按此得分对项目对进行排名。
   * **脱机筛选**：应用任何其他适用的动态筛选器（例如，动态类别排除）。 随后，预先计算的推荐会被全局缓存，以便随时提供服务。
 
-* **模型服务**：从[!DNL Target]的[全局“Edge”网络](/help/main/c-intro/how-target-works.md#concept_0AE2ED8E9DE64288A8B30FCBF1040934)交付推荐。 向[!DNL Target]发出mbox请求并确定应将推荐内容传递到页面时，将从请求中解析算法所需的[项目键](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md#keys)，或从访客配置文件中查找该键。 [!DNL Target]使用此键检索在先前步骤中计算的推荐，应用更多的动态筛选器，然后呈现适当的[设计](/help/main/c-recommendations/c-design-overview/create-design.md)。
+* **模型服务**：从[!DNL Target]的[全局“Edge”网络](/help/main/c-intro/how-target-works.md#edge-network)交付推荐。 向[!DNL Target]发出mbox请求并确定应将推荐内容传递到页面时，将从请求中解析算法所需的[项目键](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md#keys)，或从访客配置文件中查找该键。 [!DNL Target]使用此键检索在先前步骤中计算的推荐，应用更多的动态筛选器，然后呈现适当的[设计](/help/main/c-recommendations/c-design-overview/create-design.md)。
 
 ## 内容相似度
 

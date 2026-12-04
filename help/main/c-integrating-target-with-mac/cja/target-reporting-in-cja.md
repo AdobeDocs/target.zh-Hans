@@ -37,7 +37,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3cce74b6ae449bda324bab63fe06889b44df3417
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '1868'
 ht-degree: 10%
@@ -69,7 +69,7 @@ ht-degree: 10%
 | 要求 | 详细信息 |
 |---|---|
 | 访问 | 用户和公司都必须有权访问[!DNL Customer Journey Analytics]和[!DNL Target]。 要获得任一解决方案的访问权限，请联系组织的管理员或客户代表。 |
-| [!DNL Target]角色 | 需要[!DNL Target]中的&#x200B;**[!UICONTROL 审批者]**&#x200B;或&#x200B;**[!UICONTROL 编辑者]**&#x200B;角色才能创建具有[!DNL Customer Journey Analytics]报告的[!DNL Target]活动。 有关[Target Standard](/help/main/c-intro/intro.md#section_ACD5EFF17AAB4E979CBEFA0145CCD905)帐户，请参阅[指定角色和权限](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions)。 有关[Target Premium](/help/main/c-intro/intro.md#premium)帐户，请参阅[角色和权限](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#roles-permissions)。 |
+| [!DNL Target]角色 | 需要[!DNL Target]中的&#x200B;**[!UICONTROL 审批者]**&#x200B;或&#x200B;**[!UICONTROL 编辑者]**&#x200B;角色才能创建具有[!DNL Customer Journey Analytics]报告的[!DNL Target]活动。 有关[Target Standard](/help/main/c-intro/intro.md#section_ACD5EFF17AAB4E979CBEFA0145CCD905)帐户，请参阅[指定角色和权限](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions)。 有关[Target Premium](/help/main/c-intro/intro.md#premium)帐户，请参阅[角色和权限](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#terms)。 |
 | [!DNL Adobe Experience Platform]角色 | 用户必须属于[!DNL Adobe Experience Platform]中的角色，才能设置将[!DNL Customer Journey Analytics]作为报表源的[!DNL Target]活动。 有关详细信息，请参阅[在 [!DNL Adobe Experience Platform]](https://experienceleague.adobe.com/zh-hans/docs/platform-learn/getting-started-for-data-architects-and-data-engineers/configure-permissions#add-a-role-in-adobe-experience-platform-requires-a-system-administrator-or-product-admin){target=_blank}中添加角色 |
 | 实施 | 首选实现方法通过[[!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/zh-hans/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank}实现[[!DNL Adobe Experience Platform]](https://experienceleague.adobe.com/zh-hans/docs/experience-platform){target=_blank}和[!DNL Target]。 |
 

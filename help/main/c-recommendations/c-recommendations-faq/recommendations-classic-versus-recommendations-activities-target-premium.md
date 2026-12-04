@@ -30,7 +30,7 @@ topic_v2:
     internal-label: Customer experience
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '629'
 ht-degree: 19%
@@ -57,7 +57,7 @@ ht-degree: 19%
 
 ## 产品建议形式的推荐 {#recs-as-offer}
 
-推荐可包含在[!UICONTROL A/B测试]（包括[!UICONTROL 自动分配]和[!UICONTROL 自动定位]）和[!UICONTROL 体验定位] (XT)活动中。 此功能与其他功能一起，还支持在同一活动内测试和定位推荐和非推荐内容。 有关更多信息，请参阅[将推荐作为产品建议](/help/main/c-recommendations/recommendations-as-an-offer.md)。
+推荐可包含在&#x200B;**[!UICONTROL A/B测试]**（包括&#x200B;**[!UICONTROL 自动分配]**&#x200B;和&#x200B;**[!UICONTROL 自动定位]**）和&#x200B;**[!UICONTROL 体验定位]** (XT)活动中。 此功能与其他功能一起，还支持在同一活动内测试和定位推荐和非推荐内容。 有关更多信息，请参阅[将推荐作为产品建议](/help/main/c-recommendations/recommendations-as-an-offer.md)。
 
 ## 标准 {#criteria-comparison}
 

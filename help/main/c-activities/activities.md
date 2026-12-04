@@ -30,7 +30,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '2762'
 ht-degree: 21%
@@ -63,12 +63,12 @@ ht-degree: 21%
 
 | 元素 | 描述 |
 |--- |--- |
-| [!UICONTROL 显示筛选器]图标<P>![显示筛选器图标](/help/main/assets/icons/Filter.svg) | 通过单击列表顶部附近的&#x200B;**[!UICONTROL 显示筛选器]**&#x200B;图标访问筛选器，以按[!UICONTROL 类型]、[!UICONTROL 状态]、[!UICONTROL 报告Source]、[!UICONTROL 体验编辑器]、[!UICONTROL 量度类型]、[!UICONTROL 决策Source]、[!UICONTROL 活动Source]和[!UICONTROL 属性]筛选活动。<P>您配置的过滤器在当前会话中是持久性的。<P>有关详细信息，请参阅下面的[将筛选器应用到下面的[!UICONTROL 活动]列表](#filters)。 |
-| 搜索字段 | 快速查找活动或减少[!UICONTROL 活动]列表中显示的活动数。 您可以使用下拉列表按[!UICONTROL 活动名称]、[!UICONTROL URL]或[!UICONTROL ID]进行搜索。<P>您配置的搜索选项在当前会话中是永久性的。 |
-| [!UICONTROL 创建活动] | 创建一个活动。<P>有关创建各种活动类型的详细信息，请参阅： <ul><li>[创建[!UICONTROL A/B测试]活动](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md)</li><li>[创建[!UICONTROL 自动分配]活动](/help/main/c-activities/automated-traffic-allocation/create-auto-allocate-activity.md)</li><li>[创建[!UICONTROL 自动定位]活动](/help/main/c-activities/auto-target/create-auto-target.md)</li><li>[创建[!UICONTROL Automated Personalization]活动](/help/main/c-activities/t-automated-personalization/create-ap-activity.md)</li><li>[创建[!UICONTROL 体验定位]活动](/help/main/c-activities/t-experience-target/t-xt-create/xt-create.md)</li><li>[创建活动](/help/main/c-activities/c-multivariate-testing/t-create-multivariate-test/create-multivariate-test.md)</li><li>[创建[!UICONTROL 推荐]活动](/help/main/c-recommendations/recommendations.md)</li></ul>有关每种类型的详细信息，请参阅下面的[活动类型](#types)。 |
-| [!UICONTROL 查看我的实时测试] | （视情况而定）使用[!DNL Coworker]查看您的所有实时活动。 仅当您的组织授予您使用[!DNL Coworker]的权限时，此按钮才会显示在&#x200B;**[!UICONTROL 创建活动]**&#x200B;的左侧。<P>有关详细信息，请参阅[使用活动列表中的同事](#coworker)。 |
-| [!UICONTROL 创建移动设备预览链接]<P>![更多操作菜单](/help/main/assets/icons/MoreVertical.svg) | 使用[移动设备预览链接](https://experienceleague.adobe.com/zh-hans/docs/target-dev/developer/mobile-apps/target-mobile-preview)为移动设备应用程序活动执行简单的端到端QA。<P>单击&#x200B;**更多选项**&#x200B;图标，选择&#x200B;**创建移动设备预览链接**，然后选择要测试在移动设备上的活动。 |
-| 自定义表<P>![自定义表格图标](/help/main/assets/icons/ColumnSetting.svg) | 通过单击页面右上角的&#x200B;**[!UICONTROL 自定义表]**&#x200B;图标，然后选择或取消选择所需的列，更改[!UICONTROL 活动]列表中显示的列。<P>更改将应用于您的帐户，并在您注销[!DNL Target]后保持活动状态。 |
+| **[!UICONTROL 显示筛选器]**&#x200B;图标<P>![显示筛选器图标](/help/main/assets/icons/Filter.svg) | 通过单击列表顶部附近的&#x200B;**[!UICONTROL 显示筛选器]**&#x200B;图标访问筛选器，以按&#x200B;**[!UICONTROL 类型]**、**[!UICONTROL 状态]**、**[!UICONTROL 报告Source]**、**[!UICONTROL 体验编辑器]**、**[!UICONTROL 量度类型]**、**[!UICONTROL 决策Source]**、**[!UICONTROL 活动Source]**&#x200B;和&#x200B;**[!UICONTROL 属性]**&#x200B;筛选活动。<P>您配置的过滤器在当前会话中是持久性的。<P>有关详细信息，请参阅下面的[将筛选器应用到下面的[!UICONTROL 活动]列表](#filters)。 |
+| 搜索字段 | 快速查找活动或减少&#x200B;**[!UICONTROL 活动]**&#x200B;列表中显示的活动数。 您可以使用下拉列表按&#x200B;**[!UICONTROL 活动名称]**、**[!UICONTROL URL]**&#x200B;或&#x200B;**[!UICONTROL ID]**&#x200B;进行搜索。<P>您配置的搜索选项在当前会话中是永久性的。 |
+| **[!UICONTROL 创建活动]** | 创建一个活动。<P>有关创建各种活动类型的详细信息，请参阅： <ul><li>[创建[!UICONTROL A/B测试]活动](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md)</li><li>[创建[!UICONTROL 自动分配]活动](/help/main/c-activities/automated-traffic-allocation/create-auto-allocate-activity.md)</li><li>[创建[!UICONTROL 自动定位]活动](/help/main/c-activities/auto-target/create-auto-target.md)</li><li>[创建[!UICONTROL Automated Personalization]活动](/help/main/c-activities/t-automated-personalization/create-ap-activity.md)</li><li>[创建[!UICONTROL 体验定位]活动](/help/main/c-activities/t-experience-target/t-xt-create/xt-create.md)</li><li>[创建活动](/help/main/c-activities/c-multivariate-testing/t-create-multivariate-test/create-multivariate-test.md)</li><li>[创建[!UICONTROL 推荐]活动](/help/main/c-recommendations/recommendations.md)</li></ul>有关每种类型的详细信息，请参阅下面的[活动类型](#types)。 |
+| **[!UICONTROL 查看我的实时测试]** | （视情况而定）使用[!DNL Coworker]查看您的所有实时活动。 仅当您的组织授予您使用[!DNL Coworker]的权限时，此按钮才会显示在&#x200B;**[!UICONTROL 创建活动]**&#x200B;的左侧。<P>有关详细信息，请参阅[使用活动列表中的同事](#coworker)。 |
+| **[!UICONTROL 创建移动设备预览链接]**<P>![更多操作菜单](/help/main/assets/icons/MoreVertical.svg) | 使用[移动设备预览链接](https://experienceleague.adobe.com/zh-hans/docs/target-dev/developer/mobile-apps/target-mobile-preview)为移动设备应用程序活动执行简单的端到端QA。<P>单击&#x200B;**更多选项**&#x200B;图标，选择&#x200B;**创建移动设备预览链接**，然后选择要测试在移动设备上的活动。 |
+| 自定义表<P>![自定义表格图标](/help/main/assets/icons/ColumnSetting.svg) | 通过单击页面右上角的&#x200B;**[!UICONTROL 自定义表]**&#x200B;图标，然后选择或取消选择所需的列，更改&#x200B;**[!UICONTROL 活动]**&#x200B;列表中显示的列。<P>更改将应用于您的帐户，并在您注销[!DNL Target]后保持活动状态。 |
 | “批量操作”复选框<P>![批量操作图标](/help/main/assets/icons/Rectangle.svg) | 对所有活动或选定活动执行批量操作。<P>有关可用操作的列表（取决于您的权限和活动状态），请参阅下面的[执行快速操作](#quick-actions)。 |
 | **[!UICONTROL 类型]** | 活动类型。 **[!UICONTROL 类型]**&#x200B;列允许您按类型快速识别每个活动。 <ul><li>**AB-M**：手动&#x200B;**[!UICONTROL A/B测试]**</li><li>**AB-AA**： **[!UICONTROL 自动分配]**</li><li>**AB-AT**： **[!UICONTROL 自动定位]**</li><li>**AP**： **[!UICONTROL Automated Personalization]**</li><li>**XT**： **[!UICONTROL 体验定位]**</li><li>**MVT**： **[!UICONTROL 多变量测试]**</li><li>**REC**： **[!UICONTROL 推荐]**</li></ul>有关每种类型的详细信息，请参阅下面的[活动类型](#types)。 |
 | **[!UICONTROL 名称]** | 活动的名称。 单击每个活动名称旁边的&#x200B;**[!UICONTROL 快速信息]**&#x200B;图标（![快速信息图标](/help/main/assets/icons/InfoOutline.svg)）可在弹出卡片中查看有关该活动的更多信息，包括&#x200B;**[!UICONTROL 活动ID]**、**[!UICONTROL 活动目标]**、**[!UICONTROL 活动位置]**、**[!UICONTROL 目标]**&#x200B;和&#x200B;**[!UICONTROL 状态]**。<P>单击每个活动名称旁边的&#x200B;**[!UICONTROL 更多操作]**&#x200B;图标（![更多操作图标](/help/main/assets/icons/MoreSmallList.svg)）以打开一个菜单，允许您对活动执行快速操作。 以下操作可用（取决于您的权限和活动状态）： **[!UICONTROL 编辑]**、**[!UICONTROL 激活]**、**[!UICONTROL 停用]**、**[!UICONTROL 复制]**、**[!UICONTROL 删除]**&#x200B;和&#x200B;**[!UICONTROL 存档]**。<P>有关每个操作的详细信息，请参阅下面的[执行快速操作](#quick-actions)。<P>单击表标题可按名称的字母升序或降序对列表进行排序。 |
@@ -85,7 +85,7 @@ ht-degree: 21%
 
 ## 使用“活动”列表中的同事 {#coworker}
 
-如果您对组织有[!DNL Coworker]的访问权限，则[!UICONTROL 活动]列表提供两个入口点：
+如果您对组织有[!DNL Coworker]的访问权限，则&#x200B;**[!UICONTROL 活动]**&#x200B;列表提供两个入口点：
 
 * **[!UICONTROL 查看我的实时测试]**：让[!DNL Coworker]查看您的实时活动并建议要发运、修复或停止的活动。 如果您没有实时活动，则该按钮将更改为&#x200B;**[!UICONTROL 计划我的下一个测试]**。
 

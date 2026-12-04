@@ -29,7 +29,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1316'
 ht-degree: 14%
@@ -146,7 +146,7 @@ ht-degree: 14%
 
 +++ 在A4T活动中通过重定向选件最大程度地减少流量分配中的差异
 
-在配置了[!UICONTROL Analytics for Target] (A4T)的活动中使用重定向选件时，有限数量的客户报告流量分布的差异程度较高。
+在配置了&#x200B;**[!UICONTROL Analytics for Target]** (A4T)的活动中使用重定向选件时，有限数量的客户报告流量分布的差异程度较高。
 
 请考虑以下事项：
 

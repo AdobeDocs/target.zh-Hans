@@ -25,10 +25,10 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1004'
-ht-degree: 40%
+source-wordcount: '999'
+ht-degree: 39%
 ---
 # 点击跟踪 {#click-tracking}
 
@@ -98,7 +98,7 @@ ht-degree: 40%
 
   ![DOM路径选择器](../assets/click-tracking-5.png)
 
-  有关更多信息，请参阅&#x200B;*可视化体验编辑器选项*&#x200B;中的[使用 DOM 路径浏览元素](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#dom-path)。
+  有关详细信息，请参阅[使用DOM路径浏览元素](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#dom-path)。
 
 * 您可以浏览到其他页面，以跟踪您可能不会更改内容的页面上的点击次数。 此不同的页面必须包含在使用[多页面功能](/help/main/c-experiences/c-visual-experience-composer/multipage-activity.md)的活动中，并且必须在其上实现[!DNL at.js]。
 * 务必选择要跟踪的元素的级别。 例如，指定按钮时，请务必选择链接，而不要选择按钮文本。

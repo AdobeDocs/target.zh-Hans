@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '343'
 ht-degree: 7%
@@ -33,7 +33,7 @@ ht-degree: 7%
 
 >[!ENDSHADEBOX]
 
-使用[!UICONTROL 分类导入器]下载分类后，`post_tnt_action`值可与活动名称匹配。 本页说明了TNT字符串的格式以及如何进行说明。
+使用&#x200B;**[!UICONTROL 分类导入器]**&#x200B;下载分类后，`post_tnt_action`值可与活动名称匹配。 本页说明了TNT字符串的格式以及如何进行说明。
 
 ## 下载分类
 
@@ -50,7 +50,7 @@ TNT字符串的格式取决于活动类型。
 | 标准&#x200B;**[!UICONTROL A/B测试]**&#x200B;和&#x200B;**[!UICONTROL 体验定位]** (XT) | `activityID:experienceID:targettype\|event` |
 | **[!UICONTROL 自动分配]**&#x200B;和&#x200B;**[!UICONTROL 自动定位]** | `activityId:experienceId:targettype:algorithmId\|event` |
 
-`targettype`和`algorithmId`值是[!UICONTROL 自动分配]和[!UICONTROL 自动定位]活动使用的内部标识符。
+`targettype`和`algorithmId`值是&#x200B;**[!UICONTROL 自动分配]**&#x200B;和&#x200B;**[!UICONTROL 自动定位]**&#x200B;活动使用的内部标识符。
 
 `event`值是以下值之一：
 

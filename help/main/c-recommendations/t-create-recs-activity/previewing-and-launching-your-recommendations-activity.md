@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1365'
 ht-degree: 0%
@@ -36,7 +36,7 @@ ht-degree: 0%
 
 >[!ENDSHADEBOX]
 
-在启动活动之前预览推荐可确认结果可用。 这适用于包含[推荐选件](/help/main/c-recommendations/recommendations-as-an-offer.md)的[!UICONTROL 推荐]、[!UICONTROL A/B测试]和[!UICONTROL 体验定位] (XT)活动。 [!DNL Target Recommendations]提供了多种预览推荐的方法。
+在启动活动之前预览推荐可确认结果可用。 这适用于包含[推荐选件](/help/main/c-recommendations/recommendations-as-an-offer.md)的&#x200B;**[!UICONTROL 推荐]**、**[!UICONTROL A/B测试]**&#x200B;和&#x200B;**[!UICONTROL 体验定位]** (XT)活动。 [!DNL Target Recommendations]提供了多种预览推荐的方法。
 
 ## 检查算法状态 {#check-status}
 

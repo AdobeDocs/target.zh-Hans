@@ -16,7 +16,7 @@ feature_v2:
 subfeature_v2:
   - id: ed58f4a1-16eb-4c8c-b505-be9da766a9ec
     internal-label: Recommendations
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '421'
 ht-degree: 62%
@@ -39,7 +39,7 @@ Select要在您的[!DNL Adobe Target Recommendations]活动中使用的[标准](
 
 1. 在[创建新推荐](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md#create-recs-activity)时，在&#x200B;**[!UICONTROL Select标准]**&#x200B;对话框中，找到并选择一个或多个标准。
 
-   您可以使用[!UICONTROL 行业类型]筛选器、[!UICONTROL 页面类型]筛选器和[!UICONTROL 兼容]复选框来筛选条件列表。 这些选项可帮助您找到所需的标准。
+   您可以使用&#x200B;**[!UICONTROL 行业类型]**&#x200B;筛选器、**[!UICONTROL 页面类型]**&#x200B;筛选器和&#x200B;**[!UICONTROL 兼容]**&#x200B;复选框来筛选条件列表。 这些选项可帮助您找到所需的标准。
 
    * **行业类型：**&#x200B;行业类型用于帮助对 [!DNL Recommendations] 标准进行分类。 要更改默认的垂直行业，请单击&#x200B;**[!UICONTROL 推荐]** > **[!UICONTROL 设置]**，然后选择所需的默认&#x200B;**[!UICONTROL 垂直行业]**&#x200B;设置。
    * **页面类型：**&#x200B;页面类型可帮助您对推荐进行分类。 每种页面类型还有一些内置标准，可供您选择。

@@ -18,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '2194'
 ht-degree: 22%
@@ -27,11 +27,11 @@ ht-degree: 22%
 
 >[!BEGINSHADEBOX]
 
-**在此页面上：**&#x200B;了解如何在[!UICONTROL 可视化体验编辑器] (VEC)的&#x200B;**[!UICONTROL 修改]**&#x200B;面板中查看、编辑、删除和添加修改，以及如何使用自定义代码。
+**在此页面上：**&#x200B;了解如何在&#x200B;**[!UICONTROL 可视化体验编辑器]** (VEC)的&#x200B;**[!UICONTROL 修改]**&#x200B;面板中查看、编辑、删除和添加修改，以及如何使用自定义代码。
 
 >[!ENDSHADEBOX]
 
-[!DNL Adobe Target]中的&#x200B;**[!UICONTROL 修改]**&#x200B;面板显示对[!UICONTROL 可视化体验编辑器] (VEC)中的页面所做的所有更改，并允许通过单击页面上的每个元素并[选择操作](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md)进行其他更改。 每个更改都作为单独的操作或元素显示在&#x200B;**[!UICONTROL 修改]**&#x200B;列表中。 修改也可以直接添加到以下类型中： CSS选择器、Mbox和自定义代码。
+[!DNL Adobe Target]中的&#x200B;**[!UICONTROL 修改]**&#x200B;面板显示对&#x200B;**[!UICONTROL 可视化体验编辑器]** (VEC)中的页面所做的所有更改，并允许通过单击页面上的每个元素并[选择操作](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md)进行其他更改。 每个更改都作为单独的操作或元素显示在&#x200B;**[!UICONTROL 修改]**&#x200B;列表中。 修改也可以直接添加到以下类型中： CSS选择器、Mbox和自定义代码。
 
 ## 修改概述 {#modifications-overview}
 

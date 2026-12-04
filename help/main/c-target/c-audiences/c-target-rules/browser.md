@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1117'
 ht-degree: 35%
@@ -27,12 +27,12 @@ ht-degree: 35%
 
 可以定位以下浏览器：
 
-* [!UICONTROL Chrome]
-* [!UICONTROL Firefox]
-* [!UICONTROL Safari]
-* [!UICONTROL Internet Explorer]
-* [!UICONTROL Microsoft Edge]
-* [!UICONTROL Opera]
+* **[!UICONTROL Chrome]**
+* **[!UICONTROL Firefox]**
+* **[!UICONTROL Safari]**
+* **[!UICONTROL Internet Explorer]**
+* **[!UICONTROL Microsoft Edge]**
+* **[!UICONTROL Opera]**
 * [!DNL iPad]
 * [!DNL iPhone]
 
@@ -85,8 +85,8 @@ ht-degree: 35%
 
 选择&#x200B;**[!UICONTROL 类型]**，然后选择“等于”或“不等于”。
 
-* [!UICONTROL 等于]：定位所选的浏览器。
-* [!UICONTROL 不等于]：排除所选的浏览器。
+* **[!UICONTROL 等于]**：定位所选的浏览器。
+* **[!UICONTROL 不等于]**：排除所选的浏览器。
 
 选择一种或多种浏览器。 多个选项之间使用 OR 进行连接。
 
@@ -100,8 +100,8 @@ ht-degree: 35%
 
 选择&#x200B;**[!UICONTROL 语言]**，然后选择“等于”或“不等于”。
 
-* [!UICONTROL 等于]：定位所选的浏览器语言。
-* [!UICONTROL 不等于]：排除所选的浏览器语言。
+* **[!UICONTROL 等于]**：定位所选的浏览器语言。
+* **[!UICONTROL 不等于]**：排除所选的浏览器语言。
 
 选择一种或多种浏览器语言。 多个选项之间使用 OR 进行连接。
 
@@ -125,12 +125,12 @@ ht-degree: 35%
 
 选择&#x200B;**[!UICONTROL 版本]**，然后选择运算符：
 
-* [!UICONTROL 等于]
-* [!UICONTROL 不等于]
-* [!UICONTROL 大于]
+* **[!UICONTROL 等于]**
+* **[!UICONTROL 不等于]**
+* **[!UICONTROL 大于]**
 * 高于或等于
-* [!UICONTROL 小于]
-* [!UICONTROL 小于或等于]
+* **[!UICONTROL 小于]**
+* **[!UICONTROL 小于或等于]**
 
 键入版本号。 在文本字段中只能输入主要版本。 指定的版本包括该版本的任何次要版本。 例如，如果您指定版本10，则还包括版本10.1上的访客。
 
@@ -161,29 +161,29 @@ JavaScript受众是使用[!DNL Target]表达式的旧版受众，已在[!DNL Tar
 
 以后可以使用以下设置：
 
-* **对于浏览器匹配[!DNL Apple]**： [!UICONTROL 移动设备] > [!UICONTROL 设备供应商] [!UICONTROL 匹配] [!DNL Apple]
+* **对于浏览器匹配[!DNL Apple]**： **[!UICONTROL 移动设备]** > **[!UICONTROL 设备供应商]** **[!UICONTROL 匹配]** [!DNL Apple]
 
   ![Apple](/help/main/r-release-notes/assets/apple.png)
 
-* **对于与平板电脑匹配的浏览器**： [!UICONTROL 移动设备] > [!UICONTROL 是平板电脑] > [!UICONTROL true]
+* **对于与平板电脑匹配的浏览器**： **[!UICONTROL 移动设备]** > **[!UICONTROL 是平板电脑]** > **[!UICONTROL true]**
 
   ![移动设备为平板电脑](/help/main/r-release-notes/assets/is-tablet.png)
 
-* **对于与iPad**&#x200B;匹配的浏览器： [!UICONTROL 移动设备] > [!UICONTROL 设备营销名称] [!UICONTROL 匹配] [!DNL iPad]，其中的And容器为[!UICONTROL 移动设备] > [!UICONTROL 是平板电脑]是[!DNL true]
+* **对于与iPad**&#x200B;匹配的浏览器： **[!UICONTROL 移动设备]** > **[!UICONTROL 设备营销名称]** **[!UICONTROL 匹配]** [!DNL iPad]，其中的And容器为&#x200B;**[!UICONTROL 移动设备]** > **[!UICONTROL 是平板电脑]**&#x200B;是[!DNL true]
 
   ![iPad](/help/main/r-release-notes/assets/ipad.png)
 
-* **对于与iPhone**&#x200B;匹配的浏览器： [!UICONTROL 移动设备] > [!UICONTROL 设备营销名称] [!UICONTROL 匹配] [!DNL iPhone]，其中的And容器为[!UICONTROL 移动设备] > [!UICONTROL 是移动电话]是[!DNL true]
+* **对于与iPhone**&#x200B;匹配的浏览器： **[!UICONTROL 移动设备]** > **[!UICONTROL 设备营销名称]** **[!UICONTROL 匹配]** [!DNL iPhone]，其中的And容器为&#x200B;**[!UICONTROL 移动设备]** > **[!UICONTROL 是移动电话]**&#x200B;是[!DNL true]
 
   ![iPhone](/help/main/r-release-notes/assets/iphone.png)
 
 还可以使用许多其他可能的设置，例如，当条件被否定时。 否定条件的示例可能如下所示：
 
-* **对于浏览器与iPhone不匹配**： [!UICONTROL 移动设备] > [!UICONTROL 设备供应商] [!UICONTROL 与具有带有[!UICONTROL 移动设备] > [!UICONTROL 是移动电话]的Or容器的] [!UICONTROL Apple]不匹配[!UICONTROL False]
+* **对于浏览器与iPhone不匹配**： **[!UICONTROL 移动设备]** > **[!UICONTROL 设备供应商]** **[!UICONTROL 与具有带有**&#x200B;[!UICONTROL &#x200B;移动设备&#x200B;]&#x200B;**>**&#x200B;[!UICONTROL &#x200B;是移动电话&#x200B;]&#x200B;**的Or容器的]** **[!UICONTROL Apple]**&#x200B;不匹配&#x200B;**[!UICONTROL False]**
 
   ![不是手机](/help/main/r-release-notes/assets/mobile-phone-false.png)
 
-* **对于浏览器与iPad不匹配**： [!UICONTROL 移动设备] > [!UICONTROL 设备供应商] [!UICONTROL 不匹配带有带有[!UICONTROL 移动设备] > [!UICONTROL 是平板电脑]的Or容器的] [!UICONTROL Apple]为[!UICONTROL false]。
+* **对于浏览器与iPad不匹配**： **[!UICONTROL 移动设备]** > **[!UICONTROL 设备供应商]** **[!UICONTROL 不匹配带有带有**&#x200B;[!UICONTROL &#x200B;移动设备&#x200B;]&#x200B;**>**&#x200B;[!UICONTROL &#x200B;是平板电脑&#x200B;]&#x200B;**的Or容器的]** **[!UICONTROL Apple]**&#x200B;为&#x200B;**[!UICONTROL false]**。
 
   ![不是平板电脑](/help/main/r-release-notes/assets/tablet-false.png)
 

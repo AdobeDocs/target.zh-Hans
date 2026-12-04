@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '569'
 ht-degree: 17%
@@ -32,7 +32,7 @@ ht-degree: 17%
 
 >[!BEGINSHADEBOX]
 
-**在此页面上：**&#x200B;了解如何在[!UICONTROL 可视化体验编辑器] (VEC)中使用页面交付规则，在具有相似结构的页面上包含相同体验。
+**在此页面上：**&#x200B;了解如何在&#x200B;**[!UICONTROL 可视化体验编辑器]** (VEC)中使用页面交付规则，在具有相似结构的页面上包含相同体验。
 
 >[!ENDSHADEBOX]
 
@@ -57,7 +57,7 @@ ht-degree: 17%
 
 1. 按照[活动](/help/main/c-activities/activities.md)中的说明创建或编辑活动。
 
-1. 在[!UICONTROL 可视化体验编辑器] (VEC)中，单击&#x200B;**[!UICONTROL 配置]**&#x200B;图标（![配置图标](/help/main/assets/icons/Setting.svg)），然后选择&#x200B;**[!UICONTROL 页面交付]**。
+1. 在&#x200B;**[!UICONTROL 可视化体验编辑器]** (VEC)中，单击&#x200B;**[!UICONTROL 配置]**&#x200B;图标（![配置图标](/help/main/assets/icons/Setting.svg)），然后选择&#x200B;**[!UICONTROL 页面交付]**。
 
    ![活动](assets/vec_edit_1.png)
 
@@ -99,7 +99,7 @@ ht-degree: 17%
 
 1. 按照[活动](/help/main/c-activities/activities.md)中的说明创建或编辑活动。
 
-1. 要指定显示体验的域，请在[!UICONTROL 可视化体验编辑器]中单击&#x200B;**[!UICONTROL 配置]**&#x200B;图标（![配置图标](/help/main/assets/icons/Setting.svg)），然后选择&#x200B;**[!UICONTROL 页面交付]**。
+1. 要指定显示体验的域，请在&#x200B;**[!UICONTROL 可视化体验编辑器]**&#x200B;中单击&#x200B;**[!UICONTROL 配置]**&#x200B;图标（![配置图标](/help/main/assets/icons/Setting.svg)），然后选择&#x200B;**[!UICONTROL 页面交付]**。
 
 1. 单击&#x200B;**[!UICONTROL 添加规则]** > **[!UICONTROL 域]**。
 

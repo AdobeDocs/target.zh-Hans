@@ -18,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '965'
 ht-degree: 55%
@@ -33,7 +33,7 @@ ht-degree: 55%
 >
 >有关详细信息，请参阅[使用来自Adobe Experience Platform的受众](/help/main/c-target/c-audiences/audiences.md#aep)。
 
-假设您有两个受众：“新访客”和“Chrome 用户”。 在某个特定活动中，您可能想要合并这两个现有受众，以定位使用 Chrome 浏览器的新访客。 您可以在创建活动或编辑现有活动时合并这两个受众，而无需再另外创建一个受众，并将其存储到[!UICONTROL 受众]库中。
+假设您有两个受众：“新访客”和“Chrome 用户”。 在某个特定活动中，您可能想要合并这两个现有受众，以定位使用 Chrome 浏览器的新访客。 您可以在创建活动或编辑现有活动时合并这两个受众，而无需再另外创建一个受众，并将其存储到&#x200B;**[!UICONTROL 受众]**&#x200B;库中。
 
 再比如，您可以定位所有忠诚客户。 例如，您可以包含忠诚度状态的特定[!DNL Audience Manager]受众，并将其与一个由在当前会话中注册了忠诚度计划的用户组成的[!DNL Target]受众合并。 将这两个受众结合起来比创建第三个永久受众更容易。
 
@@ -43,7 +43,7 @@ ht-degree: 55%
 
 ## 创建活动时创建组合受众 {#section_2F1CE9434CC04174B4BA2BFC89B85D77}
 
-在三步引导式工作流中，您可以在活动的“[!UICONTROL 定位]”页面上创建临时组合受众。
+在三步引导式工作流中，您可以在活动的“**[!UICONTROL 定位]**”页面上创建临时组合受众。
 
 1. 创建[活动](/help/main/c-activities/activities.md)时，在&#x200B;**[!UICONTROL 定位]**&#x200B;页面上单击三个垂直省略号，然后单击&#x200B;**[!UICONTROL 替换受众]**。
 
@@ -51,7 +51,7 @@ ht-degree: 55%
 
 1. 在“**[!UICONTROL 选择受众]**”页面上，选中要用作组合受众构建基块的所需受众旁边的复选框。
 
-   使用[!UICONTROL 搜索受众]框缩小所需受众的搜索范围。
+   使用&#x200B;**[!UICONTROL 搜索受众]**&#x200B;框缩小所需受众的搜索范围。
 
    ![步骤结果](assets/combine_multiple_audiences1.png)
 
@@ -61,7 +61,7 @@ ht-degree: 55%
 
 1. （可选）根据需要编辑新创建的组合受众。
 
-   通过[!UICONTROL 编辑受众]对话框，您可以将左侧的其他受众构建块拖放到新的组合受众中。 您还可以添加排除规则和排除受众。
+   通过&#x200B;**[!UICONTROL 编辑受众]**&#x200B;对话框，您可以将左侧的其他受众构建块拖放到新的组合受众中。 您还可以添加排除规则和排除受众。
 
    1. 使用拖放功能将现有部分中的受众添加为第2级构建基块。
 
@@ -69,7 +69,7 @@ ht-degree: 55%
 
       ![combine_multiple_audiences3图像](assets/combine_multiple_audiences3.png)
 
-      请注意，这两个基于浏览器类型的受众之间使用的运算符为“与”。 Select[!UICONTROL 和]下拉列表并将其更改为“或”，以便为使用Firefox或Safari的新访客创建新的组合受众。 务必要避免创建会将所有潜在受众成员都排除在外的规则。 例如，某个人不可能同时使用 Firefox 和 Safari 访问页面。
+      请注意，这两个基于浏览器类型的受众之间使用的运算符为“与”。 Select **[!UICONTROL 和]**&#x200B;下拉列表并将其更改为“或”，以便为使用Firefox或Safari的新访客创建新的组合受众。 务必要避免创建会将所有潜在受众成员都排除在外的规则。 例如，某个人不可能同时使用 Firefox 和 Safari 访问页面。
 
       >[!NOTE]
       >
@@ -93,7 +93,7 @@ ht-degree: 55%
 
 ## 创建用于量度定位的组合受众 {#section_A42E795AFCBD4575809C5942039910F0}
 
-您可以在活动的“[!UICONTROL 目标和设置]”页面上创建一个临时组合受众，以将其用于量度定位。 例如，可以使用组合受众创建基于转化的定位：
+您可以在活动的“**[!UICONTROL 目标和设置]**”页面上创建一个临时组合受众，以将其用于量度定位。 例如，可以使用组合受众创建基于转化的定位：
 
 1. 编辑或创建[活动](/help/main/c-activities/activities.md)时，在&#x200B;**[!UICONTROL 目标和设置]**&#x200B;页面上，为成功量度选择&#x200B;**[!UICONTROL 转化]**，然后选择&#x200B;**[!UICONTROL 已查看Mbox]**&#x200B;作为操作。
 1. 在&#x200B;**[!UICONTROL 搜索 mbox]** 字段中选择所需的 mbox。
@@ -101,7 +101,7 @@ ht-degree: 55%
    ![combine_multiple_audiences4图像](assets/combine_multiple_audiences4.png)
 
 1. 单击齿轮图标，然后单击&#x200B;**[!UICONTROL 添加受众定位]**。
-1. 单击&#x200B;**[!UICONTROL 添加受众/定位条件]**&#x200B;链接，以显示“[!UICONTROL 选择受众]”对话框。
+1. 单击&#x200B;**[!UICONTROL 添加受众/定位条件]**&#x200B;链接，以显示“**[!UICONTROL 选择受众]**”对话框。
 
    ![combine_multiple_audiences5图像](assets/combine_multiple_audiences5.png)
 
@@ -109,9 +109,9 @@ ht-degree: 55%
 
 ## 创建用于报表的组合受众 {#section_4682D342EFBB43C38E54B99B3A1E14CD}
 
-您可以在活动的“[!UICONTROL 目标和设置]”页面上创建一个临时组合受众，以将其用于报表。
+您可以在活动的“**[!UICONTROL 目标和设置]**”页面上创建一个临时组合受众，以将其用于报表。
 
-1. 编辑或创建[活动](/help/main/c-activities/activities.md)时，在&#x200B;**[!UICONTROL 目标和设置]**&#x200B;页面上，单击[!UICONTROL 报表的受众]下的&#x200B;**[!UICONTROL 添加受众]**&#x200B;图标以显示[!UICONTROL 选择受众]页面。
+1. 编辑或创建[活动](/help/main/c-activities/activities.md)时，在&#x200B;**[!UICONTROL 目标和设置]**&#x200B;页面上，单击&#x200B;**[!UICONTROL 报表的受众]**&#x200B;下的&#x200B;**[!UICONTROL 添加受众]**&#x200B;图标以显示&#x200B;**[!UICONTROL 选择受众]**&#x200B;页面。
 
    ![combine_multiple_audiences6图像](assets/combine_multiple_audiences6.png)
 
@@ -121,7 +121,7 @@ ht-degree: 55%
 
 您可以在编辑现有活动时创建临时组合受众。
 
-1. 在“[!UICONTROL 活动]”页面上，将鼠标悬停在所需活动上，然后单击&#x200B;**[!UICONTROL 编辑]**&#x200B;图标。
+1. 在“**[!UICONTROL 活动]**”页面上，将鼠标悬停在所需活动上，然后单击&#x200B;**[!UICONTROL 编辑]**&#x200B;图标。
 
    或
 

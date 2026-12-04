@@ -12,7 +12,7 @@ product_v2:
 feature_v2:
   - id: e8a43148-398f-56c7-9433-6564f96999c2
     internal-label: Reports
-source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '914'
 ht-degree: 59%
@@ -23,11 +23,11 @@ ht-degree: 59%
 
 >[!NOTE]
 >
->此功能仅在[!UICONTROL 表]视图中查看报表时可用。 此功能不可用于使用 [Analytics 作为报表源 (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t) 的活动。
+>此功能仅在&#x200B;**[!UICONTROL 表]**&#x200B;视图中查看报表时可用。 此功能不可用于使用 [Analytics 作为报表源 (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t) 的活动。
 
 ## 解释数据 {#section_62C0D7E76F3D49A7B3C371C82AEF27D5}
 
-下图显示了[!UICONTROL 提升范围和置信度级别]信息：
+下图显示了&#x200B;**[!UICONTROL 提升范围和置信度级别]**&#x200B;信息：
 
 ![平均提升度和置信水平报表](/help/main/c-reports/c-report-settings/assets/lift-screenshot-new.png)
 
@@ -122,6 +122,6 @@ ht-degree: 59%
 在某些情况下，[!DNL Target]不显示提升度范围：
 
 * 对于任何活动，当访问总次数或访客总数少于 30 时。
-* 对于[!UICONTROL 自动分配]活动，在某个体验达到60%的置信度之前，不显示提升度范围。
+* 对于&#x200B;**[!UICONTROL 自动分配]**&#x200B;活动，在某个体验达到60%的置信度之前，不显示提升度范围。
 
 {{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-average-lift-bounds-and-confidence-interval.md}}

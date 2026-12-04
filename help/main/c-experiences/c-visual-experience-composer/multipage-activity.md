@@ -18,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c18d9e03-ac7d-4811-9c92-3e92ddc70ade
     internal-label: Mobile experience
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '374'
 ht-degree: 13%
@@ -59,6 +59,6 @@ ht-degree: 13%
 
    单击&#x200B;**[!UICONTROL 添加页面]** （![添加图标](/help/main/assets/icons/Add.svg) ）以添加其他页面，指定页面名称和URL，然后单击&#x200B;**[!UICONTROL 保存]**。
 
-1. 使用[!UICONTROL 可视化体验编辑器]设计选件在每个页面上的外观。
+1. 使用&#x200B;**[!UICONTROL 可视化体验编辑器]**&#x200B;设计选件在每个页面上的外观。
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-multipage-activity.md}}

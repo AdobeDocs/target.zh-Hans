@@ -35,7 +35,7 @@ topic_v2:
     internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1113'
 ht-degree: 17%
@@ -91,7 +91,7 @@ ht-degree: 17%
 | [使用自动分配的 A/B 活动](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md) | 是 | 请参阅[自动分配和自动锁定活动支持 A4T](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md)。 |
 | [使用自动锁定的 A/B 活动](/help/main/c-activities/auto-target/auto-target-to-optimize.md) | 是 | 自动定位活动支持A4T适用于[!DNL Platform Web SDK]和at.js。 |
 | [体验定位 (XT)](/help/main/c-activities/t-experience-target/experience-target.md) | 是 |  |
-| [多变量测试 (MVT)](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md) | 是 | [!UICONTROL 元素贡献]报表需要一个基于mbox的目标量度。 [!UICONTROL 元素贡献]报表当前不支持[!DNL Analytics]量度。 |
+| [多变量测试 (MVT)](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md) | 是 | **[!UICONTROL 元素贡献]**&#x200B;报表需要一个基于mbox的目标量度。 **[!UICONTROL 元素贡献]**&#x200B;报表当前不支持[!DNL Analytics]量度。 |
 | [Automated Personalization (AP) 活动](/help/main/c-activities/t-automated-personalization/automated-personalization.md) | 否 |  |
 | [推荐活动](/help/main/c-recommendations/recommendations.md) | 是 |  |
 | [使用重定向产品建议的任意活动](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md) | 是 |  |
@@ -110,11 +110,11 @@ A4T报告在[!DNL Target]中可用，它们也可以在[!DNL Analytics]中打开
 
 要在报表的&#x200B;**[!UICONTROL 表视图]**&#x200B;和&#x200B;**[!UICONTROL 图形视图]**&#x200B;之间切换，请单击报表右上角的相应图标。
 
-下图显示了A4T报表的[!UICONTROL 图形视图]，其中[!UICONTROL 报表量度]下拉列表显示了可用的[!DNL Analytics]目标量度：
+下图显示了A4T报表的&#x200B;**[!UICONTROL 图形视图]**，其中&#x200B;**[!UICONTROL 报表量度]**&#x200B;下拉列表显示了可用的[!DNL Analytics]目标量度：
 
 ![A4T报表的图形视图，其报表量度下拉列表在Analytics目标量度列表中打开](assets/a4t_report_graph2.png)
 
-下图显示了 A4T 报表的“[!UICONTROL 表格视图]”：
+下图显示了 A4T 报表的“**[!UICONTROL 表格视图]**”：
 
 ![A4T报表的表视图，其中包含每个体验的独特访客数、转化率、提升度和置信度列](assets/a4t_report_graph1.png)
 

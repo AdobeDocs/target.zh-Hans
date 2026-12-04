@@ -24,9 +24,9 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
-source-wordcount: '2810'
+source-wordcount: '2805'
 ht-degree: 25%
 ---
 # 信息源 {#feeds}
@@ -64,7 +64,7 @@ ht-degree: 25%
 
 ### 信息源列表
 
-[!UICONTROL 馈送]列表（**[!UICONTROL Recommendations]** > **[!UICONTROL 馈送]**）提供了有关您创建的任何馈送的信息。 它包含以下列：
+**[!UICONTROL 馈送]**&#x200B;列表（**[!UICONTROL Recommendations]** > **[!UICONTROL 馈送]**）提供了有关您创建的任何馈送的信息。 它包含以下列：
 
 | 列 | 描述 |
 |---|---|
@@ -233,7 +233,7 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
 
 ### [!DNL Analytics]产品分类 {#section_79E430D2C75443BEBC9AA0916A337E0A}
 
-[!DNL Adobe Analytics]产品分类是唯一可用于推荐的分类。 有关此分类文件的详细信息，请参阅&#x200B;*Analytics组件*&#x200B;指南中的[关于分类](https://experienceleague.adobe.com/docs/analytics/components/classifications/c-classifications.html?lang=zh-Hans)。 推荐需要的所有信息并非都可在当前实施中使用，因此，如果要添加到分类文件，请遵循此用户指南。
+[!DNL Adobe Analytics]产品分类是唯一可用于推荐的分类。 有关此分类文件的详细信息，请参阅[关于分类](https://experienceleague.adobe.com/docs/analytics/components/classifications/c-classifications.html?lang=zh-Hans)。 推荐需要的所有信息并非都可在当前实施中使用，因此，如果要添加到分类文件，请遵循此用户指南。
 
 >[!IMPORTANT]
 >
@@ -316,7 +316,7 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
 
 1. （可选）如果您希望信息源属于某个环境（主机组），请选择该主机组。
 
-   默认情况下，信息源属于所有主机组。 这可确保此信息源中的项目可在任何环境中使用。 有关更多信息，请参阅[主机](/help/main/administrating-target/hosts.md#concept_516BB01EBFBD4449AB03940D31AEB66E)。
+   默认情况下，信息源属于所有主机组。 这可确保此信息源中的项目可在任何环境中使用。 有关更多信息，请参阅[主机](/help/main/administrating-target/hosts.md#hosts)。
 
 1. 单击&#x200B;**[!UICONTROL 保存]**。
 

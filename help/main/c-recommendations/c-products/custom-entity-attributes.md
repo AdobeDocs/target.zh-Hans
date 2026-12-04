@@ -21,10 +21,10 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1347'
-ht-degree: 54%
+source-wordcount: '1341'
+ht-degree: 53%
 ---
 # 自定义实体属性 {#custom-entity-attributes}
 
@@ -71,7 +71,7 @@ ht-degree: 54%
 
 >[!NOTE]
 >
->要将多值属性更改为单值属性，您必须删除目录并上传已更正的产品数据。 删除目录不会删除与您的产品 ID 关联的历史数据。 有关更多信息，请参阅 Adobe Recommendations Classic ** 文档中的[删除系统中的所有项目](/help/main/assets/adobe-recommendations-classic.pdf)。
+>要将多值属性更改为单值属性，您必须删除目录并上传已更正的产品数据。 删除目录不会删除与您的产品 ID 关联的历史数据。 有关详细信息，请参阅[从系统](/help/main/assets/adobe-recommendations-classic.pdf)中删除所有项。
 
 **限制**：
 

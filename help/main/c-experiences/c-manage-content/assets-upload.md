@@ -19,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '266'
 ht-degree: 0%
@@ -28,11 +28,11 @@ ht-degree: 0%
 
 >[!BEGINSHADEBOX]
 
-**在此页面上：**&#x200B;了解如何将图像上传到[!DNL Adobe Target]的[!UICONTROL 图像选件]库，以将其用作活动中的图像选件，以及如何删除不再需要的图像选件或文件夹。
+**在此页面上：**&#x200B;了解如何将图像上传到[!DNL Adobe Target]的&#x200B;**[!UICONTROL 图像选件]**&#x200B;库，以将其用作活动中的图像选件，以及如何删除不再需要的图像选件或文件夹。
 
 >[!ENDSHADEBOX]
 
-上载到[!UICONTROL 图像选件]库的图像会成为活动可以使用的图像选件。 可以删除活动不再需要的图像选件。
+上载到&#x200B;**[!UICONTROL 图像选件]**&#x200B;库的图像会成为活动可以使用的图像选件。 可以删除活动不再需要的图像选件。
 
 ## 将图像选件添加到列表
 
@@ -47,11 +47,11 @@ ht-degree: 0%
 
 删除操作会从库中移除图像选件或文件夹。 要删除图像选件或文件夹，请执行以下操作：
 
-1. （视情况而定）要在[!UICONTROL 卡片视图]和[!UICONTROL 列表视图]之间切换，请单击内容库右上角的[!UICONTROL 卡片视图]图标（![卡片视图图标](/help/main/assets/icons/ViewCard.svg)）或[!UICONTROL 列表视图]图标（![列表视图图标](/help/main/assets/icons/ViewList.svg)）。
+1. （视情况而定）要在&#x200B;**[!UICONTROL 卡片视图]**&#x200B;和&#x200B;**[!UICONTROL 列表视图]**&#x200B;之间切换，请单击内容库右上角的&#x200B;**[!UICONTROL 卡片视图]**&#x200B;图标（![卡片视图图标](/help/main/assets/icons/ViewCard.svg)）或&#x200B;**[!UICONTROL 列表视图]**&#x200B;图标（![列表视图图标](/help/main/assets/icons/ViewList.svg)）。
 1. Select图像选件或文件夹：
 
-   * 在[!UICONTROL 卡片视图]中，将鼠标悬停在图像选件或文件夹上，然后单击&#x200B;**[!UICONTROL Select]**&#x200B;图标（![Select图标](/help/main/assets/icons/CheckmarkCircleOutline.svg)）。
-   * 在[!UICONTROL 列表视图]中，单击列表左侧的缩略图。
+   * 在&#x200B;**[!UICONTROL 卡片视图]**&#x200B;中，将鼠标悬停在图像选件或文件夹上，然后单击&#x200B;**[!UICONTROL Select]**&#x200B;图标（![Select图标](/help/main/assets/icons/CheckmarkCircleOutline.svg)）。
+   * 在&#x200B;**[!UICONTROL 列表视图]**&#x200B;中，单击列表左侧的缩略图。
 
 1. 单击&#x200B;**[!UICONTROL 删除]**&#x200B;图标（![删除图标](/help/main/assets/icons/DeleteOutline.svg)）。
 

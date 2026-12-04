@@ -50,12 +50,12 @@ ht-degree: 9%
 
 | 实现类型 | 提供的信息 |
 |---|---|
-| [客户端](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/overview) | 使用[!DNL Adobe Experience Platform Web SDK]或[!DNL Target Web SDK] (at.js)的实现。 |
-| [服务器端](https://experienceleague.adobe.com/en/docs/target-dev/developer/server-side/server-side-overview) | 使用Node.js、Java、.NET和Python SDK进行实施。 |
-| [混合](https://experienceleague.adobe.com/en/docs/target-dev/developer/hybrid-overview) | 结合使用客户端和服务器端实施的实施。 |
-| [推荐](https://experienceleague.adobe.com/en/docs/target-dev/developer/recommendations) | [!DNL Recommendations]的实现，一个[Target Premium](/help/main/c-intro/intro.md#premium)产品。 |
-| [移动应用](https://experienceleague.adobe.com/en/docs/target-dev/developer/mobile-apps/overview) | 使用[!DNL Adobe Experience Platform Mobile] SDK实施。 |
-| [电子邮件](https://experienceleague.adobe.com/en/docs/target-dev/developer/implement-email/overview) | 电子邮件中[!DNL Target]的实现。 |
+| [客户端](https://experienceleague.adobe.com/zh-hans/docs/target-dev/developer/client-side/overview) | 使用[!DNL Adobe Experience Platform Web SDK]或[!DNL Target Web SDK] (at.js)的实现。 |
+| [服务器端](https://experienceleague.adobe.com/zh-hans/docs/target-dev/developer/server-side/server-side-overview) | 使用Node.js、Java、.NET和Python SDK进行实施。 |
+| [混合](https://experienceleague.adobe.com/zh-hans/docs/target-dev/developer/hybrid-overview) | 结合使用客户端和服务器端实施的实施。 |
+| [推荐](https://experienceleague.adobe.com/zh-hans/docs/target-dev/developer/recommendations) | [!DNL Recommendations]的实现，一个[Target Premium](/help/main/c-intro/intro.md#premium)产品。 |
+| [移动应用](https://experienceleague.adobe.com/zh-hans/docs/target-dev/developer/mobile-apps/overview) | 使用[!DNL Adobe Experience Platform Mobile] SDK实施。 |
+| [电子邮件](https://experienceleague.adobe.com/zh-hans/docs/target-dev/developer/implement-email/overview) | 电子邮件中[!DNL Target]的实现。 |
 
 有关详细信息，请参阅[Adobe Target开发人员指南](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=zh-Hans){target=_blank}。 有关可用的API，请参阅[Adobe Target SDK和API入门](/help/main/api/api-overview.md#get-started-api)。
 

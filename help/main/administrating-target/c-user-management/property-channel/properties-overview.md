@@ -2,7 +2,7 @@
 keywords: 添加用户;项目;用户组;属性;工作区;管理属性;属性;at_property;角色;权限
 description: 了解如何将用户添加到Adobe Target；创建工作区、用户组和属性；更新实施；以及指定角色和权限。
 title: 配置企业权限
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
 feature: Administration & Configuration
 role: Admin
 level: Intermediate, Experienced
@@ -83,7 +83,7 @@ ht-degree: 21%
 使用新的&#x200B;**[!UICONTROL 属性]**&#x200B;功能时，必须在[!DNL Adobe Admin Console for Enterprise]中执行所有用户管理。 [!DNL Target]中的所有现有用户都将从[!DNL Target]迁移到[!DNL Admin Console for Enterprise]。
 
 1. [在Admin Console](#access-console)中，单击页面顶部的&#x200B;**[!UICONTROL 用户]**&#x200B;选项卡> **[!UICONTROL 添加用户]**&#x200B;以创建新用户或编辑现有用户。
-1. 按照[在Experience Cloud中管理用户和组](https://helpx.adobe.com/enterprise/help/users.html)中的说明操作。
+1. 按照[在Experience Cloud中管理用户和组](https://helpx.adobe.com/cn/enterprise/help/users.html)中的说明操作。
 
 ## 步骤2：创建工作区（产品配置文件） {#create-workspace}
 
@@ -103,7 +103,7 @@ ht-degree: 21%
 
    * **新工作区（产品配置文件）：**&#x200B;要开始利用新权限功能，请在[!DNL Admin Console for Enterprise]内创建新工作区，并将[!DNL Target]属性分配给工作区。
 
-1. 按照[创建和管理产品配置](https://helpx.adobe.com/enterprise/help/manage-products-and-configurations.html)中的说明进行操作。
+1. 按照[创建和管理产品配置](https://helpx.adobe.com/cn/enterprise/help/manage-products-and-configurations.html)中的说明进行操作。
 
 >[!NOTE]
 >
@@ -111,7 +111,7 @@ ht-degree: 21%
 
 ### 获取工作区ID {#workspace-id}
 
-必须传递工作区ID才能使用[Target API](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html){target=_blank}中的企业权限。
+必须传递工作区ID才能使用[Target API](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html?lang=zh-Hans){target=_blank}中的企业权限。
 
 1. 在[Adobe Admin Console](https://adminconsole.adobe.com)中，单击&#x200B;**[!UICONTROL 产品]**&#x200B;选项卡，然后单击左侧菜单中的产品以显示PLC （工作区）列表。
 1. 单击所需的PLC（工作区），然后在URL中找到“配置文件”ID，如下所示。
@@ -123,7 +123,7 @@ ht-degree: 21%
 可以创建用户组，例如开发人员、分析人员、营销人员、执行人员等，然后可以在多个Adobe产品和工作区之间分配权限。 为新的团队成员分配跨不同Adobe产品的所有适当权限，就像将团队成员添加到特定用户组一样简单。
 
 1. 在Admin Console中，单击页面顶部的&#x200B;**[!UICONTROL 用户]**&#x200B;选项卡> **[!UICONTROL 用户组]**&#x200B;以创建新用户组或编辑现有用户组。
-1. 按照[管理产品配置的用户和组](https://helpx.adobe.com/enterprise/help/manage-products-and-configurations.html)中的说明操作。
+1. 按照[管理产品配置的用户和组](https://helpx.adobe.com/cn/enterprise/help/manage-products-and-configurations.html)中的说明操作。
 
 ## 步骤4：创建属性 {#create-properties}
 
@@ -160,7 +160,7 @@ ht-degree: 21%
 
 1. 使用在上一步中获得的实现代码更新[!DNL Target]实现。 有几种方法可更新[!DNL Target]实现。 例如，对于网页，可以使用以下方法：
 
-   * **通过[!DNL Adobe Experience Platform]：**&#x200B;内标记中的“自定义参数”了解更多信息，请参阅[添加Mbox参数](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/adobe/target/overview.html?lang=en#add-mbox-params)。
+   * **通过[!DNL Adobe Experience Platform]：**&#x200B;内标记中的“自定义参数”了解更多信息，请参阅[添加Mbox参数](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/adobe/target/overview.html?lang=zh-Hans#add-mbox-params)。
    * **通过targetPageParamsAll()函数：**&#x200B;将以下代码置于`<head>`标记中的at.js引用上方。
 
      ```javascript
@@ -191,7 +191,7 @@ ht-degree: 21%
 
 1. 使用&#x200B;**[!UICONTROL 产品角色]**&#x200B;列中每个用户的下拉列表，Select所需的权限角色（审批者、编辑者、观察者或发布者）。 有关每个角色的描述，请参阅[术语和定义](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#terms)。
 
-有关详细信息，请参阅[在Admin Console中管理产品权限和角色](https://helpx.adobe.com/enterprise/help/manage-permissions-and-roles.html)。
+有关详细信息，请参阅[在Admin Console中管理产品权限和角色](https://helpx.adobe.com/cn/enterprise/help/manage-permissions-and-roles.html)。
 
 ## 培训视频 {#training-videos}
 

@@ -72,7 +72,7 @@ ht-degree: 19%
 
 [!DNL Target Standard]帐户的用户和权限在[!DNL Adobe Admin Console]中进行管理。 [!DNL Target] UI列出了当前用户，但在Admin Console中添加和管理了用户。
 
-有关管理用户和权限的详细信息，请参阅[管理产品和配置文件](https://helpx.adobe.com/enterprise/using/manage-products-and-profiles.html)。
+有关管理用户和权限的详细信息，请参阅[管理产品和配置文件](https://helpx.adobe.com/cn/enterprise/using/manage-products-and-profiles.html)。
 
 开始使用[!DNL Adobe Target]时，[!DNL Adobe Experience Cloud]帐户中会预填充ID（以Adobe.com结尾）。 这些ID是[!DNL Adobe]团队的成员，以便他们能够协助处理新帐户和使用[!DNL Adobe Target]。 要获取帮助，请按常规方式联系Adobe团队。
 
@@ -102,14 +102,14 @@ ht-degree: 19%
 必须在 [!DNL Adobe Admin Console for Enterprise] 中执行所有用户管理。 [!DNL Target]中的所有现有用户都将从[!DNL Target]迁移到[!DNL Admin Console for Enterprise]。
 
 1. [在Admin Console](#access)中，单击&#x200B;**[!UICONTROL 用户]** > **[!UICONTROL 用户]**&#x200B;以创建新用户或编辑现有用户。
-1. 按照[在Experience Cloud中管理用户和组](https://helpx.adobe.com/enterprise/help/users.html)中的说明操作。
+1. 按照[在Experience Cloud中管理用户和组](https://helpx.adobe.com/cn/enterprise/help/users.html)中的说明操作。
 
 ## 创建用户组 {#user-groups}
 
 可以创建用户组，例如开发人员、分析人员、营销人员、执行人员等，然后可以在多个[!DNL Adobe]产品和工作区之间分配权限。 为团队成员分配跨不同[!DNL Adobe]产品的所有适当权限与将团队成员添加到特定用户组一样简单。
 
 1. [在Admin Console](#access)中，单击&#x200B;**[!UICONTROL 用户]** > **[!UICONTROL 用户组]**&#x200B;以创建新用户组或编辑现有用户组。
-1. 按照[在Experience Cloud中管理用户和组](https://helpx.adobe.com/enterprise/help/users.html)中的说明操作。
+1. 按照[在Experience Cloud中管理用户和组](https://helpx.adobe.com/cn/enterprise/help/users.html)中的说明操作。
 
 ## 指定角色和权限 {#roles-permissions}
 
@@ -135,7 +135,7 @@ ht-degree: 19%
    | **[!UICONTROL 观察者]** | 可以查看活动，但不能创建或编辑活动。 |
    | **[!UICONTROL 发布者]** | 与&#x200B;**[!UICONTROL 观察者]**&#x200B;角色类似（可以查看活动，但不能创建或编辑活动）。 但是，**[!UICONTROL 发布者]**&#x200B;角色具有激活活动的附加权限。 |
 
-有关详细信息，请参阅[在Admin Console中管理产品权限和角色](https://helpx.adobe.com/enterprise/help/manage-permissions-and-roles.html)。
+有关详细信息，请参阅[在Admin Console中管理产品权限和角色](https://helpx.adobe.com/cn/enterprise/help/manage-permissions-and-roles.html)。
 
 ## 用户管理疑难解答 {#troubleshoot-user-management}
 

@@ -2,7 +2,7 @@
 keywords: 推荐；实施推荐；客户端代码；身份验证令牌；垂直行业；筛选不兼容模式；默认主机组；缩览图基本；生成身份验证令牌；身份验证令牌；
 description: 了解如何为Adobe Target推荐配置设置。
 title: 配置“推荐”设置
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
 feature: Administration & Configuration
 role: Admin
 level: Intermediate
@@ -57,4 +57,4 @@ ht-degree: 4%
 * 缩览图基本URL
 * 自定义属性键
 
-有关详细信息，请参阅[计划和实施推荐](https://experienceleague.adobe.com/en/docs/target-dev/developer/recommendations){target=_blank}。
+有关详细信息，请参阅[计划和实施推荐](https://experienceleague.adobe.com/zh-hans/docs/target-dev/developer/recommendations){target=_blank}。

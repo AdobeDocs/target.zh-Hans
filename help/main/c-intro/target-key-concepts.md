@@ -145,7 +145,7 @@ ht-degree: 20%
 |---|---|
 | 可重用受众 | 可以为任何活动选择。 对某个可重用受众进行更改时，该受众在使用它的所有活动中也会发生相应的更改。 |
 | 自定义区段 | 也称为特定于营销活动的区段。 特定于Target Classic中的活动。 创建为营销活动的一部分，无法在其他营销活动中重复使用。 |
-| 共享受众 | 可以在[!DNL Adobe Experience Cloud]解决方案之间共享。 有关示例，请参阅[受众](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html??lang=zh-Hans)。 |
+| 共享受众 | 可以在[!DNL Adobe Experience Cloud]解决方案之间共享。 有关示例，请参阅[受众](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html?lang=zh-Hans&?lang=zh-Hans)。 |
 
 有关访客配置文件如何跟踪网站访客信息的信息，请参阅[访客配置文件](/help/main/c-target/c-visitor-profile/visitor-profile.md)。
 

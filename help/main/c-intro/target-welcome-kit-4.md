@@ -69,7 +69,7 @@ ht-degree: 11%
 
 **很高兴知道：** [!DNL Target]是一个开放而无特定要求的平台，它与不同的技术配合得都很好，因此CRM或购买的数据可以通过多种不同的方式添加。 这允许选择最适合组织的方法。
 
-有关详细信息，请参阅将数据导入Target的[方法](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html){target=_blank}。
+有关详细信息，请参阅将数据导入Target的[方法](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html?lang=zh-Hans){target=_blank}。
 
 +++
 

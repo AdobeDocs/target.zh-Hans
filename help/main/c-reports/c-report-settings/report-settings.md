@@ -154,7 +154,7 @@ ht-degree: 14%
 
    Select要用于报表的环境（主机组）。 有关更多信息，请参阅[主机](/help/main/administrating-target/hosts.md#hosts)。
 
-   如果贵组织使用[Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/landing/home.html){target=_blank} (AEP)将指标数据发送到[!DNL Target]，则AEP数据流中的环境必须与[!DNL Target]报表设置中的环境匹配。
+   如果贵组织使用[Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/landing/home.html?lang=zh-Hans){target=_blank} (AEP)将指标数据发送到[!DNL Target]，则AEP数据流中的环境必须与[!DNL Target]报表设置中的环境匹配。
 
    +++
 

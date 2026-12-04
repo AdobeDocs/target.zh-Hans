@@ -144,7 +144,7 @@ ht-degree: 8%
 
 ### 公告
 
-公告会提醒用户发生中断事件和维护事件。 [Adobe Status](https://status.adobe.com/)页面上提供了更深入的信息。
+公告会提醒用户发生中断事件和维护事件。 [Adobe Status](https://status.adobe.com/zh-cn/)页面上提供了更深入的信息。
 
 ### 配置通知和公告
 

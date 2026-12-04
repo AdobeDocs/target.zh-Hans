@@ -72,6 +72,6 @@ ht-degree: 15%
 
 * **Adobe Target主页：** [!DNL Adobe Target]的功能及最新成功案例。 有关详细信息，请参阅[Adobe Target](https://www.adobe.com/cn/marketing/target.html)。
 * **Adobe Target博客：**&#x200B;最新新闻、提示和成功案例。 有关详细信息，请参阅[目标博客](https://blog.adobe.com/en/topics/target)。
-* **Experience League：**&#x200B;启动体验业务的指南、活动和培训，以及访问[!DNL Target]社区以获取答案。 有关详细信息，请参阅[Adobe Experience League主页](https://experienceleague.adobe.com/#home)。
+* **Experience League：**&#x200B;启动体验业务的指南、活动和培训，以及访问[!DNL Target]社区以获取答案。 有关详细信息，请参阅[Adobe Experience League主页](https://experienceleague.adobe.com/zh-hans#home)。
 
 {{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-9.md}}

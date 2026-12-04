@@ -62,8 +62,8 @@ ht-degree: 15%
 
 | 版本 | 文档 |
 |---|---|
-| [!DNL AEM] as a Cloud Service | [与Adobe Target集成](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/sites/integrations/integrating-adobe-target){target=_blank} |
-| Adobe Developer | 使用Adobe I/O与Adobe Target集成[&#128279;](https://experienceleague.adobe.com/docs/experience-manager-65/administering/integration/integration-target-ims-adobe-io.html){target=_blank} |
+| [!DNL AEM] as a Cloud Service | [与Adobe Target集成](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-cloud-service/content/sites/integrations/integrating-adobe-target){target=_blank} |
+| Adobe Developer | 使用Adobe I/O与Adobe Target集成[&#128279;](https://experienceleague.adobe.com/docs/experience-manager-65/administering/integration/integration-target-ims-adobe-io.html?lang=zh-Hans){target=_blank} |
 | [!DNL AEM] 6.5 | [选择加入Adobe Analytics和Adobe Target](https://experienceleague.adobe.com/docs/experience-manager-65/administering/integration/opt-in.html?lang=zh-Hans){target=_blank} |
 
 ### 第 2 步：创建体验片段
@@ -91,7 +91,7 @@ ht-degree: 15%
 
 | 版本 | 文档 |
 |---|---|
-| [!DNL AEM] as a Cloud Service | [将[!UICONTROL 体验片段]导出到Adobe Target](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/sites/integrations/experience-fragments-target?lang=en){target=_blank} |
+| [!DNL AEM] as a Cloud Service | [将[!UICONTROL 体验片段]导出到Adobe Target](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-cloud-service/content/sites/integrations/experience-fragments-target?lang=en){target=_blank} |
 | [!DNL AEM] 6.5 | [将体验片段导出到Target](https://experienceleague.adobe.com/docs/experience-manager-65/administering/integration/experience-fragments-target.html?lang=zh-Hans){target=_blank} |
 
 ## 在[!DNL Target]活动中使用[!UICONTROL 体验片段] {#section_17CE4BE6B2B74CCEBAE0C68DEB84ABB9}
@@ -188,6 +188,6 @@ ht-degree: 15%
 >
 >已删除在4:54讨论的[!DNL AEM]深层链接功能。
 
-有关更多详细信息，请参阅[在Adobe Target](https://experienceleague.adobe.com/docs/experience-manager-learn/sites/personalization/experience-fragment-target-offer-feature-video-use.html)中使用[!UICONTROL 体验片段]。
+有关更多详细信息，请参阅[在Adobe Target](https://experienceleague.adobe.com/docs/experience-manager-learn/sites/personalization/experience-fragment-target-offer-feature-video-use.html?lang=zh-Hans)中使用[!UICONTROL 体验片段]。
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-aem-experience-fragments-aem.md}}

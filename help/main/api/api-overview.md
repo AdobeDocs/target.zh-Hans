@@ -50,4 +50,4 @@ ht-degree: 5%
 * 报表API
 * 推荐API
 
-有关详细信息，请参阅[Target API概述](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/before-implement/considerations-before-you-implement-target.html){target=_blank}。
+有关详细信息，请参阅[Target API概述](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/before-implement/considerations-before-you-implement-target.html?lang=zh-Hans){target=_blank}。

@@ -37,7 +37,7 @@ ht-degree: 7%
 
 ## 下载分类
 
-可以从管理工具[分类导入器](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/c-working-with-saint.html)下载A4T/TNT字符串的分类。 该变量在导出列表中称为“TNT”。 下载的数据包括活动、体验等的友好名称。
+可以从管理工具[分类导入器](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/c-working-with-saint.html?lang=zh-Hans)下载A4T/TNT字符串的分类。 该变量在导出列表中称为“TNT”。 下载的数据包括活动、体验等的友好名称。
 
 此查找文件对于接收[!DNL Adobe]的点击流数据馈送的客户非常有用。 该文件为 `post_tnt` 和 `post_tnt_action` 列提供了友好名称。
 
@@ -65,6 +65,6 @@ TNT字符串的格式取决于活动类型。
 
 ## 导入分类文件
 
-可以使用[浏览器导入](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/browser-import.html?lang=en)或[FTP导入](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/import-file.html?lang=en)，经常从UI导入分类文件。 也可以联系工程技术服务部门，以便在获取点击流数据馈送的同时获取该文件作为查询表。
+可以使用[浏览器导入](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/browser-import.html?lang=zh-Hans)或[FTP导入](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/import-file.html?lang=zh-Hans)，经常从UI导入分类文件。 也可以联系工程技术服务部门，以便在获取点击流数据馈送的同时获取该文件作为查询表。
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-classifications.md}}

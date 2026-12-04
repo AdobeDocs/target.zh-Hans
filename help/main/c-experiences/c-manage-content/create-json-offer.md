@@ -50,7 +50,7 @@ ht-degree: 3%
 
 * JSON选件当前仅适用于&#x200B;**[!UICONTROL A/B测试]**、**[!UICONTROL Automated Personalization]** (AP)和&#x200B;**[!UICONTROL 体验定位]** (XT)活动。
 * JSON选件只能在[基于表单的活动](/help/main/c-experiences/form-experience-composer.md)中使用。
-* 可以使用[服务器端API和Mobile Node.js、Java、.NET和Python SDK](https://experienceleague.adobe.com/en/docs/target-dev/developer/server-side/server-side-overview){target=_blank}直接检索JSON选件。
+* 可以使用[服务器端API和Mobile Node.js、Java、.NET和Python SDK](https://experienceleague.adobe.com/zh-hans/docs/target-dev/developer/server-side/server-side-overview){target=_blank}直接检索JSON选件。
 * 在浏览器中，只能通过[getOffer()](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffer){target=_blank}，使用at.js 1.2.3或更高版本通过筛选`setJson`操作上的操作来检索JSON选件。
 * JSON 选件可作为原生 JSON 对象而不是字符串来交付。 这些对象的使用者不再需要将它们作为字符串处理并将其转换为JSON对象。
 * 与其他选件不同（例如HTML选件），JSON选件不会自动应用，因为它们是非可视化的。 开发人员必须编写代码以明确获取[getOffer()](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffer){target=_blank}的选件。

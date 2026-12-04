@@ -108,11 +108,11 @@ ht-degree: 17%
 
 ### 客户端
 
-通过客户端实施，[!DNL Target]将与某个活动关联的体验直接提供给客户端浏览器。 浏览器将决定要显示的体验，然后显示该体验。 可以使用WYSIWYG编辑器、**[!UICONTROL 可视化体验编辑器]** (VEC)或非可视化界面（**[!UICONTROL 基于表单的体验编辑器]**）创建体验。 [了解更多](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html){target=_blank}。
+通过客户端实施，[!DNL Target]将与某个活动关联的体验直接提供给客户端浏览器。 浏览器将决定要显示的体验，然后显示该体验。 可以使用WYSIWYG编辑器、**[!UICONTROL 可视化体验编辑器]** (VEC)或非可视化界面（**[!UICONTROL 基于表单的体验编辑器]**）创建体验。 [了解更多](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=zh-Hans){target=_blank}。
 
 ### 服务器端
 
-在服务器端实现中，客户端设备通过服务器提出体验请求，服务器将该请求发送给[!DNL Target]，[!DNL Target]将响应发送回服务器，服务器决定将哪个体验提供给客户端设备以供其呈现。 体验不需要显示在浏览器中。 它可以通过电子邮件或网亭显示，也可以通过语音助手显示，或者通过某些其他非可视化体验或非基于浏览器的设备显示。 由于服务器位于客户端和[!DNL Target]之间，因此当需要更大的控制和安全性或需要在服务器上运行复杂的后端进程时，这种类型的实施也是非常理想的。 [了解更多](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html){target=_blank}。
+在服务器端实现中，客户端设备通过服务器提出体验请求，服务器将该请求发送给[!DNL Target]，[!DNL Target]将响应发送回服务器，服务器决定将哪个体验提供给客户端设备以供其呈现。 体验不需要显示在浏览器中。 它可以通过电子邮件或网亭显示，也可以通过语音助手显示，或者通过某些其他非可视化体验或非基于浏览器的设备显示。 由于服务器位于客户端和[!DNL Target]之间，因此当需要更大的控制和安全性或需要在服务器上运行复杂的后端进程时，这种类型的实施也是非常理想的。 [了解更多](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html?lang=zh-Hans){target=_blank}。
 
 ### 混合实现
 

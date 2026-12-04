@@ -57,7 +57,7 @@ ht-degree: 4%
 
 ## 开始之前 {#before-you-begin}
 
-A4T必须为[实现才能与A/B测试和体验定位活动](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md)一起使用。 当使用`analyticsLogging = client_side`时，`sessionId`值还必须传递给[!DNL Analytics]。 有关详细信息，请参阅[Analytics for Target (A4T)报表](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html){target=_blank}。
+A4T必须为[实现才能与A/B测试和体验定位活动](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md)一起使用。 当使用`analyticsLogging = client_side`时，`sessionId`值还必须传递给[!DNL Analytics]。 有关详细信息，请参阅[Analytics for Target (A4T)报表](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html?lang=zh-Hans){target=_blank}。
 
 ## 设置活动 {#set-up-activity}
 
@@ -189,7 +189,7 @@ A4T必须为[实现才能与A/B测试和体验定位活动](/help/main/c-integra
 
 当[!DNL Analytics]是&#x200B;**[!UICONTROL 自动定位]**&#x200B;活动的数据源时，会话在六小时后结束。 六小时后发生的转化不计算在内。
 
-有关详细信息，请参阅[归因模型和回顾时间范围](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/attribution/models.html)。
+有关详细信息，请参阅[归因模型和回顾时间范围](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/attribution/models.html?lang=zh-Hans)。
 
 +++
 

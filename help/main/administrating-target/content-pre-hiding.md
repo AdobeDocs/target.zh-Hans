@@ -56,7 +56,7 @@ ht-degree: 0%
 
 1. 如果需要，请更新&#x200B;**[!UICONTROL 预隐藏超时]**（以秒为单位）。
 1. 单击&#x200B;**[!UICONTROL 保存]**&#x200B;以将闪烁管理设置应用于实例。
-1. 单击&#x200B;**[!UICONTROL 下载]**，然后将文件添加到页面`<head>`，以便它在[!DNL at.js]或[!DNL Web SDK]之前加载。 有关完整的实施说明，请参阅[内容预隐藏SDK](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/prehide-sdk)。
+1. 单击&#x200B;**[!UICONTROL 下载]**，然后将文件添加到页面`<head>`，以便它在[!DNL at.js]或[!DNL Web SDK]之前加载。 有关完整的实施说明，请参阅[内容预隐藏SDK](https://experienceleague.adobe.com/zh-hans/docs/target-dev/developer/client-side/prehide-sdk)。
 
    ![](assets/content-pre-hiding-2.png)
 

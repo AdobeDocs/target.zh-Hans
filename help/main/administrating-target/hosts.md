@@ -105,7 +105,7 @@ ht-degree: 6%
 
 >[!IMPORTANT]
 >
->**安全最佳实践：**&#x200B;当使用[!DNL Target]的ubox功能时，此还控制[重定向器](https://experienceleague.adobe.com/docs/target-dev/developer/implement-email/working-with-redirectors.html){target=_blank}可以导航到的域的列表。 当ubox是实施的一部分时，添加任何需要重定向的域。 如果未指定允许列表，[!DNL Adobe]将无法验证重定向URL并防止潜在的恶意重定向。
+>**安全最佳实践：**&#x200B;当使用[!DNL Target]的ubox功能时，此还控制[重定向器](https://experienceleague.adobe.com/docs/target-dev/developer/implement-email/working-with-redirectors.html?lang=zh-Hans){target=_blank}可以导航到的域的列表。 当ubox是实施的一部分时，添加任何需要重定向的域。 如果未指定允许列表，[!DNL Adobe]将无法验证重定向URL并防止潜在的恶意重定向。
 >
 >允许列表的优先级高于环境。 在使用“主机”功能之前，请清除所有主机，以便主机列表中只显示该允许列表允许的主机。 然后，可以将主机移到所需的环境中。
 

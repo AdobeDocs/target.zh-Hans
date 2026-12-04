@@ -14,7 +14,7 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: fc950ec2e0a310083200c85bfbfa5a8c977b094a
 workflow-type: tm+mt
 source-wordcount: '95'
 ht-degree: 11%
@@ -23,7 +23,7 @@ ht-degree: 11%
 
 此信息可帮助您管理[!DNL Adobe Target]，包括可视化体验编辑器(VEC)、报表、Scene7配置、实现、主机、环境、响应令牌和用户的配置设置。
 
-要访问[!UICONTROL 管理]菜单项，请单击顶部菜单栏中的&#x200B;**[!UICONTROL 管理]**，然后单击左侧的所需选项卡：
+要访问&#x200B;**[!UICONTROL 管理]**&#x200B;菜单项，请单击顶部菜单栏中的&#x200B;**[!UICONTROL 管理]**，然后单击左侧的所需选项卡：
 
 * [可视化体验编辑器](/help/main/administrating-target/visual-experience-composer-set-up.md)
 * [报表](/help/main/administrating-target/reporting.md)
@@ -33,6 +33,6 @@ ht-degree: 11%
 * [主机](/help/main/administrating-target/hosts.md)
 * [环境](/help/main/administrating-target/environments.md)
 * [响应令牌](/help/main/administrating-target/response-tokens.md)
-* [用户](/help/main/administrating-target/c-user-management/user-management.md)
+* [用户](/help/main/administrating-target/c-user-management/c-user-management/user-management.md)
 
 ![Adobe Target管理菜单](/help/main/administrating-target/assets/administration.png)

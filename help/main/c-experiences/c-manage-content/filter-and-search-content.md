@@ -19,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '373'
 ht-degree: 0%
@@ -28,15 +28,15 @@ ht-degree: 0%
 
 >[!BEGINSHADEBOX]
 
-**在此页面上：**&#x200B;了解如何在[!DNL Adobe Target]的[!UICONTROL 选件]库中按关键字搜索代码选件和图像选件，以及如何使用过滤器优化结果。
+**在此页面上：**&#x200B;了解如何在[!DNL Adobe Target]的&#x200B;**[!UICONTROL 选件]**&#x200B;库中按关键字搜索代码选件和图像选件，以及如何使用过滤器优化结果。
 
 >[!ENDSHADEBOX]
 
-可按关键字搜索[!DNL Adobe Target]的[!UICONTROL 选件]库，以查找代码选件和图像选件。 然后，筛选条件优化结果。
+可按关键字搜索[!DNL Adobe Target]的&#x200B;**[!UICONTROL 选件]**&#x200B;库，以查找代码选件和图像选件。 然后，筛选条件优化结果。
 
 ## 按关键字搜索代码选件
 
-在[!UICONTROL 代码选件]页面上搜索关键词，可按名称或其AEM路径和标记查找代码选件。
+在&#x200B;**[!UICONTROL 代码选件]**&#x200B;页面上搜索关键词，可按名称或其AEM路径和标记查找代码选件。
 
 1. 单击&#x200B;**[!UICONTROL 选件]** > **[!UICONTROL 代码选件]**。
 1. 在&#x200B;**[!UICONTROL 搜索范围]**&#x200B;框中键入关键字。
@@ -49,10 +49,10 @@ ht-degree: 0%
 
 ## 按关键词搜索图像选件 {#section_2465A71BC95942588F586B1EC8B9E5DB}
 
-在[!UICONTROL 图像选件]页面上搜索关键字将查找图像选件，搜索窗格的筛选器将按文件属性、状态和分数缩小结果。
+在&#x200B;**[!UICONTROL 图像选件]**&#x200B;页面上搜索关键字将查找图像选件，搜索窗格的筛选器将按文件属性、状态和分数缩小结果。
 
 1. 单击&#x200B;**[!UICONTROL 选件]** > **[!UICONTROL 图像选件]**。
-1. （可选）要在[!UICONTROL 卡片视图]和[!UICONTROL 列表视图]之间切换，请单击[!UICONTROL 选件]库右上角的[!UICONTROL 卡片视图]图标（![卡片视图图标](/help/main/assets/icons/ViewCard.svg)）或[!UICONTROL 列表视图]图标（![列表视图图标](/help/main/assets/icons/ViewList.svg)）。
+1. （可选）要在&#x200B;**[!UICONTROL 卡片视图]**&#x200B;和&#x200B;**[!UICONTROL 列表视图]**&#x200B;之间切换，请单击&#x200B;**[!UICONTROL 选件]**&#x200B;库右上角的&#x200B;**[!UICONTROL 卡片视图]**&#x200B;图标（![卡片视图图标](/help/main/assets/icons/ViewCard.svg)）或&#x200B;**[!UICONTROL 列表视图]**&#x200B;图标（![列表视图图标](/help/main/assets/icons/ViewList.svg)）。
 1. 单击左上角的&#x200B;**[!UICONTROL 仅内容]**&#x200B;图标（![仅内容图标](/help/main/assets/icons/RailLeft.svg)）以显示搜索框。
 1. 在搜索框中，键入要查找的资源的关键字，然后按&#x200B;**[!UICONTROL Enter]**。
 1. （视情况而定）要优化搜索，请使用左侧的&#x200B;**[!UICONTROL 筛选器和选项]**&#x200B;窗格。

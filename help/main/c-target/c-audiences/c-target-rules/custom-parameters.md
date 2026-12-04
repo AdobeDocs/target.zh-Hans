@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '508'
 ht-degree: 39%
@@ -25,7 +25,7 @@ ht-degree: 39%
 
 自定义参数是[!DNL Adobe Target]中的mbox参数。 如果您将任何mbox参数传递给mbox，或者使用`targetPageParams`函数，则这些参数将显示在此处，以供在受众中使用。
 
-有关详细信息，请参阅[将参数传递到全局mbox](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html?lang=zh-Hans){target=_blank}。
+有关详细信息，请参阅[将参数传递到全局mbox](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html){target=_blank}。
 
 创建基于 mbox 参数的自定义受众时，`mboxParameter` 将不再提示您输入 `mboxName`。 mbox 名称现在是可选的。 通过这项更改，您可以使用多个 mbox 中的参数或引用尚未记录到 Edge 的参数。
 
@@ -36,13 +36,13 @@ ht-degree: 39%
    要选择所需的参数，请执行以下操作：
 
    * 创建受众时，请从列表中选择参数名称，开始键入所需参数名称的前几个字符，或键入所需参数名称的全名。
-   * 如果您记得mbox名称，但不记得参数名称，请使用[!UICONTROL 筛选依据]下拉列表来筛选传递所需参数的已知mbox。
+   * 如果您记得mbox名称，但不记得参数名称，请使用&#x200B;**[!UICONTROL 筛选依据]**&#x200B;下拉列表来筛选传递所需参数的已知mbox。
 
    无论使用哪种方法，mbox 和参数之间均没有链接。 受众在所有传递该参数的mbox中根据参数工作。
 
    >[!NOTE]
    >
-   >您从[!UICONTROL 筛选依据]下拉列表中选择的mbox在创建活动时未保存。 此选项允许您根据选定的 mbox 筛选参数。
+   >您从&#x200B;**[!UICONTROL 筛选依据]**&#x200B;下拉列表中选择的mbox在创建活动时未保存。 此选项允许您根据选定的 mbox 筛选参数。
 
    如果您编辑现有受众，则会显示筛选标准以及在创建期间提供的 mbox 名称。
 
@@ -88,6 +88,6 @@ ht-degree: 39%
 * 创建受众
 * 定义受众类别
 
->[!VIDEO](https://video.tv.adobe.com/v/3507778?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-custom-parameters.md}}

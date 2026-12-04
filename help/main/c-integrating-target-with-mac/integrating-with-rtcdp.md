@@ -33,7 +33,7 @@ topic_v2:
     internal-label: Privacy
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 9c7c554226cd4d49bf99af12f26cc89abde7d3aa
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1141'
 ht-degree: 40%
@@ -54,7 +54,7 @@ ht-degree: 40%
 
 >[!NOTE]
 >
->本页重点介绍[!DNL Target]/RTCDP集成。 自2026年8月起，Experience Platform目标目录中的基础&#x200B;**[!UICONTROL Adobe Target]**&#x200B;目标也可供具有[!DNL Adobe Journey Optimizer]且没有Real-Time CDP的组织使用。 有关每种权利类型可用的功能的详细信息，请参阅[权利](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/personalization/adobe-target-connection.html?lang=zh-Hans#entitlement){target=_blank}。
+>本页重点介绍[!DNL Target]/RTCDP集成。 自2026年8月起，Experience Platform目标目录中的基础&#x200B;**[!UICONTROL Adobe Target]**&#x200B;目标也可供具有[!DNL Adobe Journey Optimizer]且没有Real-Time CDP的组织使用。 有关每种权利类型可用的功能的详细信息，请参阅[权利](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/personalization/adobe-target-connection.html#entitlement){target=_blank}。
 
 主要功能包括：
 
@@ -68,13 +68,13 @@ ht-degree: 40%
 
 | 实施 | 解决方案 | 用例已启用 |
 | --- | --- | --- |
-| [!UICONTROL at.js] | [!DNL Adobe Audience Manager] (AAM) 和[!DNL Target] | 下一个会话个性化 |
-| [!UICONTROL at.js] | [!DNL RTCDP]（Premium 或 Ultimate）和[!DNL Target] | 下一个会话个性化 |
-| [!UICONTROL at.js] | [!DNL RTCDP]（任何 SKU），[!DNL AAM]，和[!DNL Target] | 下一个会话个性化 |
+| **[!UICONTROL at.js]** | [!DNL Adobe Audience Manager] (AAM) 和[!DNL Target] | 下一个会话个性化 |
+| **[!UICONTROL at.js]** | [!DNL RTCDP]（Premium 或 Ultimate）和[!DNL Target] | 下一个会话个性化 |
+| **[!UICONTROL at.js]** | [!DNL RTCDP]（任何 SKU），[!DNL AAM]，和[!DNL Target] | 下一个会话个性化 |
 | [!DNL Adobe Experience Platform Web SDK] 或 [!DNL Experience Platform Server-Side API] | [!DNL RTCDP]（任何 SKU）和 [!DNL Target] | <ul><li>下一个会话个性化</li><li>通过 Edge 实现同一页面个性化</li><li>共享片段时强制执行治理</li></ul> |
 | [!DNL Adobe Experience Platform Web SDK] 或 [!DNL Experience Platform Server-Side API] | [!DNL RTCDP]（任何 SKU），[!DNL AAM]，和[!DNL Target] | <ul><li>下一个会话个性化<ul><li>[!DNL AAM] 区段</li><li>通过 [!DNL AAM] 的第三方片段</li></ul></li><li>通过 Edge 实现同一页面个性化<ul><li>[!DNL RTCDP] 区段</li><li>共享片段时强制执行治理</li></ul></li></ul> |
-| [!UICONTROL at.js]和[!DNL Platform Web SDK]的组合 | [!DNL RTCDP]（任何 SKU）和 [!DNL Target] | <ul><li>下一个会话个性化<ul><li>对于使用[!UICONTROL at.js]的所有页面</li></ul></li><li>同一页面个性化<ul><li>对于带有 [!DNL Platform Web SDK] 的所有页面</li></ul></li></ul> |
-| [!UICONTROL at.js]和[!DNL Platform Web SDK]的组合 | [!DNL RTCDP]（任何 SKU），[!DNL AAM]，和[!DNL Target] | <ul><li>下一个会话个性化<ul><li>对于使用[!UICONTROL at.js]的所有页面</li><li>[!DNL AAM] 区段</li><li>通过 [!DNL AAM] 的第三方片段</li></ul></li></ul> |
+| **[!UICONTROL at.js]**&#x200B;和[!DNL Platform Web SDK]的组合 | [!DNL RTCDP]（任何 SKU）和 [!DNL Target] | <ul><li>下一个会话个性化<ul><li>对于使用&#x200B;**[!UICONTROL at.js]**&#x200B;的所有页面</li></ul></li><li>同一页面个性化<ul><li>对于带有 [!DNL Platform Web SDK] 的所有页面</li></ul></li></ul> |
+| **[!UICONTROL at.js]**&#x200B;和[!DNL Platform Web SDK]的组合 | [!DNL RTCDP]（任何 SKU），[!DNL AAM]，和[!DNL Target] | <ul><li>下一个会话个性化<ul><li>对于使用&#x200B;**[!UICONTROL at.js]**&#x200B;的所有页面</li><li>[!DNL AAM] 区段</li><li>通过 [!DNL AAM] 的第三方片段</li></ul></li></ul> |
 
 ## 片段评估时间 {#segment-evaluation-time}
 
@@ -83,7 +83,7 @@ ht-degree: 40%
 | 场景 | Edge 片段（毫秒评估） | 流式处理片段（分钟评估） | 批次片段评估 |
 | --- | --- | --- | --- |
 | 来自 [!DNL Adobe Experience Platform] SDK 的事件/数据 | 是 | 是 | 不适用 |
-| 来自[!UICONTROL at.js]的事件 | 否 | 是 | 不适用 |
+| 来自&#x200B;**[!UICONTROL at.js]**&#x200B;的事件 | 否 | 是 | 不适用 |
 | 来自 [!DNL Target Mobile] SDK 的事件 | 否 | 是 | 不适用 |
 | 批次上传事件 | 否 | 否 | 是 |
 | 来自离线数据的事件（流） | 否 | 是 | 是 |
@@ -131,11 +131,11 @@ Real-Time CDP 轮廓属性可以共享给 [!DNL Target]，用于 HTML 产品建�
 有关更多信息，请参阅以下主题：
 
 * [目标发行说明](https://experienceleague.adobe.com/docs/experience-platform/release-notes/latest.html?lang=zh-Hans#destinations){target=_blank}
-* [为同一页面和下一页面个性化配置个性化目标](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/configure-personalization-destinations.html?lang=zh-Hans){target=_blank}
-* [Adobe Target 连接](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/personalization/adobe-target-connection.html?lang=zh-Hans){target=_blank}
+* [为同一页面和下一页面个性化配置个性化目标](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/configure-personalization-destinations.html){target=_blank}
+* [Adobe Target 连接](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/personalization/adobe-target-connection.html){target=_blank}
 * [映射属性](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/activate-profile-request-destinations.html?lang=zh-Hans#map-attributes){target=_blank}
-* [激活受众以边缘个性化目标](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/activate-edge-personalization-destinations.html?lang=zh-Hans){target=_blank}
-* [通过 [!DNL Adobe Target] 和自定义Personalization目标实现相同页面和下一页面个性化](https://experienceleague.adobe.com/docs/experience-platform/destinations/destinations-faq.html?lang=zh-Hans#same-next-page-personalization){target=_blank}
+* [激活受众以边缘个性化目标](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/activate-edge-personalization-destinations.html){target=_blank}
+* [通过 [!DNL Adobe Target] 和自定义Personalization目标实现相同页面和下一页面个性化](https://experienceleague.adobe.com/docs/experience-platform/destinations/destinations-faq.html?lang=en#same-next-page-personalization){target=_blank}
 
 ## 视频和博客帖子 {#videos-blogs}
 
@@ -145,9 +145,9 @@ Real-Time CDP 轮廓属性可以共享给 [!DNL Target]，用于 HTML 产品建�
 
 本视频说明如何使用[!DNL Real-Time Customer Data Platform]和[!DNL Adobe Target]在下一次点击时个性化。 [!DNL Real-Time CDP]中的[!DNL Adobe Target]目标允许将[!DNL Adobe Target]中的[!DNL Experience Platform]区段用于具有治理和隐私支持的同页个性化和下一页个性化。
 
-有关详细信息，请参阅[使用Real-Time CDP和Adobe Target进行下一次点击个性化](https://experienceleague.adobe.com/docs/platform-learn/tutorials/experience-cloud/next-hit-personalization.html?lang=zh-Hans){target=_blank}。
+有关详细信息，请参阅[使用Real-Time CDP和Adobe Target进行下一次点击个性化](https://experienceleague.adobe.com/docs/platform-learn/tutorials/experience-cloud/next-hit-personalization.html){target=_blank}。
 
->[!VIDEO](https://video.tv.adobe.com/v/342975?captions=chi_hans&quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/340091?quality=12&learn=on)
 
 +++
 
@@ -155,7 +155,7 @@ Real-Time CDP 轮廓属性可以共享给 [!DNL Target]，用于 HTML 产品建�
 
 本视频说明如何在[!DNL Real-Time Customer Data Platform]中配置[!DNL Adobe Target]目标以开始从[!DNL Real-Time CDP]向[!DNL Target]发送区段和配置文件属性。
 
->[!VIDEO](https://video.tv.adobe.com/v/3449803/?captions=chi_hans&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3418799/?learn=on)
 
 +++
 
@@ -163,7 +163,7 @@ Real-Time CDP 轮廓属性可以共享给 [!DNL Target]，用于 HTML 产品建�
 
 本视频说明如何激活从[!DNL Adobe Real-Time Customer Data Platform]到[!DNL Adobe Target]的区段和配置文件属性，以在网站、移动应用程序和其他数字属性中显示实时个性化内容。
 
->[!VIDEO](https://video.tv.adobe.com/v/3447365/?captions=chi_hans&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3419036/?learn=on)
 
 +++
 
@@ -171,7 +171,7 @@ Real-Time CDP 轮廓属性可以共享给 [!DNL Target]，用于 HTML 产品建�
 
 本视频说明如何在[!DNL Adobe Target]中使用[!DNL Real-Time Customer Data Platform]区段在网站和移动应用程序上提供个性化体验。
 
->[!VIDEO](https://video.tv.adobe.com/v/3446837/?captions=chi_hans&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3419149/?learn=on)
 
 +++
 
@@ -179,7 +179,7 @@ Real-Time CDP 轮廓属性可以共享给 [!DNL Target]，用于 HTML 产品建�
 
 本视频说明如何使用[!DNL Adobe Target]中的[!DNL Adobe Real-Time Customer Data Platform]配置文件属性在网站和移动应用程序上提供个性化体验。
 
->[!VIDEO](https://video.tv.adobe.com/v/3451903/?captions=chi_hans&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3419318/?learn=on)
 
 +++
 

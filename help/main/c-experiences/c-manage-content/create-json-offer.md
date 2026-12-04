@@ -29,7 +29,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '540'
 ht-degree: 3%
@@ -42,15 +42,15 @@ ht-degree: 3%
 
 >[!ENDSHADEBOX]
 
-在[!DNL Adobe Target]的[!UICONTROL 选件库]中创建JSON选件，以便在[!UICONTROL 基于表单的体验编辑器]中使用。 在基于表单的活动中，它们支持以下用例：[!DNL Target]决策必须以JSON格式发送选件，以在SPA框架或服务器端集成中使用。
+在[!DNL Adobe Target]的&#x200B;**[!UICONTROL 选件库]**&#x200B;中创建JSON选件，以便在&#x200B;**[!UICONTROL 基于表单的体验编辑器]**&#x200B;中使用。 在基于表单的活动中，它们支持以下用例：[!DNL Target]决策必须以JSON格式发送选件，以在SPA框架或服务器端集成中使用。
 
 ## JSON注意事项
 
 以下信息适用于JSON选件：
 
-* JSON选件当前仅适用于[!UICONTROL A/B测试]、[!UICONTROL Automated Personalization] (AP)和[!UICONTROL 体验定位] (XT)活动。
+* JSON选件当前仅适用于&#x200B;**[!UICONTROL A/B测试]**、**[!UICONTROL Automated Personalization]** (AP)和&#x200B;**[!UICONTROL 体验定位]** (XT)活动。
 * JSON选件只能在[基于表单的活动](/help/main/c-experiences/form-experience-composer.md)中使用。
-* 可以使用[服务器端API和Mobile Node.js、Java、.NET和Python SDK](https://experienceleague.adobe.com/zh-hans/docs/target-dev/developer/server-side/server-side-overview){target=_blank}直接检索JSON选件。
+* 可以使用[服务器端API和Mobile Node.js、Java、.NET和Python SDK](https://experienceleague.adobe.com/en/docs/target-dev/developer/server-side/server-side-overview){target=_blank}直接检索JSON选件。
 * 在浏览器中，只能通过[getOffer()](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffer){target=_blank}，使用at.js 1.2.3或更高版本通过筛选`setJson`操作上的操作来检索JSON选件。
 * JSON 选件可作为原生 JSON 对象而不是字符串来交付。 这些对象的使用者不再需要将它们作为字符串处理并将其转换为JSON对象。
 * 与其他选件不同（例如HTML选件），JSON选件不会自动应用，因为它们是非可视化的。 开发人员必须编写代码以明确获取[getOffer()](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffer){target=_blank}的选件。
@@ -67,7 +67,7 @@ JSON选件包含[!DNL Target]决策发送到SPA框架或服务器端集成的JSO
 
 1. 输入优惠的名称。
 
-1. （视情况而定）对于[[!DNL Target Premium] 帐户](/help/main/c-intro/intro.md#premium)，请选择[工作区](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#workspace)。
+1. （视情况而定）对于[[!DNL Target Premium] 帐户](/help/main/c-intro/intro.md#premium)，请选择[工作区](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#terms)。
 1. （视情况而定）Select配置文件属性。
 
    可以与[!DNL Target]共享Real-Time CDP配置文件属性，以便在HTML和JSON选件中使用。 请参阅[与 [!DNL Target]](/help/main/c-integrating-target-with-mac/integrating-with-rtcdp.md#rtcdp-profile-attributes)共享Real-Time CDP配置文件属性。
@@ -78,11 +78,11 @@ JSON选件包含[!DNL Target]决策发送到SPA框架或服务器端集成的JSO
 
 1. 单击&#x200B;**[!UICONTROL 创建]**。
 
-要在[!UICONTROL 选件]库中仅显示JSON选件，请单击&#x200B;**[!UICONTROL 显示筛选器]**&#x200B;图标（![显示筛选器图标](/help/main/assets/icons/Filter.svg)），然后选中&#x200B;**[!UICONTROL JSON选件]**&#x200B;复选框。
+要在&#x200B;**[!UICONTROL 选件]**&#x200B;库中仅显示JSON选件，请单击&#x200B;**[!UICONTROL 显示筛选器]**&#x200B;图标（![显示筛选器图标](/help/main/assets/icons/Filter.svg)），然后选中&#x200B;**[!UICONTROL JSON选件]**&#x200B;复选框。
 
 ## 操作数组的结构 {#section_A54F7BB2B55D4B7ABCD5002E0C72D8C9}
 
-仅在使用基于表单的体验编辑器[创建的活动中支持JSON选件。 &#x200B;](/help/main/c-experiences/form-experience-composer.md)目前，只能通过直接API或SDK调用使用JSON选件。
+仅在使用基于表单的体验编辑器[创建的活动中支持JSON选件。 ](/help/main/c-experiences/form-experience-composer.md)目前，只能通过直接API或SDK调用使用JSON选件。
 
 传递给成功回调的操作是一个对象数组。 例如，单个JSON选件可以具有以下内容：
 

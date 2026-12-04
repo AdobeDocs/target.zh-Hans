@@ -29,10 +29,10 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1048'
-ht-degree: 4%
+source-wordcount: '1025'
+ht-degree: 5%
 ---
 # Analytics for [!DNL Target]实施 {#a4t-implementation}
 
@@ -42,7 +42,7 @@ ht-degree: 4%
 
 >[!ENDSHADEBOX]
 
-将[!DNL Adobe Analytics]实施为[!DNL Adobe Target] (A4T)的报表源需要多个步骤。 这些步骤取决于是使用[[!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/docs/experience-platform/edge/home.html?lang=zh-Hans)还是使用at.js实施A4T。
+将[!DNL Adobe Analytics]实施为[!DNL Adobe Target] (A4T)的报表源需要多个步骤。 这些步骤取决于是使用[[!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/docs/experience-platform/edge/home.html)还是使用at.js实施A4T。
 
 ## ![Adobe Experience Platform Web SDK徽章](/help/main/assets/platform.png)适用于Adobe Experience Platform Web SDK的实施步骤 {#platform}
 
@@ -52,9 +52,9 @@ ht-degree: 4%
 
 1. 设置用户权限。 必须先满足用户帐户要求，然后才能在[!DNL Target]中创建基于[!DNL Analytics]的活动。 请参阅[用户权限要求](/help/main/c-integrating-target-with-mac/a4t/account-reqs.md)。
 
-1. 使用边缘配置工具在[!DNL Adobe Experience Platform]中创建Edge配置。 有关配置，请参阅[创建和配置数据流](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=zh-Hans#)。
+1. 使用边缘配置工具在[!DNL Adobe Experience Platform]中创建Edge配置。 有关配置，请参阅[创建和配置数据流](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html#)。
 
-1. 在网站页面上[安装](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html?lang=zh-Hans)和[配置](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/configuring-the-sdk.html?lang=zh-Hans)平台Web SDK。 SDK提供了[!DNL Target]个体验，并将[!DNL Analytics]应用于跟踪和分析。
+1. 在网站页面上[安装](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html)和[配置](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/configuring-the-sdk.html)平台Web SDK。 SDK提供了[!DNL Target]个体验，并将[!DNL Analytics]应用于跟踪和分析。
 
 1. 启用报表选项。 在[!DNL Target] UI中，单击&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL 报表]**，然后选择每个活动的&#x200B;**[!UICONTROL Select]**&#x200B;或&#x200B;**[!UICONTROL Adobe Analytics]**。
 
@@ -71,11 +71,11 @@ ht-degree: 4%
 
 1. 实施Experience Cloud访客ID服务，该服务在[!DNL Adobe Experience Cloud]解决方案中标识用户。 实施或迁移到所需版本的Experience Cloud访客ID。
 
-   有关设置说明，请参阅&#x200B;*Experience Cloud访客ID服务*&#x200B;文档中的[为Target](https://experienceleague.adobe.com/docs/id-service/using/implementation/setup-target.html?lang=zh-Hans)实施Experience Cloud ID服务。
+   有关设置说明，请参阅[为Target实施Experience Cloud ID服务](https://experienceleague.adobe.com/docs/id-service/using/implementation/setup-target.html)。
 
 1. 更新 AppMeasurement for JavaScript 或 s_code。 实施或迁移到所需版本的appMeasurement.js。
 
-   有关新的实施，请参阅&#x200B;*JavaScript实施指南*&#x200B;中的[Analytics实施概述](https://experienceleague.adobe.com/docs/analytics/implementation/js/overview.html?lang=zh-Hans)。 有关迁移，请参阅同一指南中的[迁移到AppMeasurement for JavaScript](https://experienceleague.adobe.com/docs/analytics/implementation/js/migrate-from-hcode.html?lang=zh-Hans)。
+   有关新的实施，请参阅[JavaScript实施概述](https://experienceleague.adobe.com/docs/analytics/implementation/js/overview.html)。 对于迁移，请参阅[迁移到 AppMeasurement for JavaScript](https://experienceleague.adobe.com/docs/analytics/implementation/js/migrate-from-hcode.html)。
 
 1. 下载并更新at.js。 使用生产帐户实施或迁移到所需版本的at.js。 无需在代码中进行修改。
 
@@ -115,7 +115,7 @@ ht-degree: 4%
    }
    ```
 
-   然后，可以通过[数据插入API](https://helpx.adobe.com/cn/analytics/kb/data-insertion-api-post-method-adobe-analytics.html)将该有效负载转发到[!DNL Analytics]。 对于自动分配和自动定位活动，还必须转发sessionId。 有关详细信息，请参阅&#x200B;*Adobe Target SDK*&#x200B;指南中的[Analytics for Target (A4T)报表](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html?lang=zh-Hans){target=_blank}。
+   然后，可以通过[数据插入API](https://helpx.adobe.com/analytics/kb/data-insertion-api-post-method-adobe-analytics.html)将该有效负载转发到[!DNL Analytics]。 对于自动分配和自动定位活动，还必须转发sessionId。 有关详细信息，请参阅[Analytics for Target (A4T)报表](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html){target=_blank}。
 
    +++
 
@@ -175,7 +175,7 @@ ht-degree: 4%
    }
    ```
 
-   然后，可以通过[数据插入API](https://helpx.adobe.com/cn/analytics/kb/data-insertion-api-post-method-adobe-analytics.html)将该有效负载转发到[!DNL Analytics]。
+   然后，可以通过[数据插入API](https://helpx.adobe.com/analytics/kb/data-insertion-api-post-method-adobe-analytics.html)将该有效负载转发到[!DNL Analytics]。
 
    +++
 

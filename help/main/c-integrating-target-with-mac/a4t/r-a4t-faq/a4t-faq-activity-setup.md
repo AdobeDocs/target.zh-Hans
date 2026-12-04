@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '641'
 ht-degree: 9%
@@ -47,13 +47,13 @@ ht-degree: 9%
 
 对于来自使用A4T报表的独立[工作区](/help/main/administrating-target/c-user-management/property-channel/property-channel.md)的两个活动，请勿使用相同的活动名称。
 
-尽管当[!DNL Target]为报表源时支持此功能，但是当[!UICONTROL Analytics for Target]为报表源时，不支持对两个活动使用相同的活动名称。
+尽管当[!DNL Target]为报表源时支持此功能，但是当&#x200B;**[!UICONTROL Analytics for Target]**&#x200B;为报表源时，不支持对两个活动使用相同的活动名称。
 
 +++
 
 +++ 目标量度无法访问高级设置
 
-对于使用[!DNL Analytics]作为报表源(A4T)的活动，目标量度在每次展示&#x200B;**设置时使用**&#x200B;[!UICONTROL &#x200B;递增计数并保持用户处于活动中&#x200B;]&#x200B;**和**。 这些设置是&#x200B;*不可配置的*。
+对于使用[!DNL Analytics]作为报表源(A4T)的活动，目标量度在每次展示&#x200B;]**设置时使用**[!UICONTROL &#x200B;递增计数并保持用户处于活动中&#x200B;]**和**[!UICONTROL 。 这些设置是&#x200B;*不可配置的*。
 
 有关详细信息，请参阅[指标定义 — A4T常见问题解答](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-metric-definition.md)中的“目标指标无法访问高级设置”。
 
@@ -102,7 +102,7 @@ ht-degree: 9%
 
 +++ 在自动分配活动中以区段作为优化目标的二项式Analytics量度
 
-应用了区段的[!DNL Analytics]量度无法用作[!UICONTROL 自动分配]活动中的优化目标。 作为解决方法，请定义一个实现相同目标的自定义事件，并将其用作优化目标量度。
+应用了区段的[!DNL Analytics]量度无法用作&#x200B;**[!UICONTROL 自动分配]**&#x200B;活动中的优化目标。 作为解决方法，请定义一个实现相同目标的自定义事件，并将其用作优化目标量度。
 
 +++
 

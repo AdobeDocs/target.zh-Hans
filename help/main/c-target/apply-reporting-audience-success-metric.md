@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '407'
 ht-degree: 43%
@@ -32,13 +32,13 @@ ht-degree: 43%
 
 选择一个可让用户符合[!DNL Adobe Target]中报表受众条件的成功量度。
 
-对于所有活动，您都可以通过“[!UICONTROL 应用位置]”下拉列表将受众应用于成功量度，以便查看达到成功量度后的报表数量以及后续操作的报表数量。
+对于所有活动，您都可以通过“**[!UICONTROL 应用位置]**”下拉列表将受众应用于成功量度，以便查看达到成功量度后的报表数量以及后续操作的报表数量。
 
 ![success_metric图像](assets/success_metric.png)
 
 例如，假设您为所有从您的主页进入并到达转化页面的访客创建了一个活动，但是您还希望进一步了解在转化之前向购物车中添加的商品金额高于 $50 的访客。
 
-[!UICONTROL Applied At]下拉列表可能提供三个类别：
+**[!UICONTROL Applied At]**&#x200B;下拉列表可能提供三个类别：
 
 * 活动的任何访客
 * 仅限在活动中达到特定步骤的访客
@@ -48,7 +48,7 @@ ht-degree: 43%
 
 >[!NOTE]
 >
->[成功量度](/help/main/c-activities/r-success-metrics/success-metrics.md#overview)只有在为活动配置后才可用。 如果您尚未定义成功量度，则只能从下拉列表中看到两个选项：[!UICONTROL 促销活动条目]和[!UICONTROL 转化]。
+>[成功量度](/help/main/c-activities/r-success-metrics/success-metrics.md#overview)只有在为活动配置后才可用。 如果您尚未定义成功量度，则只能从下拉列表中看到两个选项：**[!UICONTROL 促销活动条目]**&#x200B;和&#x200B;**[!UICONTROL 转化]**。
 
 
 ## 注意事项
@@ -57,11 +57,11 @@ ht-degree: 43%
 
 * 只有从应用受众的量度开始的成功量度才会显示按受众分段的报表数据
 * 受众所应用量度之前的成功量度不会按受众分段，而是显示所有访客数据
-* 将根据量度在活动定义中的顺序来考虑这些量度，其中[!UICONTROL 主要目标]是最后一个目标。
+* 将根据量度在活动定义中的顺序来考虑这些量度，其中&#x200B;**[!UICONTROL 主要目标]**&#x200B;是最后一个目标。
 
 ## 在报表中查看分段
 
-要在报表中查看分段，请从活动报表的[!UICONTROL 受众]下拉列表中选择所需的受众。
+要在报表中查看分段，请从活动报表的&#x200B;**[!UICONTROL 受众]**&#x200B;下拉列表中选择所需的受众。
 
 ![reporting_audience_dropdown图像](assets/reporting_audience_dropdown.png)
 

@@ -19,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '321'
 ht-degree: 4%
@@ -28,17 +28,17 @@ ht-degree: 4%
 
 >[!BEGINSHADEBOX]
 
-**在此页面上：**&#x200B;了解如何在[!DNL Adobe Target]的[!UICONTROL 选件]库中创建文件夹，以组织代码选件、图像选件和其他文件夹。
+**在此页面上：**&#x200B;了解如何在[!DNL Adobe Target]的&#x200B;**[!UICONTROL 选件]**&#x200B;库中创建文件夹，以组织代码选件、图像选件和其他文件夹。
 
 >[!ENDSHADEBOX]
 
-[!UICONTROL 选件]库中的文件夹包含代码选件和图像选件。 文件夹还可以保存其他文件夹，以构建子文件夹结构。
+**[!UICONTROL 选件]**&#x200B;库中的文件夹包含代码选件和图像选件。 文件夹还可以保存其他文件夹，以构建子文件夹结构。
 
 代码选件和图像选件使用的步骤略有不同，以下部分介绍了这些步骤。
 
 ## [!UICONTROL 代码选件]文件夹
 
-代码选件文件夹用于组织[!UICONTROL 代码选件]选项卡的代码选件。 要创建一个，请执行以下操作：
+代码选件文件夹用于组织&#x200B;**[!UICONTROL 代码选件]**&#x200B;选项卡的代码选件。 要创建一个，请执行以下操作：
 
 1. 单击&#x200B;**[!UICONTROL 选件]** > **[!UICONTROL 代码选件]**。
 1. 单击&#x200B;**[!UICONTROL 创建文件夹]**。
@@ -46,14 +46,14 @@ ht-degree: 4%
    ![“产品建议”页面](assets/offers-1.png)
 
 1. 输入描述文件夹的名称。
-1. （视情况而定）当帐户为[Target Premium](/help/main/c-intro/intro.md#premium)且使用[工作区](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC)时，请选择文件夹的工作区。
+1. （视情况而定）当帐户为[Target Premium](/help/main/c-intro/intro.md#premium)且使用[工作区](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#create-workspace)时，请选择文件夹的工作区。
 1. 单击&#x200B;**[!UICONTROL 创建]**。
 
 有关选件和文件夹上可用的任务，请参阅[处理库中的内容](/help/main/c-experiences/c-manage-content/assets-working.md)。
 
 ## [!UICONTROL 图像选件]文件夹
 
-图像选件文件夹用于组织[!UICONTROL 图像选件]选项卡的图像选件。 要创建一个，请执行以下操作：
+图像选件文件夹用于组织&#x200B;**[!UICONTROL 图像选件]**&#x200B;选项卡的图像选件。 要创建一个，请执行以下操作：
 
 1. 单击&#x200B;**[!UICONTROL 选件]** > **[!UICONTROL 图像选件]**。
 1. 单击&#x200B;**[!UICONTROL 创建]** > **[!UICONTROL 文件夹]**。
@@ -63,7 +63,7 @@ ht-degree: 4%
 
 1. （可选）输入文件夹的&#x200B;**[!UICONTROL 名称]**。
 1. （可选）Select **[!UICONTROL Private]**&#x200B;以使文件夹及其内容仅对其创建者可见。
-1. （可选）Select **[!UICONTROL 可在列表视图]**&#x200B;中重新排序，以允许其创建者和其他人在[!UICONTROL 列表视图]中更改文件夹的位置。
+1. （可选）Select **[!UICONTROL 可在列表视图]**&#x200B;中重新排序，以允许其创建者和其他人在&#x200B;**[!UICONTROL 列表视图]**&#x200B;中更改文件夹的位置。
 1. 单击&#x200B;**[!UICONTROL 创建]**。
 
 >[!NOTE]

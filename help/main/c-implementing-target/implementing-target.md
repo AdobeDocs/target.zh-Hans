@@ -28,34 +28,37 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: ba0ce3db805626226821c736087e32443243ea4e
 workflow-type: tm+mt
-source-wordcount: '213'
-ht-degree: 10%
+source-wordcount: '291'
+ht-degree: 9%
 ---
-# 开始实施[!DNL Target]
 
-在开始使用[!DNL Adobe Target]之前，您必须在您的网站上实施它。
+# 开始实施[!DNL Target] {#get-started-implementing}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;按实施类型了解在何处查找在您的网站上实施[!DNL Target]所需的信息。
+
+>[!ENDSHADEBOX]
+
+在开始使用[!DNL Adobe Target]之前，您必须在您的网站上实施它。 [Adobe Target开发人员指南](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=zh-Hans){target=_blank}包含实施[!DNL Target]之前需要了解的信息。
 
 {{permissions-update}}
 
-[Adobe Target开发人员指南](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=zh-Hans){target=_blank}包含实施[!DNL Target]之前需要了解的信息。
+《开发人员指南》包含有关以下实施类型的信息：
 
-开发人员门户包含有关以下实施类型的信息：
+| 实现类型 | 提供的信息 |
+|---|---|
+| [客户端](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/overview) | 使用[!DNL Adobe Experience Platform Web SDK]或[!DNL Target Web SDK] (at.js)的实现。 |
+| [服务器端](https://experienceleague.adobe.com/en/docs/target-dev/developer/server-side/server-side-overview) | 使用Node.js、Java、.NET和Python SDK进行实施。 |
+| [混合](https://experienceleague.adobe.com/en/docs/target-dev/developer/hybrid-overview) | 结合使用客户端和服务器端实施的实施。 |
+| [推荐](https://experienceleague.adobe.com/en/docs/target-dev/developer/recommendations) | [!DNL Recommendations]的实现，一个[Target Premium](/help/main/c-intro/intro.md#premium)产品。 |
+| [移动应用](https://experienceleague.adobe.com/en/docs/target-dev/developer/mobile-apps/overview) | 使用[!DNL Adobe Experience Platform Mobile] SDK实施。 |
+| [电子邮件](https://experienceleague.adobe.com/en/docs/target-dev/developer/implement-email/overview) | 电子邮件中[!DNL Target]的实现。 |
 
-* **客户端**：有关使用[!DNL Adobe Experience Platform Web SDK]或[!DNL Target Web SDK] (at.js)实现的信息。
-* **服务器端**：有关使用Node.JS、JAVA、.NET和Python SDK实施的信息。
-* **混合**：有关在使用客户端和服务器端实施的组合时实施的信息。
-* **推荐**：帮助您实施[!DNL Recommendations]（一种[Target Premium](/help/main/c-intro/intro.md#premium)产品）的信息。
-* **移动应用**：帮助您使用[!DNL Adobe Experience Platform Mobile] SDK实施的信息。
-* **电子邮件**：帮助您在电子邮件中实施[!DNL Target]的信息。
-
-有关详细信息，请参阅[Adobe Target开发人员指南](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=zh-Hans){target=_blank}。
+有关详细信息，请参阅[Adobe Target开发人员指南](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=zh-Hans){target=_blank}。 有关可用的API，请参阅[Adobe Target SDK和API入门](/help/main/api/api-overview.md#get-started-api)。
 
 >[!NOTE]
 >
->现在，[开发人员指南](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=zh-Hans){target=_blank}中包含了本指南(*Adobe Target Practioner Guide*)中&#x200B;*实施Target*&#x200B;部分之前包含的所有信息。
-
-
-
-
+>以前包含在本指南的&#x200B;*实施Target*&#x200B;部分中的所有信息（*Adobe Target从业人员指南*）现在包含在[开发人员指南](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=zh-Hans){target=_blank}中。

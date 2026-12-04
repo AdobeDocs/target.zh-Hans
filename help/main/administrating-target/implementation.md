@@ -1,7 +1,7 @@
 ---
 keywords: 实施
-description: 了解如何在您的网站上实施Adobe [!DNL Target]。 设置全局设置和实施方法（AEP Web SDK或at.js）等。
-title: 如何在我的网站上实施[!DNL Target]？
+description: 了解如何在网站上实施Adobe [!DNL Target]，包括全局设置和实施方法（AEP Web SDK或at.js）。
+title: 实施
 feature: Administration & Configuration
 role: Admin
 level: Intermediate
@@ -28,21 +28,27 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
-source-wordcount: '186'
+source-wordcount: '202'
 ht-degree: 11%
 ---
-# 实施
+# 实施 {#implementation}
 
-在开始使用[!DNL Adobe Target]之前，您应在您的站点上实施它，了解一些基本概念和术语；熟悉[!DNL Target]的工作方式并与基础架构集成；了解[!DNL Target]系统如何跟踪访客。
+>[!BEGINSHADEBOX]
 
-有关详细信息，请参阅[实施Target](/help/main/c-implementing-target/implementing-target.md)下的各种主题。
+**在此页面上：**&#x200B;了解如何打开&#x200B;**[!UICONTROL 实现]**&#x200B;页面，以及在何处查找在网站上实现[!DNL Target]的指南。
+
+>[!ENDSHADEBOX]
+
+[!DNL Adobe Target]必须先在网站上实施，然后才能使用。 实施需要了解一些基本概念和术语，了解[!DNL Target]如何工作以及与基础架构集成，以及[!DNL Target]系统如何跟踪访客。 有关详细信息，请参阅[实施Target](/help/main/c-implementing-target/implementing-target.md)下的主题。
 
 >[!NOTE]
 >
->[!DNL Adobe Experience Platform]中的标记是实施[!DNL Target]的首选方法。 [!DNL Adobe Experience Platform]中的标记是来自[!DNL Adobe]的下一代标记管理功能。 标记为客户提供了一种简单的方式来部署和管理用来加强相关客户体验的分析、营销和广告标记。 有关详细信息，请参阅[使用 [!DNL Adobe Experience Platform]实施 [!DNL Target] &#x200B;](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-using-adobe-launch.html){target=_blank}。
+>[!DNL Adobe Experience Platform]中的标记是实施[!DNL Target]的首选方法。 标记是[!DNL Adobe]推出的新一代标记管理功能，它为客户提供了一种简单的方式来部署和管理用来改善相关客户体验的分析、营销和广告标记。 有关详细信息，请参阅[使用 [!DNL Adobe Experience Platform]实施 [!DNL Target] ](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-using-adobe-launch.html){target=_blank}。
 
-1. 要访问[!UICONTROL 实现]页面，请单击&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL 实现]**。
+1. 要访问&#x200B;**[!UICONTROL 实现]**&#x200B;页面，请单击&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL 实现]**。
 
-1. 有关适用于此页面上的设置的信息，请参阅[不使用标签管理器实施Target](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-without-a-tag-manager.html){target=_blank}。
+   ![报告页面](/help/main/administrating-target/assets/implementation.png)
+
+1. 有关此页面上的设置的信息，请参阅[不使用标签管理器实施Target](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-without-a-tag-manager.html){target=_blank}。

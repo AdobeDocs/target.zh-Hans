@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '444'
 ht-degree: 55%
@@ -35,7 +35,7 @@ ht-degree: 55%
 
 ## 概述 {#section_303CBC78194D49A2A004945D425441E1}
 
-受众由确定在 [!DNL Target] 活动中包含或排除哪些访客的规则来定义。 一个受众定义可以包含多个规则，而每个规则可以包含多个参数。 如果包含的规则之一使用[!UICONTROL 访客配置文件]类别，则可以根据访客配置文件属性的特定值定义规则，或将该属性的值与另一个访客配置文件属性进行比较。
+受众由确定在 [!DNL Target] 活动中包含或排除哪些访客的规则来定义。 一个受众定义可以包含多个规则，而每个规则可以包含多个参数。 如果包含的规则之一使用&#x200B;**[!UICONTROL 访客配置文件]**&#x200B;类别，则可以根据访客配置文件属性的特定值定义规则，或将该属性的值与另一个访客配置文件属性进行比较。
 
 例如，假设您在一家家具公司工作，并将两个客户倾向得分上传到[!DNL Target]：
 
@@ -44,7 +44,7 @@ ht-degree: 55%
 
 您可以创建一个受众，将其定义为购买餐厅家具的倾向大于购买客厅家具的倾向。 然后，[!DNL Target]将动态比较特定访客的餐厅和起居室的倾向分数，以确定该访客是否符合该受众的条件。
 
-有关更多信息，请参阅[将数据导入 Target 的方法](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html?lang=zh-Hans){target=_blank}。
+有关更多信息，请参阅[将数据导入 Target 的方法](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html){target=_blank}。
 
 ## 创建轮廓属性比较受众 {#section_7A62FD47D5C74C3EBC3417ACDBB85013}
 
@@ -79,6 +79,6 @@ ht-degree: 55%
 
 请观看以下视频，了解更多信息以及可使用此功能的情景：
 
->[!VIDEO](https://video.tv.adobe.com/v/328065?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/23218/)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-creating-a-profile-attribute-comparison-audience.md}}

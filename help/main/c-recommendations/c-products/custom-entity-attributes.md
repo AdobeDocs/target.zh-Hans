@@ -2,7 +2,7 @@
 keywords: 多值实体属性;自定义实体属性;有效 JSON;实体属性值;JSON 数组;多值的;多值
 description: 了解如何使用单值和多值自定义实体属性来定义有关Adobe [!DNL Target]推荐目录中的项目的其他信息。
 title: 如何使用自定义实体属性？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
 feature: Recommendations
 role: Developer, User
 level: Intermediate, Experienced
@@ -21,10 +21,10 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1347'
-ht-degree: 54%
+source-wordcount: '1341'
+ht-degree: 53%
 ---
 # 自定义实体属性 {#custom-entity-attributes}
 
@@ -71,7 +71,7 @@ ht-degree: 54%
 
 >[!NOTE]
 >
->要将多值属性更改为单值属性，您必须删除目录并上传已更正的产品数据。 删除目录不会删除与您的产品 ID 关联的历史数据。 有关更多信息，请参阅 Adobe Recommendations Classic ** 文档中的[删除系统中的所有项目](/help/main/assets/adobe-recommendations-classic.pdf)。
+>要将多值属性更改为单值属性，您必须删除目录并上传已更正的产品数据。 删除目录不会删除与您的产品 ID 关联的历史数据。 有关详细信息，请参阅[从系统](/help/main/assets/adobe-recommendations-classic.pdf)中删除所有项。
 
 **限制**：
 
@@ -144,7 +144,7 @@ function targetPageParams() {
   }
 ```
 
-有关使用交付和保存实体API的信息，请参阅[Adobe Recommendations API文档](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=zh-Hans){target=_blank}。
+有关使用交付和保存实体API的信息，请参阅[Adobe Recommendations API文档](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank}。
 
 ## 将运算符用于多值属性 {#section_83C2288A805242D9A02EBC4F07DEE945}
 

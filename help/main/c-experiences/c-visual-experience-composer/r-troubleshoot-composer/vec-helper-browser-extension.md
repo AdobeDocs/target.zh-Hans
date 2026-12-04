@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Web experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '1119'
 ht-degree: 5%
@@ -63,7 +63,7 @@ ht-degree: 5%
 * 网站使用[Service Worker](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API){target=_blank} (SW)，VEC当前仅支持有限制的SW。 请参阅以下部分。
 * 网站在[!DNL Chrome] 80或更高版本中打开，这将强制实施SameSite Cookie策略。 有关详细信息，请参阅[Google Chrome SameSite Cookie策略](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/issues-related-to-the-visual-experience-composer-vec-and-enhanced-experience-composer-eec.md#samesite)。
 
-针对[!DNL Chrome]的VEC Helper浏览器扩展可以解决网站加载问题，否则，客户将依赖于[!DNL Target] [增强型体验编辑器](/help/main/administrating-target/visual-experience-composer-set-up.md#eec)或第三方扩展（如Requestly）来解决该问题。
+针对[!DNL Chrome]的VEC Helper浏览器扩展可以解决网站加载问题，否则，客户将依赖于[!DNL Target] [增强型体验编辑器](/help/main/administrating-target/visual-experience-composer-set-up.md#general-settings)或第三方扩展（如Requestly）来解决该问题。
 
 ### 服务工作程序
 
@@ -87,7 +87,7 @@ SW可以缓存网页本身、静态资源（如JS、CSS、IMG和AJAX请求）及
 
 在[!DNL Chrome]中安装扩展后，可以在VEC中以可靠的方式加载网站，包括阻止iframe或尚未实施at.js的网站。
 
-1. 转到Chrome网上应用商店[&#128279;](https://chromewebstore.google.com/detail/adobe-experience-cloud-vi/kgmjjkfjacffaebgpkpcllakjifppnca)中的Adobe Target VEC助手浏览器扩展。
+1. 转到Chrome网上应用商店](https://chromewebstore.google.com/detail/adobe-experience-cloud-vi/kgmjjkfjacffaebgpkpcllakjifppnca)中的[Adobe Target VEC助手浏览器扩展。
 1. 单击&#x200B;**[!UICONTROL 添加到Chrome]** > **[!UICONTROL 添加扩展]**。
 1. 打开 [!DNL Target] 中的 VEC。
 1. 在VEC或[QA模式](/help/main/c-activities/c-activity-qa/activity-qa.md)中，单击[!DNL Chrome]工具栏中的VEC助手浏览器扩展图标（![VEC助手图标](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/assets/vec-help-extension.png)）。

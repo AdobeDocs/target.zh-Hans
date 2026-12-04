@@ -2,7 +2,7 @@
 keywords: 推荐;产品建议
 description: 了解如何在 A/B 测试（包括自动分配和自动定位）和体验定位 (XT) 活动中使用产品建议形式的 Adobe 推荐。
 title: 如何在其他活动类型中使用产品建议形式的推荐？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
 feature: Recommendations
 role: User
 level: Intermediate
@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '571'
 ht-degree: 12%
@@ -29,11 +29,11 @@ ht-degree: 12%
 
 >[!BEGINSHADEBOX]
 
-**在此页面上：**&#x200B;了解如何在[!UICONTROL A/B测试]和[!UICONTROL 体验定位] (XT)活动中添加、编辑和删除推荐作为选件。
+**在此页面上：**&#x200B;了解如何在&#x200B;**[!UICONTROL A/B测试]**&#x200B;和&#x200B;**[!UICONTROL 体验定位]** (XT)活动中添加、编辑和删除推荐作为选件。
 
 >[!ENDSHADEBOX]
 
-除了[!UICONTROL 推荐]活动之外，推荐还可以包含在[!UICONTROL A/B测试]（包括[!UICONTROL 自动分配]和[!UICONTROL 自动定位]）和[!UICONTROL 体验定位] (XT)活动中。 这允许执行以下操作：
+除了&#x200B;**[!UICONTROL 推荐]**&#x200B;活动之外，推荐还可以包含在&#x200B;**[!UICONTROL A/B测试]**（包括&#x200B;**[!UICONTROL 自动分配]**&#x200B;和&#x200B;**[!UICONTROL 自动定位]**）和&#x200B;**[!UICONTROL 体验定位]** (XT)活动中。 这允许执行以下操作：
 
 * 可在同一活动中测试和锁定推荐和非推荐内容。
 * 尝试在页面上放置推荐，包括多个推荐的顺序。
@@ -42,7 +42,7 @@ ht-degree: 12%
 
 ## 添加推荐作为选件 {#add-recs-offer}
 
-在[!UICONTROL A/B测试]或XT活动中使用[!UICONTROL 可视化体验编辑器] (VEC)创建体验时，推荐将作为选件添加。
+在&#x200B;**[!UICONTROL A/B测试]**&#x200B;或XT活动中使用&#x200B;**[!UICONTROL 可视化体验编辑器]** (VEC)创建体验时，推荐将作为选件添加。
 
 1. 启动VEC的三步引导式工作流以创建[A/B测试](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md)或[体验定位](/help/main/c-activities/t-experience-target/t-xt-create/xt-create.md) (XT)活动。
 
@@ -71,7 +71,7 @@ ht-degree: 12%
 
 1. 单击&#x200B;**[!UICONTROL 保存]**。
 
-1. 使用三步引导式工作流完成[!UICONTROL A/B测试]或XT活动的配置。
+1. 使用三步引导式工作流完成&#x200B;**[!UICONTROL A/B测试]**&#x200B;或XT活动的配置。
 
 ## 编辑推荐选件 {#edit-recs-offer}
 
@@ -100,7 +100,7 @@ ht-degree: 12%
 
 ## 查看推荐选件的状态 {#status}
 
-推荐选件（算法）的状态将显示在包含推荐选件的[!UICONTROL A/B测试]和XT活动的&#x200B;**[!UICONTROL 概述]**&#x200B;页面的底部。 状态为以下状态之一：
+推荐选件（算法）的状态将显示在包含推荐选件的&#x200B;**[!UICONTROL A/B测试]**&#x200B;和XT活动的&#x200B;**[!UICONTROL 概述]**&#x200B;页面的底部。 状态为以下状态之一：
 
 * **[!UICONTROL 个结果已准备就绪]**
 * **[!UICONTROL 个结果未就绪]**

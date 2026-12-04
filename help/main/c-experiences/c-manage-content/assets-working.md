@@ -21,7 +21,7 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: e779571d172abdb677f6deaa92b790a422097fda
+source-git-commit: 465cefb71c06567cdb9d1ec005f14704a5ecac20
 workflow-type: tm+mt
 source-wordcount: '1028'
 ht-degree: 2%
@@ -31,11 +31,11 @@ ht-degree: 2%
 
 >[!BEGINSHADEBOX]
 
-**在此页面上：**&#x200B;了解[!DNL Adobe Target]的[!UICONTROL 选件]库中的代码选件、图像选件和文件夹中提供了哪些任务。
+**在此页面上：**&#x200B;了解[!DNL Adobe Target]的&#x200B;**[!UICONTROL 选件]**&#x200B;库中的代码选件、图像选件和文件夹中提供了哪些任务。
 
 >[!ENDSHADEBOX]
 
-代码选件、图像选件及其文件夹在[!DNL Adobe Target]的[!UICONTROL 选件]库中管理。 可用的任务包括注释、复制、删除、下载、编辑、共享和查看属性。
+代码选件、图像选件及其文件夹在[!DNL Adobe Target]的&#x200B;**[!UICONTROL 选件]**&#x200B;库中管理。 可用的任务包括注释、复制、删除、下载、编辑、共享和查看属性。
 
 ## 访问优惠库
 
@@ -43,9 +43,9 @@ ht-degree: 2%
 
 1. 单击&#x200B;**[!UICONTROL 选件]** > **[!UICONTROL 代码选件]**&#x200B;或&#x200B;**[!UICONTROL 图像选件]**。
 
-   有关搜索[!UICONTROL 选件]库的信息，请参阅[搜索和筛选内容](/help/main/c-experiences/c-manage-content/filter-and-search-content.md)。
+   有关搜索&#x200B;**[!UICONTROL 选件]**&#x200B;库的信息，请参阅[搜索和筛选内容](/help/main/c-experiences/c-manage-content/filter-and-search-content.md)。
 
-1. （视情况而定）对于图像选件，要在[!UICONTROL 卡片视图]和[!UICONTROL 列表视图]之间切换，请单击库右上角的[!UICONTROL 卡片视图]图标（![卡片视图图标](/help/main/assets/icons/ViewCard.svg)）或[!UICONTROL 列表视图]图标（![列表视图图标](/help/main/assets/icons/ViewList.svg)）。
+1. （视情况而定）对于图像选件，要在&#x200B;**[!UICONTROL 卡片视图]**&#x200B;和&#x200B;**[!UICONTROL 列表视图]**&#x200B;之间切换，请单击库右上角的&#x200B;**[!UICONTROL 卡片视图]**&#x200B;图标（![卡片视图图标](/help/main/assets/icons/ViewCard.svg)）或&#x200B;**[!UICONTROL 列表视图]**&#x200B;图标（![列表视图图标](/help/main/assets/icons/ViewList.svg)）。
 
 可用操作在[代码选件选项](#code-offers-options)和[图像选件选项](#image-offers-options)中描述。
 
@@ -104,6 +104,6 @@ ht-degree: 2%
 
 * 可删除整个文件夹，其中可包含任意数量的资源和子文件夹。 此功能在[!DNL Target] UI和[!DNL Adobe Experience Cloud Assets] UI中可用。
 * 删除含有大量图像的文件夹时，后台进程可能需要几分钟时间，然后UI才会刷新并显示最终状态。 时间取决于图像数量而不是图像大小：对于2,000张图像，正确估计为10分钟。 在此期间，可以继续其他工作，并且稍后可以检查最终状态以验证删除。
-* 可以删除[!UICONTROL 图像选件]库中的非空文件夹。 如果活动中未引用文件夹中的任何图像，则将删除整个文件夹及其内容。 在活动中引用文件夹中的某些图像时，将删除所有未引用的图像，并保留引用的图像和包含这些图像的文件夹。
+* 可以删除&#x200B;**[!UICONTROL 图像选件]**&#x200B;库中的非空文件夹。 如果活动中未引用文件夹中的任何图像，则将删除整个文件夹及其内容。 在活动中引用文件夹中的某些图像时，将删除所有未引用的图像，并保留引用的图像和包含这些图像的文件夹。
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-assets-working.md}}

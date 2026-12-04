@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '343'
 ht-degree: 7%
@@ -33,11 +33,11 @@ ht-degree: 7%
 
 >[!ENDSHADEBOX]
 
-使用[!UICONTROL 分类导入器]下载分类后，`post_tnt_action`值可与活动名称匹配。 本页说明了TNT字符串的格式以及如何进行说明。
+使用&#x200B;**[!UICONTROL 分类导入器]**&#x200B;下载分类后，`post_tnt_action`值可与活动名称匹配。 本页说明了TNT字符串的格式以及如何进行说明。
 
 ## 下载分类
 
-可以从管理工具[分类导入器](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/c-working-with-saint.html?lang=zh-Hans)下载A4T/TNT字符串的分类。 该变量在导出列表中称为“TNT”。 下载的数据包括活动、体验等的友好名称。
+可以从管理工具[分类导入器](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/c-working-with-saint.html)下载A4T/TNT字符串的分类。 该变量在导出列表中称为“TNT”。 下载的数据包括活动、体验等的友好名称。
 
 此查找文件对于接收[!DNL Adobe]的点击流数据馈送的客户非常有用。 该文件为 `post_tnt` 和 `post_tnt_action` 列提供了友好名称。
 
@@ -50,7 +50,7 @@ TNT字符串的格式取决于活动类型。
 | 标准&#x200B;**[!UICONTROL A/B测试]**&#x200B;和&#x200B;**[!UICONTROL 体验定位]** (XT) | `activityID:experienceID:targettype\|event` |
 | **[!UICONTROL 自动分配]**&#x200B;和&#x200B;**[!UICONTROL 自动定位]** | `activityId:experienceId:targettype:algorithmId\|event` |
 
-`targettype`和`algorithmId`值是[!UICONTROL 自动分配]和[!UICONTROL 自动定位]活动使用的内部标识符。
+`targettype`和`algorithmId`值是&#x200B;**[!UICONTROL 自动分配]**&#x200B;和&#x200B;**[!UICONTROL 自动定位]**&#x200B;活动使用的内部标识符。
 
 `event`值是以下值之一：
 
@@ -65,6 +65,6 @@ TNT字符串的格式取决于活动类型。
 
 ## 导入分类文件
 
-可以使用[浏览器导入](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/browser-import.html?lang=zh-Hans)或[FTP导入](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/import-file.html?lang=zh-Hans)，经常从UI导入分类文件。 也可以联系工程技术服务部门，以便在获取点击流数据馈送的同时获取该文件作为查询表。
+可以使用[浏览器导入](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/browser-import.html?lang=en)或[FTP导入](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/import-file.html?lang=en)，经常从UI导入分类文件。 也可以联系工程技术服务部门，以便在获取点击流数据馈送的同时获取该文件作为查询表。
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-classifications.md}}

@@ -2,7 +2,7 @@
 keywords: 推荐算法；模型训练；模型提供；内容交付；基于项目；基于用户；基于热门程度；基于购物车；自定义标准
 description: 了解[!DNL Target Recommendations]中使用的算法，包括模型训练和模型服务。
 title: Target 的推荐算法背后的科学原理
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
 feature: Recommendations
 role: User
 level: Experienced
@@ -33,7 +33,7 @@ topic_v2:
     internal-label: Behavioral data
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
 workflow-type: tm+mt
 source-wordcount: '2755'
 ht-degree: 0%
@@ -94,7 +94,7 @@ ht-degree: 0%
 
 步骤如下：
 
-* **输入数据**：在您[实施Target](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=zh-Hans){target=_blank}时或从[Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank}收集的访客查看和购买形式的行为数据。
+* **输入数据**：在您[实施Target](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank}时或从[Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank}收集的访客查看和购买形式的行为数据。
 
 * **模型训练**：
 
@@ -102,7 +102,7 @@ ht-degree: 0%
   * **项目相似度计算**：核心计算步骤。 [!DNL Target]计算所有候选项目对之间的对数似然比相似度，并按此得分对项目对进行排名。
   * **脱机筛选**：应用任何其他适用的动态筛选器（例如，动态类别排除）。 随后，预先计算的推荐会被全局缓存，以便随时提供服务。
 
-* **模型服务**：从[!DNL Target]的[全局“Edge”网络](/help/main/c-intro/how-target-works.md#concept_0AE2ED8E9DE64288A8B30FCBF1040934)交付推荐。 向[!DNL Target]发出mbox请求并确定应将推荐内容传递到页面时，将从请求中解析算法所需的[项目键](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md#keys)，或从访客配置文件中查找该键。 [!DNL Target]使用此键检索在先前步骤中计算的推荐，应用更多的动态筛选器，然后呈现适当的[设计](/help/main/c-recommendations/c-design-overview/create-design.md)。
+* **模型服务**：从[!DNL Target]的[全局“Edge”网络](/help/main/c-intro/how-target-works.md#edge-network)交付推荐。 向[!DNL Target]发出mbox请求并确定应将推荐内容传递到页面时，将从请求中解析算法所需的[项目键](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md#keys)，或从访客配置文件中查找该键。 [!DNL Target]使用此键检索在先前步骤中计算的推荐，应用更多的动态筛选器，然后呈现适当的[设计](/help/main/c-recommendations/c-design-overview/create-design.md)。
 
 ## 内容相似度
 
@@ -118,7 +118,7 @@ ht-degree: 0%
 
 步骤如下：
 
-* **输入数据**：此算法仅使用目录数据，通过[目录馈送、实体API或页面更新](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=zh-Hans){target=_blank}引入到[!DNL Target]。
+* **输入数据**：此算法仅使用目录数据，通过[目录馈送、实体API或页面更新](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank}引入到[!DNL Target]。
 
 * **模型训练**：
 
@@ -156,7 +156,7 @@ ht-degree: 0%
 
 步骤如下：
 
-* **输入数据**：与项 — 项协同筛选(CF)方法相同。 **[!UICONTROL 为您推荐的]**&#x200B;和基于购物车的算法都使用在您[实施Target](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=zh-Hans){target=_blank}时或从[Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank}收集的用户查看和购买形式的行为数据。
+* **输入数据**：与项 — 项协同筛选(CF)方法相同。 **[!UICONTROL 为您推荐的]**&#x200B;和基于购物车的算法都使用在您[实施Target](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank}时或从[Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank}收集的用户查看和购买形式的行为数据。
 
 * **模型训练**：
 
@@ -185,8 +185,8 @@ ht-degree: 0%
 
 算法包括：
 
-* 整个网站查看的次数最多&#x200B;**&#x200B;**
-* 按类别查看的次数最多&#x200B;**&#x200B;**
+* 整个网站查看的次数最多&#x200B;****
+* 按类别查看的次数最多&#x200B;****
 * **[!UICONTROL 按项目属性查看的次数最多]**
 * **[!UICONTROL 按轮廓属性划分的最多浏览量]**
 * **[!UICONTROL 网站上的最畅销商品]**

@@ -1,8 +1,8 @@
 ---
 keywords: 推荐；实施推荐；客户端代码；身份验证令牌；垂直行业；筛选不兼容模式；默认主机组；缩览图基本；生成身份验证令牌；身份验证令牌；
-description: 了解如何配置[!DNL Adobe Target Recommendations]的设置。
-title: 如何配置“推荐”的设置？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
+description: 了解如何为Adobe Target推荐配置设置。
+title: 配置“推荐”设置
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
 feature: Administration & Configuration
 role: Admin
 level: Intermediate
@@ -26,27 +26,35 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
-source-wordcount: '133'
-ht-degree: 0%
+source-wordcount: '155'
+ht-degree: 4%
 ---
-# 配置[!DNL Recommendations]的设置
+# 配置[!DNL Recommendations]的设置 {#recommendations-settings}
 
-了解如何配置[!DNL Adobe Target Recommendations]的设置。
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何打开[!DNL Recommendations]设置以及可以为[!DNL Adobe Target Recommendations]配置哪些设置。
+
+>[!ENDSHADEBOX]
+
+[!DNL Recommendations]设置定义[!DNL Adobe Target Recommendations]使用的默认值，如客户端代码、API的授权令牌和主机组。
 
 {{permissions-update}}
 
-要访问[!DNL Recommendations]设置选项，请在[!DNL Adobe Experience Cloud]中打开[!DNL Target]，然后单击[!UICONTROL 管理] > [!UICONTROL 推荐]。
+要访问[!DNL Recommendations]设置，请在[!DNL Adobe Experience Cloud]中打开[!DNL Target]，然后单击&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL 推荐]**。
 
-您可以配置以下设置：
+![选择产品配置文件](assets/recommendation.png)
 
-* 指定您的客户端代码
-* 为[!DNL Target] API生成授权令牌
-* 指定您的行业或垂直行业
+可以配置以下设置：
+
+* 客户端代码
+* [!DNL Target] API的授权令牌
+* 行业或垂直
 * 筛选不兼容的标准
-* 指定默认主机组
-* 指定缩览图基本URL
-* 配置自定义属性键
+* 默认主机组
+* 缩览图基本URL
+* 自定义属性键
 
-有关详细信息，请参阅&#x200B;**[!DNL Adobe Target]开发人员指南**&#x200B;中的[计划和实施推荐](https://experienceleague.adobe.com/zh-hans/docs/target-dev/developer/recommendations){target=_blank}。
+有关详细信息，请参阅[计划和实施推荐](https://experienceleague.adobe.com/en/docs/target-dev/developer/recommendations){target=_blank}。

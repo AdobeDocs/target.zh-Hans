@@ -19,9 +19,9 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '502'
+source-wordcount: '498'
 ht-degree: 2%
 ---
 # 使用多值属性 {#multi-value-attributes}
@@ -44,7 +44,7 @@ ht-degree: 2%
 
 要允许[!DNL Recommendations]识别多值数据，应将其作为JSON数组发送。
 
-有关JavaScript (`targetPageParams`)中的多值参数，请参阅&#x200B;*自定义实体属性*&#x200B;中的[实现多值属性](/help/main/c-recommendations/c-products/custom-entity-attributes.md#section_80FEFE49E8AF415D99B739AA3CBA2A14)。
+有关JavaScript (`targetPageParams`)中的多值参数，请参阅[实现多值属性](/help/main/c-recommendations/c-products/custom-entity-attributes.md#section_80FEFE49E8AF415D99B739AA3CBA2A14)。
 
 在CSV文件中，多值实体属性在属性的单元格中作为JSON数组发送，如下例所示。
 

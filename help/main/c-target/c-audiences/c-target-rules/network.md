@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '508'
 ht-degree: 69%
@@ -64,7 +64,7 @@ ht-degree: 69%
 1. （可选）为受众设置其他规则。
 1. 单击&#x200B;**[!UICONTROL 完成]**。
 
-下图显示了一个受众，它定位的是使用AT&amp;T且连接速度为[!UICONTROL 移动设备]的访客。
+下图显示了一个受众，它定位的是使用AT&amp;T且连接速度为&#x200B;**[!UICONTROL 移动设备]**&#x200B;的访客。
 
 ![锁定网络](assets/target_network.png)
 
@@ -75,6 +75,6 @@ ht-degree: 69%
 * 创建受众
 * 定义受众类别
 
->[!VIDEO](https://video.tv.adobe.com/v/3507778?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-network.md}}

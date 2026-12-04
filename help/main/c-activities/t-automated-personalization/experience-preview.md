@@ -2,7 +2,7 @@
 keywords: 体验预览;体验 URL;生成 URL;查看体验 URL
 description: 了解如何对Adobe [!DNL Target] Automated Personalization活动使用体验预览URL，以在活动上线之前直接查看您网站上的体验内容。
 title: 如何在Automated Personalization活动中使用体验预览URL？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
 feature: Automated Personalization
 role: User
 level: Intermediate
@@ -16,7 +16,7 @@ feature_v2:
 subfeature_v2:
   - id: f0055dd2-93f3-4ac8-9abc-d69d4ed2d977
     internal-label: Automated personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '774'
 ht-degree: 39%
@@ -29,7 +29,7 @@ ht-degree: 39%
 
 >[!ENDSHADEBOX]
 
-可以为[!DNL Target] [!UICONTROL Automated Personalization]活动生成体验预览URL，以便在活动上线预览和QA之前，直接在网站上查看体验内容。 体验预览URL绕过定位以强制查看特定体验。
+可以为[!DNL Target] **[!UICONTROL Automated Personalization]**&#x200B;活动生成体验预览URL，以便在活动上线预览和QA之前，直接在网站上查看体验内容。 体验预览URL绕过定位以强制查看特定体验。
 
 >[!NOTE]
 >
@@ -45,8 +45,8 @@ ht-degree: 39%
 
 1. 查看和/或指定 URL。
 
-   * 如果您使用[!UICONTROL 可视化体验编辑器] (VEC)，则将自动输入您为活动指定的默认URL，并为活动中的每个体验生成一个链接。 如有需要，您可以更改此 URL，并添加其他 URL。
-   * 如果您使用的是[!UICONTROL 基于表单的体验编辑器]，则不会自动输入默认URL。 如果您以前未创建过体验预览URL，请单击&#x200B;**添加新URL**。 您必须指定所有要预览的 URL，并指定每个 URL 的名称。
+   * 如果您使用&#x200B;**[!UICONTROL 可视化体验编辑器]** (VEC)，则将自动输入您为活动指定的默认URL，并为活动中的每个体验生成一个链接。 如有需要，您可以更改此 URL，并添加其他 URL。
+   * 如果您使用的是&#x200B;**[!UICONTROL 基于表单的体验编辑器]**，则不会自动输入默认URL。 如果您以前未创建过体验预览URL，请单击&#x200B;**添加新URL**。 您必须指定所有要预览的 URL，并指定每个 URL 的名称。
 
    您可以添加多个 URL，如果您在运行一个多页面测试或模板测试，并且想要在多个页面上预览活动，则需要使用多个 URL。
 
@@ -86,7 +86,7 @@ ht-degree: 39%
 
 * 只要页面未发生更改，任何已保存活动的预览都会起作用。
 * 无论活动处于活动状态还是非活动状态，体验预览URL均可用。
-* 您无法预览处于[!UICONTROL 草稿]状态的体验。
+* 您无法预览处于&#x200B;**[!UICONTROL 草稿]**&#x200B;状态的体验。
 * 查看体验预览URL不会影响报表。
 
 **体验预览URL疑难解答**

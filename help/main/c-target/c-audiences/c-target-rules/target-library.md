@@ -18,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '206'
 ht-degree: 33%
@@ -27,7 +27,7 @@ ht-degree: 33%
 
 使用[!DNL Adobe Target]根据预建定位规则定位用户。
 
-[!UICONTROL Target库]类别中的预建受众是旧版受众，并存在于其他类别中。 有关更多信息和最佳实践，请参阅[目标和受众常见问题解答](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md#concept_C4EE4B8F4840430CBD798D579A8F208D)。
+**[!UICONTROL Target库]**&#x200B;类别中的预建受众是旧版受众，并存在于其他类别中。 有关更多信息和最佳实践，请参阅[目标和受众常见问题解答](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md#concept_C4EE4B8F4840430CBD798D579A8F208D)。
 
 1. 在[!DNL Target]界面中，单击&#x200B;**[!UICONTROL 受众]** > **[!UICONTROL 创建受众]**。
 1. 命名受众并添加可选描述。
@@ -37,9 +37,9 @@ ht-degree: 33%
 
 1. 单击&#x200B;**[!UICONTROL 选择]**，然后选择一个预先构建的定位规则。
 
-   预建定位规则包括[!UICONTROL Windows操作系统]、[!UICONTROL 平板电脑设备]、[!UICONTROL Safari浏览器]、[!UICONTROL 回访访客]、[!UICONTROL 从Google引用]等等。
+   预建定位规则包括&#x200B;**[!UICONTROL Windows操作系统]**、**[!UICONTROL 平板电脑设备]**、**[!UICONTROL Safari浏览器]**、**[!UICONTROL 回访访客]**、**[!UICONTROL 从Google引用]**&#x200B;等等。
 
-   当用户代理包含以下字符串之一（其中一些是设备的型号）时，预定义受众“[!UICONTROL 平板电脑设备]”已经合格。 您不必为这些设备创建自定义定位规则。
+   当用户代理包含以下字符串之一（其中一些是设备的型号）时，预定义受众&#x200B;**[!UICONTROL 平板电脑设备]**&#x200B;已经合格。 您不必为这些设备创建自定义定位规则。
 
    Kindle、Silk、iPad、Sony Tablet、TF101、GT-P1000、GT-P1000R、GT-P1000M、SGH-T849、SHW-M180S、GT-I9000T、BNTV250 和 Tablet PC。
 
@@ -53,6 +53,6 @@ ht-degree: 33%
 * 创建受众
 * 定义受众类别
 
->[!VIDEO](https://video.tv.adobe.com/v/3507778?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-target-library.md}}

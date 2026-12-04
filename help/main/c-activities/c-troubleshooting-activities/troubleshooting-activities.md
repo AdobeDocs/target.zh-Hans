@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '929'
 ht-degree: 7%
@@ -136,7 +136,7 @@ ht-degree: 7%
 
 **验证：**&#x200B;使用&#x200B;**[!UICONTROL 冲突]**&#x200B;选项卡查看其他活动是否正在运行。
 
-**注意：**&#x200B;**[!UICONTROL 冲突]**&#x200B;选项卡不适用于模板测试模块。
+**注意：****[!UICONTROL 冲突]**&#x200B;选项卡不适用于模板测试模块。
 
 **选项：**
 
@@ -167,7 +167,7 @@ ht-degree: 7%
 将您添加为[!DNL Target]中的用户后，您需要&#x200B;**[!UICONTROL 审批者]**&#x200B;角色才能创建活动。
 
 * 要求帐户管理员将您设为批准者。
-* 如果您是管理员，请在[!DNL Target]中授予&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL 用户]**&#x200B;中的&#x200B;**[!UICONTROL 审批者]**&#x200B;角色。 查看[为您自己分配审批者角色](/help/main/administrating-target/start-target.md#task_15CAA437A71444E2932B333D5E66A3C7)。
+* 如果您是管理员，请在[!DNL Target]中授予&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL 用户]**&#x200B;中的&#x200B;**[!UICONTROL 审批者]**&#x200B;角色。 查看[为您自己分配审批者角色](/help/main/administrating-target/start-target.md#assign-approver)。
 
 +++
 

@@ -2,7 +2,7 @@
 keywords: 行为数据源；Analytics；推荐；标准；产品变量
 description: 了解如何在[!DNL Target Recommendations]中使用[!DNL Adobe Analytics]作为行为数据源。
 title: 将 Adobe Analytics 与推荐配合使用
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
 feature: Recommendations
 role: User, Developer
 level: Intermediate, Experienced
@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Customer experience
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '736'
+source-wordcount: '730'
 ht-degree: 1%
 ---
 # 将[!DNL Adobe Analytics]与[!DNL Recommendations]一起使用 {#use-analytics-with-recommendations}
@@ -66,7 +66,7 @@ ht-degree: 1%
 >
 >如果它是内容网站，则必须将相应的内容片段视为“产品”，并且必须将该内容的关联属性作为属性传递。 此类属性可以包括作者姓名、发布日期、内容标题、发布月份等。 业务部门应根据用例的要求决定类别级别的粒度，或类别类型。
 
-有关如何设置产品变量的更多详细信息，请参阅“*实施Adobe Analytics*”指南中的[产品](https://experienceleague.adobe.com/docs/analytics/implementation/vars/page-vars/products.html?lang=zh-Hans)。 该文档中的一些说明，例如有关类别的说明，需要部署该文档的团队做出判断。 建议先咨询[!DNL Adobe]再进行此活动。
+有关如何设置产品变量的更多详细信息，请参阅[产品](https://experienceleague.adobe.com/docs/analytics/implementation/vars/page-vars/products.html)。 该文档中的一些说明，例如有关类别的说明，需要部署该文档的团队做出判断。 建议先咨询[!DNL Adobe]再进行此活动。
 
 ### 注意事项 {#considerations}
 

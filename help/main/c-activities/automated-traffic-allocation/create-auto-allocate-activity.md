@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1172'
+source-wordcount: '1167'
 ht-degree: 10%
 ---
 # 创建[!UICONTROL 自动分配]活动 {#create-auto-allocate-activity}
@@ -44,7 +44,7 @@ ht-degree: 10%
 
 >[!NOTE]
 >
->除了&#x200B;**[!UICONTROL 自动分配]** **[!UICONTROL A/B测试]**&#x200B;活动（本文中讨论）之外，[!DNL Target]还提供另外两种类型的&#x200B;**[!UICONTROL A/B测试]**&#x200B;活动： **[!UICONTROL 手动（默认）]**&#x200B;和&#x200B;**[!UICONTROL 自动定位]**。 查看&#x200B;*A/B测试概述*&#x200B;中的[A/B测试活动类型](/help/main/c-activities/t-test-ab/test-ab.md#types)。
+>除了&#x200B;**[!UICONTROL 自动分配]** **[!UICONTROL A/B测试]**&#x200B;活动（本文中讨论）之外，[!DNL Target]还提供另外两种类型的&#x200B;**[!UICONTROL A/B测试]**&#x200B;活动： **[!UICONTROL 手动（默认）]**&#x200B;和&#x200B;**[!UICONTROL 自动定位]**。 查看[A/B测试活动类型](/help/main/c-activities/t-test-ab/test-ab.md#types)。
 
 该活动遵循VEC中的三步引导式工作流：
 
@@ -143,7 +143,7 @@ ht-degree: 10%
    | 方法 | 作用 |
    |---|---|
    | **[!UICONTROL 手动（默认）]** | 指定您希望看到各个体验的参加者所占的百分比。 您可以将百分比平分到所有体验，或者也可以为每个体验指定较高或较低的百分比。 所有体验的百分比总和必须等于 100%。 |
-   | **[!UICONTROL 自动分配到最佳体验]** | 大多数活动参加者会被自动定向到具有更高性能的体验。 为继续探索各体验并识别性能趋势的变化，某些访客会分配到所有体验。 有关详细信息，请参阅[**[!UICONTROL 自动分配&#x200B;]**&#x200B;概述](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md#auto-allocate-overview)。 |
+   | **[!UICONTROL 自动分配到最佳体验]** | 大多数活动参加者会被自动定向到具有更高性能的体验。 为继续探索各体验并识别性能趋势的变化，某些访客会分配到所有体验。 有关详细信息，请参阅[**[!UICONTROL 自动分配&#x200B;]**概述](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md#auto-allocate-overview)。 |
    | **[!UICONTROL 自动定位以提供个性化体验]** | [!DNL Target]使用先进的机器学习技术，确定多个高性能、由营销人员定义的体验，然后根据访客各自的客户配置文件和过去类似访客的行为，为其提供量身定制的体验，从而个性化内容并促进转化。 有关详细信息，请参阅[自动定位概述](/help/main/c-activities/auto-target/auto-target-to-optimize.md)。 |
 
    +++
@@ -169,7 +169,7 @@ ht-degree: 10%
    >
    >如果要将[Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T)与此活动一起使用，请参阅自动分配和自动定位活动支持[A4T的重要信息](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md)。
    >
-   >如果要在 [!DNL Adobe Customer Journey Analytics]&#x200B;[&#128279;](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md)中使用[!DNL Target] 报告，请参阅[此页面](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md#create-an-activity-that-uses-customer-journey-analytics-as-the-reporting-source)。
+   >如果要在 [!DNL Adobe Customer Journey Analytics]](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md)中使用[[!DNL Target] 报告，请参阅[此页面](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md#create-an-activity-that-uses-customer-journey-analytics-as-the-reporting-source)。
 
 1. 单击&#x200B;**[!UICONTROL 保存并关闭]**&#x200B;或&#x200B;**[!UICONTROL 保存]**。
 

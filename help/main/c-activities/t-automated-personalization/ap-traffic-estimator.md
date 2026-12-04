@@ -2,7 +2,7 @@
 keywords: 流量估算器；自动个性化；ap；估算流量
 description: 使用[!UICONTROL 流量估算器]评估您是否有足够的流量使[!UICONTROL Automated Personalization]活动取得成功。
 title: 成功的[!UICONTROL Automated Personalization]活动需要多少流量？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
 feature: Automated Personalization
 role: User
 level: Intermediate
@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '802'
 ht-degree: 8%
@@ -51,7 +51,7 @@ ht-degree: 8%
 
 在构建&#x200B;**[!UICONTROL Automated Personalization]**&#x200B;活动时，**[!UICONTROL 流量估算器]**&#x200B;允许您检查流向页面的流量是否足以让个性化模型及时准备就绪。 在启动活动之前运行此检查可帮助您避免测试无法联系到足够的访客以提供个性化内容，并向您展示如何在流量不足时调整选件组合数量或活动的持续时间。
 
-1. 从您的&#x200B;**[!UICONTROL Automated Personalization]**&#x200B;活动中，访问[!UICONTROL 可视化体验编辑器]的&#x200B;**2&rbrace;体验&#x200B;**&#x200B;页面。**
+1. 从您的&#x200B;**[!UICONTROL Automated Personalization]**&#x200B;活动中，访问&#x200B;**[!UICONTROL 可视化体验编辑器]**&#x200B;的&#x200B;**[!UICONTROL 体验]**&#x200B;页面。
 
 1. 单击&#x200B;**[!UICONTROL 流量]**&#x200B;图标（![流量估算器图标](/help/main/assets/icons/Gauge2.svg)）。
 

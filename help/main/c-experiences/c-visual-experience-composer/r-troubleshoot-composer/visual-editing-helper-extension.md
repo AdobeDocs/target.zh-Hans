@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Web experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '829'
 ht-degree: 4%
@@ -58,12 +58,12 @@ ht-degree: 4%
 * 网站位于 iframe 中。
 * 客户的QA或暂存站点为内部站点，在网络外部不可用。
 
-该扩展可以解决这些网站加载问题，否则，客户将依赖于[增强型体验编辑器](/help/main/administrating-target/visual-experience-composer-set-up.md#eec)或第三方扩展（例如Requestly）来解决这些问题。
+该扩展可以解决这些网站加载问题，否则，客户将依赖于[增强型体验编辑器](/help/main/administrating-target/visual-experience-composer-set-up.md#general-settings)或第三方扩展（例如Requestly）来解决这些问题。
 
 ## 扩展的好处
 
 * **删除了Iframe-busting标头：**&#x200B;扩展从网站中隐式删除了`X-Frame-Options`和`Content-Security-Policy`等标头，因此不需要复杂的Requestly规则。
-* **at.js注入：**&#x200B;当网页尚未包含[!DNL Target] at.js库时，扩展可以将其插入。 随后可以为网站创作体验，并可通过预览链接创建和检查活动。 使用[增强型体验编辑器](/help/main/administrating-target/visual-experience-composer-set-up.md#eec) (EEC)，扩展不会插入at.js，但SameSite Cookie功能会保留。 要在网页上插入at.js，请关闭EEC。
+* **at.js注入：**&#x200B;当网页尚未包含[!DNL Target] at.js库时，扩展可以将其插入。 随后可以为网站创作体验，并可通过预览链接创建和检查活动。 使用[增强型体验编辑器](/help/main/administrating-target/visual-experience-composer-set-up.md#general-settings) (EEC)，扩展不会插入at.js，但SameSite Cookie功能会保留。 要在网页上插入at.js，请关闭EEC。
 * 即使没有&#x200B;**[!UICONTROL 增强型体验编辑器]** (EEC)，也支持&#x200B;**移动设备视区：** [移动设备视区](/help/main/c-experiences/c-visual-experience-composer/mobile-viewports.md)。
 * **新[!DNL Target]客户：**&#x200B;该扩展使尝试使用[!DNL Target]成为可能，即使IT开发人员尚未在网站上实施[!DNL Target]也是如此。
 * **合作伙伴：**&#x200B;为多个客户的网站和[!DNL Target]帐户提供服务的合作伙伴将获得一个支持VEC加载的机制，而不是第三方工具中的多个规则。
@@ -72,7 +72,7 @@ ht-degree: 4%
 
 在[!DNL Chrome]中安装扩展后，可以在VEC中以可靠的方式加载网站，包括阻止iframe或尚未实施at.js的网站。
 
-1. 转到Chrome网上应用商店[&#128279;](https://chrome.google.com/webstore/detail/adobe-experience-cloud-vi/kgmjjkfjacffaebgpkpcllakjifppnca){target=_blank}中的[!DNL Adobe Experience Cloud] **[!UICONTROL 可视化编辑帮助程序&#x200B;]**&#x200B;浏览器扩展。
+1. 转到Chrome网上应用商店](https://chrome.google.com/webstore/detail/adobe-experience-cloud-vi/kgmjjkfjacffaebgpkpcllakjifppnca){target=_blank}中的[[!DNL Adobe Experience Cloud] **[!UICONTROL 可视化编辑帮助程序&#x200B;]**浏览器扩展。
 1. 单击&#x200B;**[!UICONTROL 添加到Chrome]** > **[!UICONTROL 添加扩展]**。
 1. 打开 [!DNL Target] 中的 VEC。
 1. 在VEC或QA模式下，单击[!DNL Chrome]工具栏中的&#x200B;**[!UICONTROL 可视化编辑帮助程序]**&#x200B;浏览器扩展图标（![可视化编辑帮助程序图标](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/assets/visual-editing-helper.png)）。

@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '403'
 ht-degree: 25%
@@ -33,7 +33,7 @@ ht-degree: 25%
 
 >[!ENDSHADEBOX]
 
-[!UICONTROL 活动URL]确定活动中使用的页面。 在[!DNL Adobe Target]中设计活动时，此页面将在[!UICONTROL 可视化体验编辑器] (VEC)或[!UICONTROL 基于表单的体验编辑器]中打开。
+**[!UICONTROL 活动URL]**&#x200B;确定活动中使用的页面。 在[!DNL Adobe Target]中设计活动时，此页面将在&#x200B;**[!UICONTROL 可视化体验编辑器]** (VEC)或&#x200B;**[!UICONTROL 基于表单的体验编辑器]**&#x200B;中打开。
 
 ## 指定活动URL {#specify-url}
 
@@ -41,9 +41,9 @@ ht-degree: 25%
 
 >[!NOTE]
 >
->[!DNL Target]不区分URL协议（[!DNL https]和[!DNL http]）。 因此，[!DNL `http://www.adobe.com/cn`]和[!DNL `https://www.adobe.com/cn`]都匹配。
+>[!DNL Target]不区分URL协议（[!DNL https]和[!DNL http]）。 因此，[!DNL `http://www.adobe.com`]和[!DNL `https://www.adobe.com`]都匹配。
 
-如果您指定的URL所对应的网站不包含[!DNL Target] [at.js JavaScript库或 [!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/overview.html?lang=zh-Hans){target=_blank}，则您将无法选择页面元素。
+如果您指定的URL所对应的网站不包含[!DNL Target] [at.js JavaScript库或 [!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/overview.html){target=_blank}，则您将无法选择页面元素。
 
 ## 显示其他页面 {#different-page}
 

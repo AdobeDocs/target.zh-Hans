@@ -16,14 +16,14 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '539'
 ht-degree: 50%
 ---
 # 在[!DNL Target]中生成受众
 
-创建自定义受众并将它们保存到[!DNL Adobe Target] [!UICONTROL 受众]库，以便在您的活动中使用。 您还可以复制现有受众，然后对其进行编辑以创建类似受众并合并多个受众。
+创建自定义受众并将它们保存到[!DNL Adobe Target] **[!UICONTROL 受众]**&#x200B;库，以便在您的活动中使用。 您还可以复制现有受众，然后对其进行编辑以创建类似受众并合并多个受众。
 
 ## 受众概述
 
@@ -49,11 +49,11 @@ ht-degree: 50%
 
    ![audiences_list图像](assets/audiences_list.png)
 
-1. 从[!UICONTROL 受众]列表中，单击&#x200B;**[!UICONTROL 创建受众]**。
+1. 从&#x200B;**[!UICONTROL 受众]**&#x200B;列表中，单击&#x200B;**[!UICONTROL 创建受众]**。
 
    或
 
-   要复制现有受众，请从[!UICONTROL 受众]列表中单击要复制的受众的&#x200B;**[!UICONTROL 更多操作]**&#x200B;图标（![更多操作图标](/help/main/assets/icons/MoreSmallListVert.svg)），然后单击&#x200B;**[!UICONTROL 复制]**。 然后，您可以对受众进行编辑以创建一个类似的受众。
+   要复制现有受众，请从&#x200B;**[!UICONTROL 受众]**&#x200B;列表中单击要复制的受众的&#x200B;**[!UICONTROL 更多操作]**&#x200B;图标（![更多操作图标](/help/main/assets/icons/MoreSmallListVert.svg)），然后单击&#x200B;**[!UICONTROL 复制]**。 然后，您可以对受众进行编辑以创建一个类似的受众。
 
 1. 键入唯一的描述性受众名称和可选描述。
 
@@ -79,7 +79,7 @@ ht-degree: 50%
 
 1. （视情况而定）继续添加和定义所需属性。
 
-   若要创建另一个容器，请单击“添加容器”**&#x200B;**，或者只需将另一个属性拖入“受众生成器”窗格。 然后，您可以使用下拉列表调整运算符（AND或OR）。
+   若要创建另一个容器，请单击“添加容器”****，或者只需将另一个属性拖入“受众生成器”窗格。 然后，您可以使用下拉列表调整运算符（AND或OR）。
 
 1. 单击&#x200B;**[!UICONTROL 完成]**。
 
@@ -92,6 +92,6 @@ ht-degree: 50%
 * 创建受众
 * 定义受众类别
 
->[!VIDEO](https://video.tv.adobe.com/v/3507778?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-create-audience.md}}

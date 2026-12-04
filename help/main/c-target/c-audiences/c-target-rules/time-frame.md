@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '456'
 ht-degree: 26%
@@ -33,7 +33,7 @@ ht-degree: 26%
 
    ![target_timeframe_dialog图像](assets/target_timeframe_dialog.png)
 
-1. 指定受众的[!UICONTROL 开始]和[!UICONTROL 结束]日期和时间。
+1. 指定受众的&#x200B;**[!UICONTROL 开始]**&#x200B;和&#x200B;**[!UICONTROL 结束]**&#x200B;日期和时间。
 
    将开始日期留空，可根据活动的计划开始定位。 将结束日期留空，可一直定位到活动的结束日期和时间。
 
@@ -51,13 +51,13 @@ ht-degree: 26%
 
    ![将星期与日期分开](assets/week_and_day_parting.png)
 
-   例如，您可以使用[!UICONTROL Frequency]选项，仅在呼叫中心人员配备的日期和小时向访客显示“立即聊天”选项。
+   例如，您可以使用&#x200B;**[!UICONTROL Frequency]**&#x200B;选项，仅在呼叫中心人员配备的日期和小时向访客显示“立即聊天”选项。
 
    选择一周中的一天或多天，然后设置开始时间和结束时间。 单击&#x200B;**[!UICONTROL 添加频率]**&#x200B;以根据需要指定其他模式。
 
    >[!NOTE]
    >
-   >[!UICONTROL 将星期与日期分开]的时区显示为GMT +/- NN:NN，其中NN:NN是与GMT的时间差，它反映的是帐户级别时区，而不是访客所在时区。 例如，加利福尼亚的太平洋夏令时时时区会显示为GMT -07:00。
+   >**[!UICONTROL 将星期与日期分开]**&#x200B;的时区显示为GMT +/- NN:NN，其中NN:NN是与GMT的时间差，它反映的是帐户级别时区，而不是访客所在时区。 例如，加利福尼亚的太平洋夏令时时时区会显示为GMT -07:00。
 
 1. （可选）为受众设置其他规则。
 
@@ -72,6 +72,6 @@ ht-degree: 26%
 * 创建受众
 * 定义受众类别
 
->[!VIDEO](https://video.tv.adobe.com/v/3507778?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-time-frame.md}}

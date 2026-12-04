@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '251'
 ht-degree: 36%
@@ -35,13 +35,13 @@ ht-degree: 36%
 
    访客配置文件参数通过 mbox（配置文件）进行传递。 您可以定位新访客或回访访客，也可以包含所有用户。
 
-   * [!UICONTROL 新访客]
-   * [!UICONTROL 回访访客]
-   * [!UICONTROL 在其他测试中]
-   * [!UICONTROL 不在其他测试中]
-   * [!UICONTROL 会话第一页]
-   * [!UICONTROL 不是会话的第一页]
-   * [!UICONTROL 类别亲和度]
+   * **[!UICONTROL 新访客]**
+   * **[!UICONTROL 回访访客]**
+   * **[!UICONTROL 在其他测试中]**
+   * **[!UICONTROL 不在其他测试中]**
+   * **[!UICONTROL 会话第一页]**
+   * **[!UICONTROL 不是会话的第一页]**
+   * **[!UICONTROL 类别亲和度]**
 
    使用新的 `mboxPC` 为每个 mbox 调用在本地 Edge 内存中创建访客轮廓。 30分钟不活动后，配置文件将保存到[!DNL Target]数据库，可从其他Edge访问。
 
@@ -59,6 +59,6 @@ ht-degree: 36%
 * 创建受众
 * 定义受众类别
 
->[!VIDEO](https://video.tv.adobe.com/v/3507778?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-visitor-profile.md}}

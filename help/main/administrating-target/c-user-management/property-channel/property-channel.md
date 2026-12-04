@@ -306,7 +306,7 @@ ht-degree: 21%
 * 属性和工作区的概念，以及这些边界和分组如何工作以允许控制用户的访问级别
 * 组织可以考虑的不同属性示例
 
->[!VIDEO](https://video.tv.adobe.com/v/19042/)
+>[!VIDEO](https://video.tv.adobe.com/v/3421735?captions=chi_hans)
 
 +++
 

@@ -432,7 +432,7 @@ ht-degree: 9%
 
 [!DNL Target] **[!UICONTROL 管理]**&#x200B;菜单UI（以前称为&#x200B;**[!UICONTROL 安装程序]**）已重新设计，以提供更好的性能、缩短发布新功能时所需的维护时间并改善整个产品的用户体验。 视频中的信息正确，但选项的位置略有不同。 视频提及了`option.name`和`option.id`，它们已分别替换为`offer.name`和`offer.id`。
 
->[!VIDEO](https://video.tv.adobe.com/v/23253/)
+>[!VIDEO](https://video.tv.adobe.com/v/33361?captions=chi_hans)
 
 +++
 

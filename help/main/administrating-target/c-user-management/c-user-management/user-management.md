@@ -159,7 +159,7 @@ ht-degree: 19%
 
 [!DNL Target] **[!UICONTROL 管理]**&#x200B;菜单UI（以前称为&#x200B;**[!UICONTROL 安装程序]**）已重新设计，以提供更好的性能、缩短发布新功能时所需的维护时间并改善整个产品的用户体验。 以下视频中的信息通常正确，但各个选项所处的位置可能略有不同。 更新后的视频很快就会发布。
 
->[!VIDEO](https://video.tv.adobe.com/v/19463/)
+>[!VIDEO](https://video.tv.adobe.com/v/3421729?captions=chi_hans)
 
 +++
 

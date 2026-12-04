@@ -211,7 +211,7 @@ ht-degree: 21%
   * 向工作区添加属性
 * 了解默认工作区
 
->[!VIDEO](https://video.tv.adobe.com/v/19463/)
+>[!VIDEO](https://video.tv.adobe.com/v/3421729?captions=chi_hans)
 
 +++
 

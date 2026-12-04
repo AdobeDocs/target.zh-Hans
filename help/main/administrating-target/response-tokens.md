@@ -102,7 +102,7 @@ ht-degree: 9%
    <tr><td><code>profile.categoryAffinities</code></td><td>以字符串形式返回访客排名前5的类别的数组。</td></tr>
    <tr><td>活动</td><td><code>activity.name</code><br><code>activity.id</code><br><code>experience.name</code><br><code>experience.id</code><br><code>offer.name</code><br><code>offer.id</code></td><td>当前活动的详细信息。<br>请注意，优惠参数的值是在体验级别上评估的。</td></tr>
    <tr><td>地域</td><td><code>geo.country</code><br><code>geo.countryCode</code><br><code>geo.state</code><br><code>geo.city</code><br><code>geo.zip</code><br><code>geo.dma</code><br><code>geo.domainName</code><br><code>geo.ispName</code><br><code>geo.connectionSpeed</code><br><code>geo.mobileCarrier</code></td><td>请参阅<a href="/help/main/c-target/c-audiences/c-target-rules/geo.md">地域</a>以了解在活动中使用地域定位的详细信息。</td></tr>
-   <tr><td rowspan="2">流量分配方法<br>（仅适用于<b>[！UICONTROL自动定位]</b>和<b>[！UICONTROL Automated Personalization]</b>活动。）</td><td><code>experience.trafficAllocationId</code></td><td>如果访客因处于“control”流量中而获得体验，则返回0；如果访客从“targeted”流量分配获得体验，则返回1。</td></tr>
+   <tr><td rowspan="2">流量分配方法<br>（仅适用于<b>[!UICONTROL 自动定位]</b>和<b>[!UICONTROL Automated Personalization]</b>活动。）</td><td><code>experience.trafficAllocationId</code></td><td>如果访客因处于“control”流量中而获得体验，则返回0；如果访客从“targeted”流量分配获得体验，则返回1。</td></tr>
    <tr><td><code>experience.trafficAllocationType</code></td><td>返回“control”或“targeted”。</td></tr>
    </tbody>
    </table>

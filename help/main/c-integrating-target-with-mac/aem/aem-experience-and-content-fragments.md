@@ -67,7 +67,7 @@ ht-degree: 12%
 | [**[!UICONTROL A/B 测试]**](/help/main/c-activities/t-test-ab/test-ab.md) | 是 |
 | [**[!UICONTROL 自动分配]**](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md) | 是 |
 | [**[!UICONTROL Auto-Target（自动定位）]**](/help/main/c-activities/auto-target/auto-target-to-optimize.md) | 是 |
-| [**[!UICONTROL Automated Personalization ]**(AP)](/help/main/c-activities/t-automated-personalization/automated-personalization.md) | 是 |
+| [**[!UICONTROL Automated Personalization &#x200B;]**(AP)](/help/main/c-activities/t-automated-personalization/automated-personalization.md) | 是 |
 | [**[!UICONTROL 体验定位&#x200B;]**(XT)](/help/main/c-activities/t-experience-target/experience-target.md) | 是 |
 | [**[!UICONTROL 多变量测试&#x200B;]**(MVT)](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md) | 否 |
 | [**[!UICONTROL 推荐]**](/help/main/c-recommendations/recommendations.md) | 否 |

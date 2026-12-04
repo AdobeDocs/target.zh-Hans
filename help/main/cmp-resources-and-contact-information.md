@@ -44,7 +44,7 @@ ht-degree: 76%
 
 发现&#x200B;**[!UICONTROL Adobe Target社区]**：您的见解和协作中心。
 
-**[!UICONTROL Adobe Target社区论坛]**是您[!DNL Adobe Targe]t所有内容的首选目标。 无论您是刚刚入门还是经验丰富的从业者，该社区都为您提供了宝贵的机会，以便：
+**[!UICONTROL Adobe Target社区论坛]**&#x200B;是您[!DNL Adobe Targe]t所有内容的首选目标。 无论您是刚刚入门还是经验丰富的从业者，该社区都为您提供了宝贵的机会，以便：
 
 * **探索[!DNL Target]功能**：了解最佳实践并探索使用[!DNL Target]的新方法。
 * **连接和协作**：与同行和[!DNL Adobe]专家互动以共享见解并一起解决挑战。

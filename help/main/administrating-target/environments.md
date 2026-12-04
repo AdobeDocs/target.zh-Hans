@@ -99,7 +99,7 @@ ht-degree: 9%
 >
 >[!DNL Recommendations]如果主机变换主机组，则 用户必须重建自己的行为数据库和产品数据库。
 >
->在 [!DNL Adobe Experience Platform] 数据流](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=en#target){target=_blank}中指定[默认环境时，此设置将覆盖[!DNL Target]中的设置。
+>在 [!DNL Adobe Experience Platform] 数据流[&#128279;](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=en#target){target=_blank}中指定默认环境时，此设置将覆盖[!DNL Target]中的设置。
 
 ## [!BADGE Premium]{type=Positive url="/help/main/c-intro/intro.md#premium newtab=true" tooltip="查看Target Premium中包含的内容。"}推荐：按环境（主机组）筛选收藏集和排除项 {#recs-environment}
 

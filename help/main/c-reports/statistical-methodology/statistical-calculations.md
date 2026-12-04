@@ -46,7 +46,7 @@ ht-degree: 0%
 
 以下各节将说明报表各列后面的计算，如下图所示。
 
-显示A/B测试活动的[!UICONTROL 转化率]、[!UICONTROL 平均提升度和置信区间]以及[!UICONTROL 置信度]的目标报告。](/help/main/c-reports/statistical-methodology/img/target_report.png)![
+显示A/B测试活动的[!UICONTROL 转化率]、[!UICONTROL 平均提升度和置信区间]以及[!UICONTROL 置信度]的目标报告。![&#128279;](/help/main/c-reports/statistical-methodology/img/target_report.png)
 
 ### 转化率和每位访客带来的收入(RPV)
 
@@ -92,7 +92,7 @@ ht-degree: 0%
 
 ### 提升度
 
-下图显示了[!DNL Target]报表中的&#x200B;**[!UICONTROL 提升]**&#x200B;和提升&#x200B;]**的**[!UICONTROL &#x200B;置信区间。 数字表示提升度范围的平均值，箭头则反映提升度是正还是负。 箭头以灰色显示，直到置信度超过95%。 置信度超过此阈值后，箭头将变为绿色或红色，具体取决于提升度为正或负。
+下图显示了[!DNL Target]报表中的&#x200B;**[!UICONTROL 提升]**&#x200B;和提升&#x200B;**的**&#x200B;置信区间。 数字表示提升度范围的平均值，箭头则反映提升度是正还是负。 箭头以灰色显示，直到置信度超过95%。 置信度超过此阈值后，箭头将变为绿色或红色，具体取决于提升度为正或负。
 
 <p style="text-align:center;"><img width="35%" src="img/lift.png"></p>
 
@@ -120,7 +120,7 @@ Lift(Experience N) = (Performance_Experience_N - Performance_Control)/ Performan
 
 <p style="text-align:center;"><img width="40%" src="img/lift_CI.png"></p>
 
-此计算使用“Delta”方法，本文档](/help/main/assets/confidence_interval_lift.pdf)中对此方法的描述更详细。[
+此计算使用“Delta”方法，本文档[&#128279;](/help/main/assets/confidence_interval_lift.pdf)中对此方法的描述更详细。
 
 ### [!UICONTROL 置信度]
 

@@ -164,7 +164,7 @@ ht-degree: 8%
 
    >[!NOTE]
    >
-   >**[!UICONTROL 新版本]**&#x200B;和内容&#x200B;]**上的**[!UICONTROL &#x200B;更新是唯一适用于[!DNL Target]的通知类别。 其他类别适用于其他[!DNL Adobe]解决方案。
+   >**[!UICONTROL 新版本]**&#x200B;和内容&#x200B;**上的**&#x200B;更新是唯一适用于[!DNL Target]的通知类别。 其他类别适用于其他[!DNL Adobe]解决方案。
 
 1. Select警报在浏览器中显示的通知。
 

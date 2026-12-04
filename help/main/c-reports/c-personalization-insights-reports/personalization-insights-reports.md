@@ -46,7 +46,7 @@ ht-degree: 19%
 
 >[!ENDSHADEBOX]
 
-**[!UICONTROL Automated Personalization]** (AP)和&#x200B;**[!UICONTROL 自动定位]** (AT)活动的用户可以使用两个专用报表： [**[!UICONTROL 自动化区段&#x200B;]**报表](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md)和[**[!UICONTROL 重要属性]**&#x200B;报表](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md)。 它们共同提供了有关您的AP和AT活动背后的[!DNL Target]个性化模型如何个性化访客流量的更多信息。 [随机林算法](/help/main/c-activities/t-automated-personalization/algo-random-forest.md)是这些模型的基础。
+**[!UICONTROL Automated Personalization]** (AP)和&#x200B;**[!UICONTROL 自动定位]** (AT)活动的用户可以使用两个专用报表： [**[!UICONTROL 自动化区段&#x200B;]**&#x200B;报表](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md)和[**[!UICONTROL 重要属性]**&#x200B;报表](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md)。 它们共同提供了有关您的AP和AT活动背后的[!DNL Target]个性化模型如何个性化访客流量的更多信息。 [随机林算法](/help/main/c-activities/t-automated-personalization/algo-random-forest.md)是这些模型的基础。
 
 有两个&#x200B;**[!UICONTROL Personalization Insights]**&#x200B;报告可用：
 

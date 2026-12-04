@@ -139,7 +139,7 @@ ht-degree: 14%
 
    请注意以下注意事项：
 
-   * 对于[**[!UICONTROL 自动定位&#x200B;]**活动](/help/main/c-activities/auto-target/auto-target-to-optimize.md)，没有选项可用来选择**[!UICONTROL &#x200B;访客&#x200B;]**作为计数方法。**[!UICONTROL &#x200B;自动定位&#x200B;]**是唯一不能由访客绘制的活动类型。
+   * 对于[**[!UICONTROL 自动定位&#x200B;]**&#x200B;活动](/help/main/c-activities/auto-target/auto-target-to-optimize.md)，没有选项可用来选择&#x200B;**[!UICONTROL &#x200B;访客&#x200B;]**&#x200B;作为计数方法。**[!UICONTROL &#x200B;自动定位&#x200B;]**&#x200B;是唯一不能由访客绘制的活动类型。
    * 对于使用[Analytics作为报表源(A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md)的活动，不能累计绘制访客、访问次数或展示次数。
 
    +++

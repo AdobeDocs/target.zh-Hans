@@ -55,6 +55,6 @@ ht-degree: 0%
 
 1. 单击&#x200B;**[!UICONTROL 删除]**&#x200B;图标（![删除图标](/help/main/assets/icons/DeleteOutline.svg)）。
 
-在删除文件夹之前，请参阅删除项目](/help/main/c-experiences/c-manage-content/assets-working.md#delete)时的[注意事项。
+在删除文件夹之前，请参阅删除项目[&#128279;](/help/main/c-experiences/c-manage-content/assets-working.md#delete)时的注意事项。
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-assets-upload.md}}

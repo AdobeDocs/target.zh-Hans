@@ -53,8 +53,8 @@ ht-degree: 5%
    |--- |--- |
    | **[!UICONTROL 表格视图]** （![表格视图图标](/help/main/assets/icons/Table.svg) ） | 报表即表格。 查看[表视图](#table-view)。 |
    | **[!UICONTROL 图形视图]** （![图形视图图标](/help/main/assets/icons/GraphTrend.svg) ） | 以图表形式显示的报表。 查看[图形视图](#graph-view)。 |
-   | **[!UICONTROL 自动化区段]** （![自动化区段报表](/help/main/assets/icons/AutomatedSegment.svg) ） | [**[!UICONTROL 自动化区段&#x200B;]**报告](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md)。 |
-   | **[!UICONTROL 重要属性]** （![重要属性图标](/help/main/assets/icons/ViewList.svg) ） | [**[!UICONTROL 重要属性&#x200B;]**报告](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md)。 |
+   | **[!UICONTROL 自动化区段]** （![自动化区段报表](/help/main/assets/icons/AutomatedSegment.svg) ） | [**[!UICONTROL 自动化区段&#x200B;]**&#x200B;报告](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md)。 |
+   | **[!UICONTROL 重要属性]** （![重要属性图标](/help/main/assets/icons/ViewList.svg) ） | [**[!UICONTROL 重要属性&#x200B;]**&#x200B;报告](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md)。 |
 
 ## 表格视图 {#table-view}
 

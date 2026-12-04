@@ -78,7 +78,7 @@ Select活动的报表源： [!DNL Target]、[!DNL Adobe Analytics]或[!DNL Adobe
 | **[!DNL Adobe Customer Journey Analytics]** | 使用[!DNL Customer Journey Analytics]报表的活动 |
 | 每个活动&#x200B;**[!UICONTROL Select]** | 为其选择的报表源支持的任何活动 |
 
-若要使用报表源不同于帐户级别设置的活动，请为每个活动&#x200B;]**将该设置更改为**[!UICONTROL  Select。
+若要使用报表源不同于帐户级别设置的活动，请为每个活动&#x200B;**将该设置更改为** Select。
 
 某些活动类型具有例外：
 

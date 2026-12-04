@@ -90,7 +90,7 @@ ht-degree: 16%
 | 订单金额 | 在插入下单mbox时可用。 |
 | 订单标志 | 指示重复或极端订单。 有关确定何时将订单标记为极端的规则，请参阅[排除极端值](/help/main/c-reports/c-report-settings/excluding-extreme-orders.md#exclude-extreme-values)。 |
 | 产品 ID | 用逗号连接的产品ID的总长度不得超过255个字符。 否则，ID将不会在报表中正确显示。 例如，如果您的订单具有ID为“aa， bb”的产品，则总长度为“aa，bb” = 5。 |
-| 体验 | 在&#x200B;**[!UICONTROL A/B测试]**、**[!UICONTROL 体验定位]** (XT)和&#x200B;**[!UICONTROL 多变量测试]** (MVT)活动的&#x200B;**[!UICONTROL 订单详细信息]**&#x200B;报表中，**[!UICONTROL 体验]**&#x200B;列包含体验`localId`。 这是产品建议令牌中 `$campaign.recipe.id` 的值输出。<br>**[!UICONTROL Automated Personalization ]**(AP)活动没有**[!UICONTROL  Experience ]**列。**[!UICONTROL &#x200B;算法名称&#x200B;]**列已替换为“控制”与“目标”术语，如[!DNL Target].<br>**[!UICONTROL 推荐]**&#x200B;活动中的其他位置所示。 |
+| 体验 | 在&#x200B;**[!UICONTROL A/B测试]**、**[!UICONTROL 体验定位]** (XT)和&#x200B;**[!UICONTROL 多变量测试]** (MVT)活动的&#x200B;**[!UICONTROL 订单详细信息]**&#x200B;报表中，**[!UICONTROL 体验]**&#x200B;列包含体验`localId`。 这是产品建议令牌中 `$campaign.recipe.id` 的值输出。<br>**[!UICONTROL Automated Personalization &#x200B;]**(AP)活动没有&#x200B;**[!UICONTROL &#x200B; Experience &#x200B;]**&#x200B;列。**[!UICONTROL &#x200B;算法名称&#x200B;]**&#x200B;列已替换为“控制”与“目标”术语，如[!DNL Target].<br>**[!UICONTROL 推荐]**&#x200B;活动中的其他位置所示。 |
 
 >[!NOTE]
 >

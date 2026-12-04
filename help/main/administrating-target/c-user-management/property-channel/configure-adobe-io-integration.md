@@ -71,7 +71,7 @@ ht-degree: 16%
 
 1. 单击&#x200B;**[!UICONTROL 集成]**&#x200B;选项卡。
 
-1. （视情况而定）若要添加新集成，请单击“添加集成”****，选择所需的集成，然后单击“保存”****。
+1. （视情况而定）若要添加新集成，请单击“添加集成”**&#x200B;**，选择所需的集成，然后单击“保存”**&#x200B;**。
 
 1. 从&#x200B;**[!UICONTROL 产品角色]**&#x200B;下拉列表中选择该工作区的所需角色。 有关每个角色的描述，请参阅[术语和定义](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#terms)。
 

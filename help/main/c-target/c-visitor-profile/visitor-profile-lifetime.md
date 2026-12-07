@@ -1,7 +1,7 @@
 ---
 keywords: 概述和参考
-description: 了解有关访客配置文件何时在[!DNL Adobe Target]过期的更多信息。
-title: 访客个人资料生命周期是什么？我可以延长它吗？
+description: 了解访客配置文件在Adobe Target中的过期时间以及如何延长配置文件生命周期。
+title: 访客配置文件生命周期
 feature: Audiences
 role: Admin
 level: Beginner
@@ -16,17 +16,25 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: fcc3eaa6fcd6182dba6efeb475fff9b44375b3fd
 workflow-type: tm+mt
-source-wordcount: '147'
-ht-degree: 62%
+source-wordcount: '150'
+ht-degree: 35%
 ---
-# 访客轮廓生命周期
+# 访客配置文件生命周期 {#visitor-profile-lifetime}
 
-默认情况下，[!DNL Adobe Target]中的访客配置文件会在访客处于不活动状态14天后过期。 轮廓生命周期可延长。
+>[!BEGINSHADEBOX]
 
-[请联系客户关怀团队或您的 Adobe 顾问](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)，以免费延长轮廓生命周期。 生命周期可设置为长达 90 天。
+**在此页面上：**&#x200B;了解访客配置文件在[!DNL Adobe Target]后何时过期，以及如何延长配置文件生命周期。
 
-如果您的配置文件扩展时间超出默认值，则无需下载新的[!DNL Platform Web SDK]文件或at.js文件。
+>[!ENDSHADEBOX]
 
-没有为现有的配置文件重置到期日期。 如果旧访客 15 天没有回访，则配置文件会过期。 如果旧访客在原始两周配置文件过期之前回访，则将配置文件重置到延长的生命周期。 所有新访客配置文件均被设置为延长的配置文件生命周期。
+默认情况下，[!DNL Adobe Target]中的访客配置文件会在访客处于不活动状态14天后过期。 配置文件生命周期可延长到90天，而无需支付额外费用。 要扩展此功能，请[联系客户关怀团队或Adobe顾问](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)。
+
+延长配置文件生命周期不需要下载新的[!DNL Platform Web SDK]文件或at.js文件。
+
+不会重置现有配置文件的到期日期：
+
+* 如果旧访客 15 天没有回访，则配置文件会过期。
+* 如果旧访客在原始两周配置文件过期之前回访，则将配置文件重置到延长的生命周期。
+* 所有新访客配置文件均被设置为延长的配置文件生命周期。

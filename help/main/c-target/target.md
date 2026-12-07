@@ -1,7 +1,7 @@
 ---
 keywords: 定位；受众
-description: 了解如何使用[!DNL Adobe Target]中的受众将不同的内容和体验定位到特定的受众，以优化您的Web营销工作。
-title: 如何使用[!UICONTROL 受众]将不同的内容定位到特定的区段？
+description: 了解如何使用Adobe Target中的受众向特定访客组显示各种内容和体验。
+title: 开始使用受众
 feature: Audiences
 role: User
 level: Beginner
@@ -18,36 +18,43 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: fcc3eaa6fcd6182dba6efeb475fff9b44375b3fd
 workflow-type: tm+mt
-source-wordcount: '321'
-ht-degree: 38%
+source-wordcount: '302'
+ht-degree: 5%
 ---
-# 开始使用受众
+# 开始使用受众 {#get-started-audiences}
 
-使用[!DNL Adobe Target]中的受众将不同的内容和体验定位到特定的受众，即在适当的时间向适当的人员展示恰当的信息，从而优化网站营销。
+>[!BEGINSHADEBOX]
 
-受众是指一组看到定位活动的相似活动参加者。 受众是具有相同特征的人群，例如新访客、回访访客或来自加利福尼亚的回访访客。 如果将访客视为目标受众的一部分，则 [!DNL Target] 根据在活动创建期间定义的标准决定要显示何种体验。
+**在此页面上：**&#x200B;了解受众是什么以及[!DNL Target]如何使用它们向适当的人员显示适当的内容。
 
-默认情况下，流量会在体验之间平均拆分。 但是，您可以为每个体验指定百分比目标。
+>[!ENDSHADEBOX]
 
-受众也可以基于规则。 基于规则的受众基于收集到的有关访客的信息，例如访客位置、浏览器、操作系统、移动设备或其他数据。
+[!DNL Adobe Target]中的受众将不同的内容和体验定位到特定的访客组，这可以通过在正确的时间向正确的人员显示正确的消息来优化Web营销。
+
+受众是指一组看到定位活动的相似活动参加者。 受众的成员具有相同的特征，例如新访客、回访访客或来自加利福尼亚的回访访客。 受众也可以基于规则。 基于规则的受众基于收集到的有关访客的信息，例如访客位置、浏览器、操作系统、移动设备或其他数据。
+
+当访客登陆设置活动的页面时，[!DNL Target]会确定访客是否符合为活动标识的受众成员条件：
+
+* 如果访客被识别为目标受众的一部分，则[!DNL Target]会根据在活动创建期间定义的条件确定要显示的体验。 默认情况下，流量在体验之间平均分配，但可以为每个体验指定百分比目标。
+* 如果访客不能被识别为目标受众的成员，则会向该访客显示默认内容，且不包含在该活动的报表中。
 
 要向所有人显示相同的内容，但按组划分报表数据，请使用区段过滤器，而不是受众。
 
-如果访客登陆到您设置了活动的页面，[!DNL Target] 会确定访客是否符合为活动标识的受众成员条件。 如果访客不能被认定为目标受众的成员，则会向其显示默认内容，且不包含在该活动的报表中。
+## 培训视频 {#training-video}
 
-如果访客可以被认定为目标受众的成员，则 [!DNL Target] 会根据创建活动时设立的标准确定要向访客显示的体验。
++++ 活动定位(2:13)
 
-## 培训视频：活动定位(2:13) ![教程徽章](/help/main/assets/tutorial.png)
+以下视频包含有关设置定位和受众的信息：
 
-以下视频包含有关设置定位和受众的信息。
-
-* 为活动分配受众
+* 将受众分配给活动
 * 增加或减少流量
-* 选择流量分配方法
+* Select流量分配方法
 * 在不同的体验之间分配流量
 
->[!VIDEO](https://video.tv.adobe.com/v/3507597?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/17385)
+
++++
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-target.md}}

@@ -21,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
 source-wordcount: '497'
 ht-degree: 2%
@@ -72,7 +72,7 @@ ht-degree: 2%
 
    若要创建不在&#x200B;**[!UICONTROL 受众库]**&#x200B;中的新受众，请单击&#x200B;**[!UICONTROL 创建受众]**，定义受众，然后单击&#x200B;**[!UICONTROL 完成]**。
 
-   在[创建受众工作流](/help/main/c-target/c-audiences/audiences.md)期间，您可以从以下选项中进行选择：
+   在[创建受众工作流](/help/main/c-target/c-audiences/create-audience.md)期间，您可以从以下选项中进行选择：
 
    * **[!UICONTROL 受众库]**：创建保存到&#x200B;**[!UICONTROL 受众库]**&#x200B;的按需受众，该受众可在其他活动中重复使用。
    * **[!UICONTROL 仅限此活动]**：创建未保存到&#x200B;**[!UICONTROL 受众库]**&#x200B;且只能用于当前活动的[特定活动受众](/help/main/c-target/creating-activity-only-audience.md)。

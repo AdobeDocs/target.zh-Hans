@@ -47,7 +47,7 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
+source-git-commit: 8f73984fe921e25296d5b7d30f186936c127a3ea
 workflow-type: tm+mt
 source-wordcount: '2434'
 ht-degree: 23%
@@ -90,13 +90,13 @@ ht-degree: 23%
 
 +++ [!DNL Adobe]是否有社区/论坛，以便我可以找到关于[!DNL Target]的答案和更多信息？
 
-[Target社区论坛](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community?profile.language=zh-Hans){target=_blank}连接[!DNL Target]名从业者。 成员共享专业知识、提出问题并与使用[!DNL Target]推动个性化和实验的其他人协作。 一个欣欣向荣的社区有赖于积极的参与，因此贡献见解和经验有助于其他人取得成功。
+[Target社区论坛](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community){target=_blank}连接[!DNL Target]名从业者。 成员共享专业知识、提出问题并与使用[!DNL Target]推动个性化和实验的其他人协作。 一个欣欣向荣的社区有赖于积极的参与，因此贡献见解和经验有助于其他人取得成功。
 
 +++
 
 +++ [!DNL Target]支持哪些浏览器？
 
-[支持的浏览器](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html?lang=zh-Hans){target=_blank}矩阵包含更多详细信息。 支持包括两个方面：[!DNL Target Standard]和[!DNL Target Premium]界面，以及桌面和设备上的最终用户浏览器支持。
+[支持的浏览器](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html){target=_blank}矩阵包含更多详细信息。 支持包括两个方面：[!DNL Target Standard]和[!DNL Target Premium]界面，以及桌面和设备上的最终用户浏览器支持。
 
 [!DNL Target]接口支持[!DNL Safari]。 可以在[!DNL Safari]中创建基于表单的活动，它具有&#x200B;**[!UICONTROL 可视化体验编辑器]** (VEC)和&#x200B;**[!UICONTROL 增强型体验编辑器]** (EEC)之外的所有功能，但[!DNL Safari]不支持这些功能。 要在VEC或EEC中编辑体验，请使用[!DNL Google Chrome]。
 
@@ -172,7 +172,7 @@ ht-degree: 23%
 
 +++ 我是否可以安排在固定时间开始和结束活动？
 
-通过指定开始日期和结束日期，使用三步活动工作流的[!UICONTROL 目标和设置]&#x200B;[&#128279;](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_DCBDC354261F420EBD4B43EA34947BAC)步骤中的计划功能。
+通过指定开始日期和结束日期，使用三步活动工作流的[!UICONTROL 目标和设置]](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_DCBDC354261F420EBD4B43EA34947BAC)步骤中的[计划功能。
 
 请记住激活该活动，因为只有实时活动才遵守指定的计划。 达到结束日期后，活动将进入&#x200B;**[!UICONTROL 已结束]**&#x200B;状态。
 
@@ -217,31 +217,31 @@ ht-degree: 23%
 
 +++ 我是否可以在活动中创建特定于该活动的受众区段？ 此类受众不应在受众库中创建，因为这样将无法重复使用。
 
-[仅限该活动的受众功能](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483)定义该活动的本地受众。
+[仅限该活动的受众功能](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience)定义该活动的本地受众。
 
 +++
 
 +++ 我如何根据用户的位置来进行定位？
 
-[地理位置受众](/help/main/c-target/c-audiences/c-target-rules/geo.md#concept_5B4D99DE685348FB877929EE0F942670)根据位置定位用户。 本页还介绍了此功能的准确度级别。
+[地理位置受众](/help/main/c-target/c-audiences/c-target-rules/geo.md#geo)根据位置定位用户。 本页还介绍了此功能的准确度级别。
 
 +++
 
 +++ 我是否可以根据会话页面上的某些属性来定位用户？
 
-最佳方式是使用mbox和[自定义受众](/help/main/c-target/c-audiences/c-target-rules/custom-parameters.md#concept_C4C6E00D7C5A4BE9B72D471DB2E3027B)来提供合适的体验。
+最佳方式是使用mbox和[自定义受众](/help/main/c-target/c-audiences/c-target-rules/custom-parameters.md#custom-parameters)来提供合适的体验。
 
 +++
 
 +++ 我是否可以根据多次访问中的访客属性提供体验？ 我是否可以将流量随机拆分成两部分？
 
-[配置文件脚本功能](/help/main/c-target/c-visitor-profile/profile-parameters.md#concept_8C07AEAB0A144FECA8B4FEB091AED4D2)是一种强大的个性化体验方式，尽管它需要编写代码。
+[配置文件脚本功能](/help/main/c-target/c-visitor-profile/profile-parameters.md#profile-scripts)是一种强大的个性化体验方式，尽管它需要编写代码。
 
 +++
 
 +++ 我能否启动只有少数访客的活动？
 
-使用Target三步引导式工作流（“定位”页面）[&#128279;](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-audience.md#select-audience)的步骤2中的百分比分配控件来确定如何设置活动。
+使用Target三步引导式工作流（“定位”页面）](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-audience.md#select-audience)的[步骤2中的百分比分配控件来确定如何设置活动。
 
 +++
 
@@ -283,7 +283,7 @@ ht-degree: 23%
 
 +++ 我有多个域。 一个域需要启用增强型体验编辑器，而其他域需要禁用该编辑器。 我该如何处理？
 
-使用活动级别[&#128279;](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec)的增强型体验编辑器选项覆盖默认设置（**[!UICONTROL 管理]** > **[!UICONTROL 可视化体验编辑器]**）。
+使用活动级别](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec)的[增强型体验编辑器选项覆盖默认设置（**[!UICONTROL 管理]** > **[!UICONTROL 可视化体验编辑器]**）。
 
 +++
 
@@ -348,7 +348,7 @@ CSS选择器是一个大小选择器。 可使用此部分进行细微的修改�
 集成的以下方面提供了关键功能：
 
 * [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)
-* [客户属性](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=zh-Hans)
+* [客户属性](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html)
 * [受众](/help/main/c-integrating-target-with-mac/mmp.md)
 
 +++
@@ -375,7 +375,7 @@ CSS选择器是一个大小选择器。 可使用此部分进行细微的修改�
 
 +++ 我是否可以更改用于评估报表的控制体验？或者将计数方法从“访客”更改为“访问次数”？
 
-使用报表页面[&#128279;](/help/main/c-reports/c-report-settings/report-settings.md#section_D99CE462107D45CABE0960F820E1E972)上的设置齿轮进行这些更改。 设置描述说明了计算方式的差异。
+使用报表页面](/help/main/c-reports/c-report-settings/report-settings.md#section_D99CE462107D45CABE0960F820E1E972)上的[设置齿轮进行这些更改。 设置描述说明了计算方式的差异。
 
 +++
 
@@ -395,7 +395,7 @@ CSS选择器是一个大小选择器。 可使用此部分进行细微的修改�
 
 +++ 在哪里可以了解有关[!DNL Target] API的更多信息？
 
-[交付API、NodeJS SDK和推荐API文档](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html?lang=zh-Hans){target=_blank}提供了有关API的详尽文档。
+[交付API、NodeJS SDK和推荐API文档](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html){target=_blank}提供了有关API的详尽文档。
 
 +++
 
@@ -403,7 +403,7 @@ CSS选择器是一个大小选择器。 可使用此部分进行细微的修改�
 
 +++ 我如何知道[!DNL Target]的可用性状态？
 
-[Adobe系统状态页面](/help/main/r-release-notes/system-status-updates.md#concept_5CBDF506BEFA40E483CC7DE0DA915EAD)显示[!DNL Adobe]产品和[!DNL Experience Cloud]解决方案（包括[!DNL Target]）的状态。 此页面可帮助确定问题是由系统更新还是例行维护所致。
+[Adobe系统状态页面](/help/main/r-release-notes/system-status-updates.md)显示[!DNL Adobe]产品和[!DNL Experience Cloud]解决方案（包括[!DNL Target]）的状态。 此页面可帮助确定问题是由系统更新还是例行维护所致。
 
 +++
 

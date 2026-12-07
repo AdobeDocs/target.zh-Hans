@@ -2,7 +2,7 @@
 keywords: 创建推荐;推荐活动;新建推荐;推荐概述
 description: 了解如何使用[!DNL Target] [!UICONTROL 可视化体验编辑器] (VEC)创建[!DNL Recommendations]活动。
 title: 创建[!DNL Recommendations]活动
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
 feature: Recommendations
 role: User
 level: Intermediate
@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
 source-wordcount: '1169'
 ht-degree: 2%
@@ -55,7 +55,7 @@ ht-degree: 2%
 
 1. 指定活动URL，然后单击&#x200B;**[!UICONTROL 创建]**。
 
-   活动URL是显示推荐的页面。 [!DNL Target]不区分URL协议（[!DNL https]和[!DNL http]），因此`http://www.adobe.com/cn`和`https://www.adobe.com/cn`都匹配。
+   活动URL是显示推荐的页面。 [!DNL Target]不区分URL协议（[!DNL https]和[!DNL http]），因此`http://www.adobe.com`和`https://www.adobe.com`都匹配。
 
    此时将打开VEC并显示页面。
 
@@ -103,7 +103,7 @@ ht-degree: 2%
 
    >[!NOTE]
    >
-   >并非每个标准都在每个页面上正确运行。 要兼容当前项目或当前类别推荐，页面或mbox必须传入`entity.id`或`entity.categoryId`。 最好只显示兼容的标准。 要使不兼容的标准可用于该活动，请清除&#x200B;**[!UICONTROL 兼容]**&#x200B;复选框。 此复选框可能不会显示，具体取决于&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL 推荐]** > **[!UICONTROL 筛选不兼容的标准]**&#x200B;设置。 有关更多信息，请参阅[设置](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=zh-Hans){target=_blank}。
+   >并非每个标准都在每个页面上正确运行。 要兼容当前项目或当前类别推荐，页面或mbox必须传入`entity.id`或`entity.categoryId`。 最好只显示兼容的标准。 要使不兼容的标准可用于该活动，请清除&#x200B;**[!UICONTROL 兼容]**&#x200B;复选框。 此复选框可能不会显示，具体取决于&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL 推荐]** > **[!UICONTROL 筛选不兼容的标准]**&#x200B;设置。 有关更多信息，请参阅[设置](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank}。
 
 1. （可选）查找或创建标准：
 
@@ -152,7 +152,7 @@ ht-degree: 2%
 
    流程图涵盖了活动的受众、体验和成功量度。 从图中，可以进行以下更改：
 
-   * **受众**：默认情况下，所有访客都会看到推荐，但可以改为选择现有受众。 作为创建新受众的替代方法，可以创建[仅限该活动的受众](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483)，或者[可以合并多个受众](/help/main/c-target/combining-multiple-audiences.md#section_2F1CE9434CC04174B4BA2BFC89B85D77)，以构建临时受众。
+   * **受众**：默认情况下，所有访客都会看到推荐，但可以改为选择现有受众。 作为创建新受众的替代方法，可以创建[仅限该活动的受众](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience)，或者[可以合并多个受众](/help/main/c-target/combining-multiple-audiences.md#combine)，以构建临时受众。
    * **标准**：查看标准或更改集合（在&#x200B;**[!UICONTROL 标准]**&#x200B;标签旁边）。
    * **控制组**：更改查看控制体验的参加者所占的百分比。 在[!DNL Recommendations]活动中，控制组会看到没有任何推荐的页面。
    * **设计**：查看设计代码，或更改或删除设计。
@@ -178,6 +178,6 @@ ht-degree: 2%
 
 ## 培训视频：创建推荐活动(7:15) ![教程徽章](/help/main/assets/tutorial.png)
 
->[!VIDEO](https://video.tv.adobe.com/v/33958?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/27688)
 
 {{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-t-create-recs-activity-create-recs-activity.md}}

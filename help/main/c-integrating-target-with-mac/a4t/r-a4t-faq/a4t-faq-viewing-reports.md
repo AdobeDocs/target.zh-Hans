@@ -25,7 +25,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
 source-wordcount: '2627'
 ht-degree: 14%
@@ -78,7 +78,7 @@ ht-degree: 14%
 
 1. 在[!DNL Target] UI中，单击&#x200B;**[!UICONTROL 在Analytics中查看]**。
 
-1. 将&#x200B;**[!UICONTROL 活动展示次数]**&#x200B;列添加到[[!DNL Analytics Workspace]](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/home.html?lang=zh-Hans){target=_blank}报表。
+1. 将&#x200B;**[!UICONTROL 活动展示次数]**&#x200B;列添加到[[!DNL Analytics Workspace]](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/home.html){target=_blank}报表。
 
 1. 在&#x200B;**[!UICONTROL 活动展示次数]**&#x200B;列上，单击&#x200B;**[!UICONTROL 齿轮]**&#x200B;图标。
 
@@ -113,7 +113,7 @@ ht-degree: 14%
 
 [!DNL Reports & Analytics]将同接触归因模型应用于“活动展示次数”和“活动转化次数”，而[!DNL Analysis Workspace]显示原始量度，由于[!DNL Target]维度的持久性，这些量度可能会虚增。
 
-要计算[!DNL Analysis Workspace]中准确的&#x200B;**[!UICONTROL 活动展示次数]**&#x200B;和&#x200B;**[!UICONTROL 活动转化次数]**&#x200B;量度，请确保这两个量度都应用了&#x200B;**[!UICONTROL 同一接触]**&#x200B;归因模型。 可以通过单击列设置齿轮，启用&#x200B;**[!UICONTROL 非默认归因模型]**，然后选择&#x200B;**[!UICONTROL 同一联系]**&#x200B;来应用模型。 有关归因的详细信息，请参阅[Attribution IQ概述](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/attribution.html?lang=zh-Hans)。
+要计算[!DNL Analysis Workspace]中准确的&#x200B;**[!UICONTROL 活动展示次数]**&#x200B;和&#x200B;**[!UICONTROL 活动转化次数]**&#x200B;量度，请确保这两个量度都应用了&#x200B;**[!UICONTROL 同一接触]**&#x200B;归因模型。 可以通过单击列设置齿轮，启用&#x200B;**[!UICONTROL 非默认归因模型]**，然后选择&#x200B;**[!UICONTROL 同一联系]**&#x200B;来应用模型。 有关归因的详细信息，请参阅[Attribution IQ概述](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/attribution.html)。
 
 +++
 
@@ -140,7 +140,7 @@ ht-degree: 14%
 出于以下原因，同一访客可在[!DNL Analytics]中的多个体验中计数：
 
 * [!DNL Target]配置文件已过期，但[!DNL Analytics] Cookie仍然存在。 在此情况下，[!DNL Target]会重新评估用户，但[!DNL Analytics]会将该访客视为同一个人。
-* 如果访客使用`mbox3rdPartyId`，则当匿名访客与第三方ID配置文件合并时，[!DNL Target]可能会将该访客带入不同的体验以与第三方ID匹配。 有关更多信息，请参阅 [mbox3rdPartyID 的实时轮廓同步](/help/main/c-target/c-visitor-profile/3rd-party-id.md#concept_BF4113593F614987B1D3E359AE1C5732)。
+* 如果访客使用`mbox3rdPartyId`，则当匿名访客与第三方ID配置文件合并时，[!DNL Target]可能会将该访客带入不同的体验以与第三方ID匹配。 有关更多信息，请参阅 [mbox3rdPartyID 的实时轮廓同步](/help/main/c-target/c-visitor-profile/3rd-party-id.md#real-time-profile-syncing)。
 * [!DNL Analytics]可能会以与[!DNL Target]不同的方式跟踪作为同一访客的不同设备，以跟踪这些设备： [!DNL Target]中的第三方ID设置与[!DNL Analytics]中的设置不同。
 
 +++
@@ -200,7 +200,7 @@ ht-degree: 14%
 
 这两种体验在转换之前均被看到，因此它们都会获得订单的“点数”。 但是，系统中只发生了一个订单，总数反映了这一点。 对于[!DNL Target]报表，不会将[!DNL Target]活动与另一个活动进行比较，以查看哪个活动更成功，因此用户看到的所有活动获得点数并不重要。 比较单个活动中两个项目的结果。 用户不可能在同一活动中看到不同的体验，因此订单信用交叉污染并不重要。
 
-有关详细信息，请参阅[转化变量(eVar)](https://experienceleague.adobe.com/docs/analytics/admin/admin-tools/conversion-variables/conversion-var-admin.html?lang=zh-Hans)。
+有关详细信息，请参阅[转化变量(eVar)](https://experienceleague.adobe.com/docs/analytics/admin/admin-tools/conversion-variables/conversion-var-admin.html)。
 
 +++
 
@@ -214,7 +214,7 @@ A4T活动停用后的报表中的展示次数来源可以是QA模式流量。 [!
 
 +++ 目标量度无法访问高级设置
 
-对于使用[!DNL Analytics]作为报表源(A4T)的活动，目标量度在每次展示&#x200B;**设置时使用**&#x200B;[!UICONTROL &#x200B;递增计数并保持用户处于活动中&#x200B;]&#x200B;**和**。 这些设置是&#x200B;*不可配置的*。
+对于使用[!DNL Analytics]作为报表源(A4T)的活动，目标量度在每次展示&#x200B;]**设置时使用**[!UICONTROL &#x200B;递增计数并保持用户处于活动中&#x200B;]**和**[!UICONTROL 。 这些设置是&#x200B;*不可配置的*。
 
 有关详细信息，请参阅[指标定义 — A4T常见问题解答](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-metric-definition.md)中的“目标指标无法访问高级设置”。
 

@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: fcc3eaa6fcd6182dba6efeb475fff9b44375b3fd
 workflow-type: tm+mt
 source-wordcount: '891'
 ht-degree: 4%
@@ -78,9 +78,9 @@ ht-degree: 4%
 
    ![](assets/form_2.png)
 
-1. 单击&#x200B;**[!UICONTROL 添加受众细化]**，选择一个或多个[受众](/help/main/c-target/target.md#concept_A782F8481A5041EBA75103CB26376522)，然后单击&#x200B;**[!UICONTROL 完成]**。
+1. 单击&#x200B;**[!UICONTROL 添加受众细化]**，选择一个或多个[受众](/help/main/c-target/target.md#get-started-audiences)，然后单击&#x200B;**[!UICONTROL 完成]**。
 
-   在&#x200B;**[!UICONTROL 基于表单的体验编辑器]**&#x200B;中，完整的受众功能已取代细化。 现有活动的细化已迁移到[仅限活动的受众](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483)。
+   在&#x200B;**[!UICONTROL 基于表单的体验编辑器]**&#x200B;中，完整的受众功能已取代细化。 现有活动的细化已迁移到[仅限活动的受众](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience)。
 
 ## 将内容添加到位置 {#add-content}
 
@@ -151,6 +151,6 @@ ht-degree: 4%
 * 了解何时使用&#x200B;**[!UICONTROL 基于表单的体验编辑器]**，而不是&#x200B;**[!UICONTROL 可视化体验编辑器]**。
 * 使用细化来定位位置。
 
->[!VIDEO](https://video.tv.adobe.com/v/3507888?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/17390)
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-form-experience-composer.md}}

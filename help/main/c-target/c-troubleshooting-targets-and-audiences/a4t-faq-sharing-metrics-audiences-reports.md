@@ -24,10 +24,10 @@ topic_v2:
     internal-label: Troubleshooting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 0c265c27dbce4051d3973fd5cfc9125523a523e5
 workflow-type: tm+mt
-source-wordcount: '249'
-ht-degree: 8%
+source-wordcount: '254'
+ht-degree: 7%
 ---
 # 共享量度、受众和报表 - A4T 常见问题解答 {#a4t-faq-sharing-metrics-audiences-reports}
 
@@ -37,13 +37,13 @@ ht-degree: 8%
 
 >[!ENDSHADEBOX]
 
-此页面回答了当[!DNL Adobe Analytics]用作[!DNL Adobe Target] (A4T)的报表源时，有关共享量度、受众和报表的常见问题。
+Analytics for [!DNL Target] (A4T)为[!DNL Adobe Target]活动启用[!DNL Adobe Analytics]报告。 以下答案说明了如何与其他用户共享此类活动的量度、受众（区段）和报表。
 
 +++ 为不同的用户组策划报告
 
 通常会为不同的用户组创建测试视图，以便他们查看测试结果。 在[!DNL Analytics]中，可以创建书签以保存报表的当前视图，包括量度、日期范围、区段和其他数据。
 
-有关详细信息，请参阅[书签管理器](https://experienceleague.adobe.com/docs/analytics/analyze/reports-analytics/bookmarks.html?lang=zh-Hans)。
+有关详细信息，请参阅[书签管理器](https://experienceleague.adobe.com/docs/analytics/analyze/reports-analytics/bookmarks.html)。
 
 +++
 
@@ -51,6 +51,8 @@ ht-degree: 8%
 
 在测试中使用特殊量度和区段时，请考虑为优化团队创建一个用户组。 与组而不是单个成员共享这些量度和区段，以确保所有成员都有权访问区段和量度。 不过，只有管理员才能与组进行共享。
 
-有关详细信息，请参阅[共享区段](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/t-seg-share.html?lang=zh-Hans)和[共享计算量度](https://experienceleague.adobe.com/docs/analytics/components/calculated-metrics/calcmetric-workflow/cm-sharing.html?lang=zh-Hans)。
+有关详细信息，请参阅[共享区段](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/t-seg-share.html)和[共享计算量度](https://experienceleague.adobe.com/docs/analytics/components/calculated-metrics/calcmetric-workflow/cm-sharing.html)。
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-troubleshooting-targets-and-audiences-a4t-faq-sharing-metrics-audiences-reports.md}}

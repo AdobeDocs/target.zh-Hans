@@ -23,57 +23,52 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
-source-wordcount: '407'
-ht-degree: 43%
+source-wordcount: '415'
+ht-degree: 6%
 ---
-# 将报表受众应用于成功量度
+# 将报表受众应用于成功量度 {#apply-reporting-audience}
 
-选择一个可让用户符合[!DNL Adobe Target]中报表受众条件的成功量度。
+>[!BEGINSHADEBOX]
 
-对于所有活动，您都可以通过“**[!UICONTROL 应用位置]**”下拉列表将受众应用于成功量度，以便查看达到成功量度后的报表数量以及后续操作的报表数量。
+**在此页面上：**&#x200B;了解如何将报表受众应用到成功量度，以便报表显示从活动选定点开始该受众的数据。
+
+>[!ENDSHADEBOX]
+
+对于所有活动，**[!UICONTROL 应用的At]**&#x200B;下拉列表都会将受众应用到成功量度，以便在达到该量度后以及后续操作中可以查看报表数量。 例如，活动可定向从主页进入并到达转化页面的所有访客。 要在转化前对购物车添加超过$50的访客进行深入分析，请将受众应用到此时达到的成功量度。
 
 ![success_metric图像](assets/success_metric.png)
 
-例如，假设您为所有从您的主页进入并到达转化页面的访客创建了一个活动，但是您还希望进一步了解在转化之前向购物车中添加的商品金额高于 $50 的访客。
+## 选择受众适用的位置 {#applied-at}
 
-**[!UICONTROL Applied At]**&#x200B;下拉列表可能提供三个类别：
+**[!UICONTROL 应用的At]**&#x200B;下拉列表可能提供三个类别。 每个类别对应于访客必须访问的mbox。
 
-* 活动的任何访客
-* 仅限在活动中达到特定步骤的访客
-* 仅限达到转化的访客
-
-换言之，您可以指定访客必须到达活动登入页面上的 mbox，访客必须到达定义活动中间某个点处的 mbox，或访客必须到达活动结束时的转化 mbox。
+| 类别 | 访客必须已到达 |
+| --- | --- |
+| 活动的任何访客 | 活动的登录页面上的mbox |
+| 仅限在活动中达到特定步骤的访客 | 用于定义活动中间点的mbox |
+| 仅限达到转化的访客 | 活动末尾的转化mbox |
 
 >[!NOTE]
 >
->[成功量度](/help/main/c-activities/r-success-metrics/success-metrics.md#overview)只有在为活动配置后才可用。 如果您尚未定义成功量度，则只能从下拉列表中看到两个选项：**[!UICONTROL 促销活动条目]**&#x200B;和&#x200B;**[!UICONTROL 转化]**。
+>[成功量度](/help/main/c-activities/r-success-metrics/success-metrics.md#overview)只有在为活动配置后才可用。 如果未定义成功量度，下拉列表将仅显示两个选项：**[!UICONTROL 促销活动条目]**&#x200B;和&#x200B;**[!UICONTROL 转化]**。
 
+## 受众如何过滤数据 {#how-it-filters}
 
-## 注意事项
+指标在活动定义中按其顺序考虑，其中&#x200B;**[!UICONTROL 主要目标]**&#x200B;是最后一个。 只有从应用受众的量度开始的成功量度才会显示按受众分段的报表数据。 位于其前面的成功量度不按受众分段，而是显示所有访客数据。
 
-将报表受众应用于成功量度时，请考虑以下信息：
-
-* 只有从应用受众的量度开始的成功量度才会显示按受众分段的报表数据
-* 受众所应用量度之前的成功量度不会按受众分段，而是显示所有访客数据
-* 将根据量度在活动定义中的顺序来考虑这些量度，其中&#x200B;**[!UICONTROL 主要目标]**&#x200B;是最后一个目标。
-
-## 在报表中查看分段
-
-要在报表中查看分段，请从活动报表的&#x200B;**[!UICONTROL 受众]**&#x200B;下拉列表中选择所需的受众。
-
-![reporting_audience_dropdown图像](assets/reporting_audience_dropdown.png)
-
-## 示例
-
-考虑一个具有成功量度1、成功量度2、成功量度3和主要目标的活动。
-
-假设您在“登入”时设置了报表Audience1，在成功量度2时设置了报表Audience2。 受众将按以下方式筛选报表数据：
+例如，假定某个活动具有成功量度1、成功量度2、成功量度3和主要目标。 报表Audience1设置为“登入”，报表Audience2设置为“成功量度2”。 受众会按如下方式筛选报表数据：
 
 |  | 访客 | 成功量度1 | 成功量度2 | 成功量度3 | 主要目标 |
-| --- | --- | --- | --- | --- | --- |
+|---|---|---|---|---|---|
 | Audience1 | 已应用 | 已应用 | 已应用 | 已应用 | 已应用 |
 | Audience2 | 未应用 | 未应用 | 已应用 | 已应用 | 已应用 |
+
+## 在报表中查看分段 {#view-segmentation}
+
+要在报表中查看分段，请从活动报表中的&#x200B;**[!UICONTROL 受众]**&#x200B;下拉列表中选择所需的受众。
+
+![reporting_audience_dropdown图像](assets/reporting_audience_dropdown.png)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-apply-reporting-audience-success-metric.md}}

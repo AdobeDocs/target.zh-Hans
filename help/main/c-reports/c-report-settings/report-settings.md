@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
+source-git-commit: fcc3eaa6fcd6182dba6efeb475fff9b44375b3fd
 workflow-type: tm+mt
 source-wordcount: '1932'
 ht-degree: 14%
@@ -103,7 +103,7 @@ ht-degree: 14%
 | 1 | **[!UICONTROL 预设]** | 从下拉列表中Select已保存的预设。 请参阅[创建和管理预设](#create-and-manage-presets)。 |
 | 2 | **[!UICONTROL 更多选项]** （![更多选项图标](/help/main/assets/icons/MoreSmallListVert.svg) ） | 访问&#x200B;**[!UICONTROL 另存为新]**&#x200B;和&#x200B;**[!UICONTROL 删除]**&#x200B;选项。 |
 | 3 | **[!UICONTROL 报表量度]** | Select要显示在图形和图表中的其他[成功量度](/help/main/c-activities/r-success-metrics/success-metrics.md#overview)或多个量度。 默认情况下，主要量度是您在创建活动时在成功量度设置中确定的量度。 如果更改设置并再次保存活动，则将更新报表的主要量度。 有关选择多个量度的详细信息，请参阅[在报表中查看多个量度](/help/main/c-reports/c-report-settings/view-multiple-metrics.md#view-multiple-metrics)。 |
-| 4 | **[!UICONTROL 受众]** | 更改报表中显示的受众。 有关更多信息，请参阅[受众](/help/main/c-target/target.md#concept_A782F8481A5041EBA75103CB26376522)。 |
+| 4 | **[!UICONTROL 受众]** | 更改报表中显示的受众。 有关更多信息，请参阅[受众](/help/main/c-target/target.md#get-started-audiences)。 |
 | 5 | **[!UICONTROL 预设日期范围]** | 选择预设的日期范围。 查看[日期范围](#date-range)。 |
 | 6 | **[!UICONTROL 开始日期]** | 显示报表当前日期范围的开始日期。 |
 | 7 | **[!UICONTROL 结束日期]** | 显示报表当前日期范围的结束日期。 单击&#x200B;**[!UICONTROL 日历]** （![日历图标](/help/main/assets/icons/Calendar.svg) ）图标可选择新的&#x200B;**[!UICONTROL 开始]**&#x200B;和&#x200B;**[!UICONTROL 结束]**&#x200B;日期。 |
@@ -139,7 +139,7 @@ ht-degree: 14%
 
    请注意以下注意事项：
 
-   * 对于[**[!UICONTROL 自动定位&#x200B;]**&#x200B;活动](/help/main/c-activities/auto-target/auto-target-to-optimize.md)，没有选项可用来选择&#x200B;**[!UICONTROL &#x200B;访客&#x200B;]**&#x200B;作为计数方法。**[!UICONTROL &#x200B;自动定位&#x200B;]**&#x200B;是唯一不能由访客绘制的活动类型。
+   * 对于[**[!UICONTROL 自动定位&#x200B;]**活动](/help/main/c-activities/auto-target/auto-target-to-optimize.md)，没有选项可用来选择**[!UICONTROL &#x200B;访客&#x200B;]**作为计数方法。**[!UICONTROL &#x200B;自动定位&#x200B;]**是唯一不能由访客绘制的活动类型。
    * 对于使用[Analytics作为报表源(A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md)的活动，不能累计绘制访客、访问次数或展示次数。
 
    +++
@@ -154,7 +154,7 @@ ht-degree: 14%
 
    Select要用于报表的环境（主机组）。 有关更多信息，请参阅[主机](/help/main/administrating-target/hosts.md#hosts)。
 
-   如果贵组织使用[Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/landing/home.html?lang=zh-Hans){target=_blank} (AEP)将指标数据发送到[!DNL Target]，则AEP数据流中的环境必须与[!DNL Target]报表设置中的环境匹配。
+   如果贵组织使用[Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/landing/home.html){target=_blank} (AEP)将指标数据发送到[!DNL Target]，则AEP数据流中的环境必须与[!DNL Target]报表设置中的环境匹配。
 
    +++
 

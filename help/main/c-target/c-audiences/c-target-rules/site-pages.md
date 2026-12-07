@@ -132,7 +132,7 @@ Audience Builder的[!UICONTROL 网站页面]类别面向使用访问网站上特
 * 创建受众
 * 定义受众类别
 
->[!VIDEO](https://video.tv.adobe.com/v/17392)
+>[!VIDEO](https://video.tv.adobe.com/v/3507778?captions=chi_hans)
 
 +++
 

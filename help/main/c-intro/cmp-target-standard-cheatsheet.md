@@ -172,7 +172,7 @@ ht-degree: 23%
 
 +++ 我是否可以安排在固定时间开始和结束活动？
 
-通过指定开始日期和结束日期，使用三步活动工作流的[!UICONTROL 目标和设置]](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_DCBDC354261F420EBD4B43EA34947BAC)步骤中的[计划功能。
+通过指定开始日期和结束日期，使用三步活动工作流的[!UICONTROL 目标和设置]&#x200B;[&#128279;](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_DCBDC354261F420EBD4B43EA34947BAC)步骤中的计划功能。
 
 请记住激活该活动，因为只有实时活动才遵守指定的计划。 达到结束日期后，活动将进入&#x200B;**[!UICONTROL 已结束]**&#x200B;状态。
 
@@ -241,7 +241,7 @@ ht-degree: 23%
 
 +++ 我能否启动只有少数访客的活动？
 
-使用Target三步引导式工作流（“定位”页面）](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-audience.md#select-audience)的[步骤2中的百分比分配控件来确定如何设置活动。
+使用Target三步引导式工作流（“定位”页面）[&#128279;](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-audience.md#select-audience)的步骤2中的百分比分配控件来确定如何设置活动。
 
 +++
 
@@ -283,7 +283,7 @@ ht-degree: 23%
 
 +++ 我有多个域。 一个域需要启用增强型体验编辑器，而其他域需要禁用该编辑器。 我该如何处理？
 
-使用活动级别](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec)的[增强型体验编辑器选项覆盖默认设置（**[!UICONTROL 管理]** > **[!UICONTROL 可视化体验编辑器]**）。
+使用活动级别[&#128279;](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec)的增强型体验编辑器选项覆盖默认设置（**[!UICONTROL 管理]** > **[!UICONTROL 可视化体验编辑器]**）。
 
 +++
 
@@ -375,7 +375,7 @@ CSS选择器是一个大小选择器。 可使用此部分进行细微的修改�
 
 +++ 我是否可以更改用于评估报表的控制体验？或者将计数方法从“访客”更改为“访问次数”？
 
-使用报表页面](/help/main/c-reports/c-report-settings/report-settings.md#section_D99CE462107D45CABE0960F820E1E972)上的[设置齿轮进行这些更改。 设置描述说明了计算方式的差异。
+使用报表页面[&#128279;](/help/main/c-reports/c-report-settings/report-settings.md#section_D99CE462107D45CABE0960F820E1E972)上的设置齿轮进行这些更改。 设置描述说明了计算方式的差异。
 
 +++
 

@@ -53,7 +53,7 @@ ht-degree: 16%
 
 根据对产品类别的访问频率和回访间隔，将记录用户的类别亲和度（如果有）。 类别亲和度可用于定位活动的群体。
 
-在配置文件脚本中使用`user.categoryAffinities[]`可返回访客填充的一组喜好。 有关详细信息，请参阅配置文件属性](/help/main/c-target/c-visitor-profile/profile-parameters.md#objects)中的对象和方法下的[user.categoryAffinities。
+在配置文件脚本中使用`user.categoryAffinities[]`可返回访客填充的一组喜好。 有关详细信息，请参阅配置文件属性[&#128279;](/help/main/c-target/c-visitor-profile/profile-parameters.md#objects)中的对象和方法下的user.categoryAffinities。
 
 >[!IMPORTANT]
 >
@@ -106,7 +106,7 @@ ht-degree: 16%
 
 1. 选择下列选项之一：
 
-   * **从**[!UICONTROL &#x200B;受众&#x200B;]**列表中创建新受众：**，单击&#x200B;**[!UICONTROL 创建受众]**。
+   * **从**&#x200B;[!UICONTROL &#x200B;受众&#x200B;]&#x200B;**列表中创建新受众：**，单击&#x200B;**[!UICONTROL 创建受众]**。
    * **复制现有受众：**&#x200B;从&#x200B;**[!UICONTROL 受众]**&#x200B;列表中，将鼠标悬停在所需受众上，然后单击&#x200B;**[!UICONTROL 复制]**&#x200B;图标。 然后，可以编辑副本以创建类似受众。
 
 1. 键入描述性受众名称。

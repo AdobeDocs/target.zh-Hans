@@ -41,10 +41,10 @@ ht-degree: 12%
 
 1. 单击&#x200B;**[!UICONTROL Select]**，然后选择以下选项之一：
 
-   * 来自百度&#x200B;****
-   * 来自Bing ]**的**[!UICONTROL 
-   * 来自Google ]**的**[!UICONTROL 
-   * 来自Yahoo ]**的**[!UICONTROL 
+   * 来自百度&#x200B;**&#x200B;**
+   * 来自Bing **的**
+   * 来自Google **的**
+   * 来自Yahoo **的**
    * **[!UICONTROL 引荐登陆页面： URL]**
    * **[!UICONTROL 反向链接登陆页面：域]**
    * **[!UICONTROL 引用登录页面：查询]**

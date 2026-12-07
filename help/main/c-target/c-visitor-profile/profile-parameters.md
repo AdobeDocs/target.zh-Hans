@@ -198,7 +198,7 @@ if (mbox.name == 'Track_Interest') {
 
 ## 从数据层捕获数据 {#data-layer}
 
-配置文件脚本无法直接读取页面，包括驻留在数据层中的页面，因为它们是在服务器端执行的。 数据必须通过mbox请求或将数据传入Target](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html){target=_blank}的其他[方法传入。 当数据进入 [!DNL Target] 之后，轮廓脚本可按照 mbox 参数或轮廓参数的形式读取数据。
+配置文件脚本无法直接读取页面，包括驻留在数据层中的页面，因为它们是在服务器端执行的。 数据必须通过mbox请求或将数据传入Target[&#128279;](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html){target=_blank}的其他方法传入。 当数据进入 [!DNL Target] 之后，轮廓脚本可按照 mbox 参数或轮廓参数的形式读取数据。
 
 ## 脚本轮廓参数的 JavaScript 参考 {#javascript-reference}
 

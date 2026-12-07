@@ -124,11 +124,11 @@ ht-degree: 21%
 
 例如，当条件被否定时，可以使用许多其他设置。 否定条件的示例包括：
 
-* **对于浏览器与iPhone不匹配**： **[!UICONTROL 移动设备]** > **[!UICONTROL 设备供应商]** **[!UICONTROL 与具有带有**[!UICONTROL &#x200B;移动设备&#x200B;]**>**[!UICONTROL &#x200B;是移动电话&#x200B;]**的Or容器的]** **[!UICONTROL Apple]**&#x200B;不匹配&#x200B;**[!UICONTROL False]**
+* **对于浏览器与iPhone不匹配**： **[!UICONTROL 移动设备]** > **[!UICONTROL 设备供应商]** **[!UICONTROL 与具有带有**&#x200B;[!UICONTROL &#x200B;移动设备&#x200B;]&#x200B;**>**&#x200B;[!UICONTROL &#x200B;是移动电话&#x200B;]&#x200B;**的Or容器的]** **[!UICONTROL Apple]**&#x200B;不匹配&#x200B;**[!UICONTROL False]**
 
   ![不是手机](/help/main/r-release-notes/assets/mobile-phone-false.png)
 
-* **对于浏览器与iPad不匹配**： **[!UICONTROL 移动设备]** > **[!UICONTROL 设备供应商]** **[!UICONTROL 不匹配具有带有**[!UICONTROL &#x200B;移动设备&#x200B;]**>**[!UICONTROL &#x200B;是平板电脑&#x200B;]**的Or容器的]** **[!UICONTROL Apple]**&#x200B;为&#x200B;**[!UICONTROL false]**
+* **对于浏览器与iPad不匹配**： **[!UICONTROL 移动设备]** > **[!UICONTROL 设备供应商]** **[!UICONTROL 不匹配具有带有**&#x200B;[!UICONTROL &#x200B;移动设备&#x200B;]&#x200B;**>**&#x200B;[!UICONTROL &#x200B;是平板电脑&#x200B;]&#x200B;**的Or容器的]** **[!UICONTROL Apple]**&#x200B;为&#x200B;**[!UICONTROL false]**
 
   ![不是平板电脑](/help/main/r-release-notes/assets/tablet-false.png)
 

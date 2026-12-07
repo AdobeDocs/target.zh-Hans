@@ -22,37 +22,43 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 465cefb71c06567cdb9d1ec005f14704a5ecac20
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
-source-wordcount: '1031'
-ht-degree: 22%
+source-wordcount: '1022'
+ht-degree: 10%
 ---
-# 创建受众入门
+# 受众列表入门 {#get-started-audiences-list}
 
-[!DNL Adobe Target]中的受众可决定哪些人可以看到目标活动中的内容和体验。
+>[!BEGINSHADEBOX]
 
-不论在何处，只要可以使用定位，便会用到受众。 定位活动时，您具有以下选项：
+**在此页面上：**&#x200B;了解受众如何在[!DNL Adobe Target]中工作、如何使用&#x200B;**[!UICONTROL 受众]**&#x200B;列表以及如何查看受众定义和使用情况。
 
-* 从&#x200B;**[!UICONTROL 受众]**&#x200B;列表中Select可重复使用的受众
-* [创建特定于活动的受众](/help/main/c-target/creating-activity-only-audience.md)并定位它
-* [合并多个受众](/help/main/c-target/combining-multiple-audiences.md#concept_A7386F1EA4394BD2AB72399C225981E5)以创建临时受众
+>[!ENDSHADEBOX]
 
-您还可以在[!DNL Target]和其他[!DNL Adobe Experience Cloud]应用程序中将[!DNL Adobe Analytics]收集的受众数据用于实时定位和个性化。 查看[Experience Cloud受众](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html?lang=zh-Hans&?lang=zh-Hans)。
+[!DNL Adobe Target]中的受众可决定哪些人可以看到目标活动中的内容和体验。 不论在何处，只要可以使用定位，便会用到受众。 定位活动时，可以使用以下选项：
+
+* 从&#x200B;**[!UICONTROL 受众]**&#x200B;列表中Select可重复使用的受众。
+* [创建特定于活动的受众](/help/main/c-target/creating-activity-only-audience.md)并定位它。
+* [合并多个受众](/help/main/c-target/combining-multiple-audiences.md#combine-audiences)以创建临时受众。
+
+[!DNL Adobe Analytics]收集的受众数据还可用于[!DNL Target]和其他[!DNL Adobe Experience Cloud]应用程序中的实时定位和个性化。 有关详细信息，请参阅[Experience Cloud受众](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html?lang=zh-Hans&?lang=zh-Hans)。
 
 [!DNL Target]中有两种类型的受众：
 
-* **定位受众：**&#x200B;用于向不同类型的访客交付不同的内容。
-* **报表受众：**&#x200B;用于确定不同类型的访客如何响应相同的内容，以便您分析测试结果。
+* **定位受众**：向不同类型的访客交付不同的内容。
+* **报表受众**：确定不同类型的访客如何响应相同的内容，以便可以分析测试结果。
 
-  在 [!DNL Target] 中，仅当使用 [!DNL Target] 作为报表源时，才能配置报表受众。 如果您使用[Adobe Analytics作为报表源](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T)，则必须在[!DNL Analytics]中配置报表受众。
+在[!DNL Target]中，仅当[!DNL Target]是报表源时才能配置报表受众。 如果[Adobe Analytics是报表源](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T)，则必须在[!DNL Analytics]中配置报表受众。
 
-## 使用[!UICONTROL 受众]列表 {#use-list}
+也可以定位自定义配置文件参数和`user.`参数。 创建受众时，将用于定位活动的属性拖入受众生成器窗口。 如果未显示所需的属性，则该属性尚未被mbox触发。 “**[!UICONTROL 自定义参数]**”下拉列表中提供了其他自定义 mbox 参数。
 
-要访问“**[!UICONTROL 受众]**”列表，请单击顶部菜单栏中的&#x200B;**[!UICONTROL 受众]**：
+## 使用受众列表 {#use-list}
+
+要访问&#x200B;**[!UICONTROL 受众]**&#x200B;列表，请单击顶部菜单栏中的&#x200B;**[!UICONTROL 受众]**。
 
 ![[!UICONTROL 受众]列表](assets/audiences_list.png)
 
-**[!UICONTROL 受众]**&#x200B;列表包含您可以在活动中使用的受众。 使用&#x200B;**[!UICONTROL 受众]**&#x200B;列表创建、编辑、复制、复制或合并受众。 可以编辑任何受众，包括通过[!DNL Adobe Target] API或[[!DNL Adobe Target] MCP服务器](/help/main/c-integrating-target-with-mac/mcp/target-mcp.md)创建的受众。 此列表还会显示创建受众的源位置：
+**[!UICONTROL 受众]**&#x200B;列表包含可在活动中使用的受众。 使用它可创建、编辑、复制、复制或组合受众。 可以编辑任何受众，包括使用[!DNL Adobe Target] API或[[!DNL Adobe Target] MCP服务器](/help/main/c-integrating-target-with-mac/mcp/target-mcp.md)创建的受众。 此列表还会显示创建受众的源位置：
 
 * [!DNL Adobe Target]
 * [!DNL Adobe Target] API
@@ -71,41 +77,41 @@ ht-degree: 22%
 
 无法重命名预定义的受众，如&#x200B;**[!UICONTROL 新访客]**&#x200B;和&#x200B;**[!UICONTROL 回访访客]**。
 
-当使用最初在[!DNL Experience Cloud]或[!DNL Adobe Experience Platform]中创建的受众时，如果您在[!DNL Target]活动中引用了后来在[!DNL Experience Cloud]或[!DNL Adobe Experience Platform]中被删除的受众，则[!DNL Target]会提醒您。
+当使用最初在[!DNL Experience Cloud]或[!DNL Adobe Experience Platform]中创建的受众时，如果某个活动引用了一个此后在[!DNL Experience Cloud]或[!DNL Adobe Experience Platform]中被删除的受众，则[!DNL Target]会显示一个警报：
 
-* 如果在[!DNL Experience Cloud]或[!DNL Adobe Experience Platform]中删除了受众，则&#x200B;**[!UICONTROL 受众]**&#x200B;列表和受众选取器中都会显示警告图标。 [!DNL Target] UI中的工具提示还指示受众已在[!DNL Experience Cloud]或[!DNL Adobe Experience Platform]中删除。
-* 如果您尝试将多个受众与已删除的受众合并，或者您想保存引用了已删除受众的活动，则会显示一条警告消息。
+* **[!UICONTROL 受众]**&#x200B;列表和受众选取器中都会显示一个警告图标。 [!DNL Target] UI中的工具提示还指示受众已在[!DNL Experience Cloud]或[!DNL Adobe Experience Platform]中删除。
+* 在尝试将多个受众与已删除的受众组合在一起，或保存引用已删除受众的活动时，会显示一条警告消息。
 
-您还可以锁定自定义轮廓参数和 `user.` 参数。 创建受众时，将要用于定位活动的属性拖入受众生成器窗口。 如果未显示所需的属性，则该属性尚未被mbox触发。 “**[!UICONTROL 自定义参数]**”下拉列表中提供了其他自定义 mbox 参数。
+## 在列表中查找受众 {#find}
 
-使用&#x200B;**[!UICONTROL 筛选器]**&#x200B;按钮按源[!DNL Adobe Target]、[!DNL Adobe Target Classic]、[!DNL Experience Cloud]和[!DNL Adobe Experience Platform]筛选&#x200B;**[!UICONTROL 受众]**&#x200B;列表。
+使用以下选项在&#x200B;**[!UICONTROL 受众]**&#x200B;列表中查找受众：
 
-[!UICONTROL 受众]列表中的![筛选器选项](assets/filters.png)
+* **筛选器：**&#x200B;使用&#x200B;**[!UICONTROL 筛选器]**&#x200B;按钮按源筛选列表： [!DNL Adobe Target]、[!DNL Adobe Target Classic]、[!DNL Experience Cloud]和[!DNL Adobe Experience Platform]。
 
-使用&#x200B;**[!UICONTROL 搜索受众]**&#x200B;框搜索您的&#x200B;**[!UICONTROL 受众]**&#x200B;列表。 您可以搜索受众名称的任意部分，或将特定字符串用引号引住。
+  [!UICONTROL 受众]列表中的![筛选器选项](assets/filters.png)
 
-您可以按受众名称或上次修改日期对“**[!UICONTROL 受众]**”列表进行排序。 要按名称或上次修改日期进行排序，请单击列标头，然后选择受众显示的顺序（升序或降序）。
+* **搜索：**&#x200B;使用&#x200B;**[!UICONTROL 搜索受众]**&#x200B;框搜索列表。 搜索受众名称的任何部分，或将特定字符串用引号括起来。
+* **排序：**&#x200B;单击列标题可按受众名称或上次修改日期对列表进行排序，然后选择升序或降序。
 
 ## 使用受众列表中的同事 {#coworker}
 
-如果您有权通过组织访问[!DNL Coworker]，则[!UICONTROL 受众]列表将在[!DNL Target]中创建的每个受众旁边提供一个&#x200B;**[!UICONTROL 咨询同事]**&#x200B;菜单。 菜单不适用于导入的受众、仅限该活动的受众或活动的受众选取器。
+如果您的组织有权访问[!DNL Coworker]，则&#x200B;**[!UICONTROL 受众]**&#x200B;列表将在[!DNL Target]中创建的每个受众旁边提供一个&#x200B;**[!UICONTROL 咨询同事]**&#x200B;菜单。 菜单不适用于导入的受众、仅限该活动的受众或活动的受众选取器。
 
 ![受众列表的辅助菜单](assets/audience_coworker.png){zoomable="yes"}
 
 选择以下项之一以打开[!DNL Coworker]，并询问有关该受众的问题：
 
 * **[!UICONTROL 解释此受众的规则]**：让[!DNL Coworker]用纯语言解释受众的规则。
-* **[!UICONTROL 创建改进的副本]**：让[!DNL Coworker]根据选定的受众创建新受众，并提出改进建议。 此项目仅当您能够编辑和复制受众时才可用。
-* **[!UICONTROL 查找重复或重叠的受众]**：让[!DNL Coworker]将该受众的规则与库中的其他受众进行比较，并建议是合并、保留还是删除这些受众。
+* **[!UICONTROL 创建改进的副本]**：让[!DNL Coworker]根据选定的受众创建新受众，并提出改进建议。 仅当可编辑和复制受众时，此项目才可用。
+* **[!UICONTROL 查找重复或重叠的受众]**：让[!DNL Coworker]将该受众的规则与库中的其他受众进行比较，并建议是合并、保留还是删除它们。
 * **[!UICONTROL 检查此受众的使用位置]**：让[!DNL Coworker]列出使用该受众的活动，并标记对受众的更改将影响的实时活动。
 * **[!UICONTROL 向同事询问此受众]**：打开[!DNL Coworker]，将受众作为上下文，然后询问您自己的问题。
 
-
-有关可用技能的更多信息，请参阅[Adobe Target的同事技能](/help/main/c-intro/coworker-skills.md)。
+有关详细信息，请参阅[Adobe Target的同事技能](/help/main/c-intro/coworker-skills.md)。
 
 ## 查看受众定义 {#section_11B9C4A777E14D36BA1E925021945780}
 
-您可以在[!DNL Target] UI中各个位置的弹出卡片中查看受众定义详细信息，而无需打开受众。 此功能适用于在[!DNL Target Standard/Premium]中创建的受众以及从[!DNL Target Classic]导入或通过API创建的受众。
+无需打开受众，即可在[!DNL Target] UI中各个位置的弹出卡片中查看受众定义详细信息。 此功能适用于在[!DNL Target Standard/Premium]中创建的受众以及从[!DNL Target Classic]导入或使用API创建的受众。
 
 例如，通过单击所需受众的&#x200B;**[!UICONTROL 查看详细信息]**&#x200B;图标，访问以下受众定义卡片：
 
@@ -115,13 +121,11 @@ ht-degree: 22%
 
 ![活动 > 受众定义](assets/view-details-activity-overview.png)
 
-受众定义卡片可显示受众的类型、源和属性。 单击&#x200B;**[!UICONTROL 查看完整详细信息]**&#x200B;以查看引用该受众的其他活动（如果适用）。 如果您正在从活动的&#x200B;**[!UICONTROL 概述]**&#x200B;页面查看受众定义卡片，请单击&#x200B;**[!UICONTROL 受众使用情况]**。
+受众定义卡片可显示受众的类型、来源和属性。 单击&#x200B;**[!UICONTROL 查看完整详细信息]**&#x200B;以查看引用该受众的其他活动（如果适用）。 在活动的&#x200B;**[!UICONTROL 概述]**&#x200B;页面上，单击&#x200B;**[!UICONTROL 受众使用情况]**。
 
-受众使用情况信息可帮助您在编辑受众时避免意外影响其他活动。 信息包括&#x200B;**[!UICONTROL 实时活动]**、**[!UICONTROL 非活动活动]**、**[!UICONTROL 已存档的活动]**&#x200B;和&#x200B;**[!UICONTROL 正在同步的活动]**。 此功能适用于所有受众（库受众和[仅限该活动的受众](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483)）。
+受众使用情况信息有助于避免在编辑受众时意外影响其他活动。 该信息包括&#x200B;**[!UICONTROL 实时活动]**、**[!UICONTROL 非活动活动]**、**[!UICONTROL 已存档的活动]**&#x200B;和&#x200B;**[!UICONTROL 正在同步的活动]**。 此功能适用于所有受众（库受众和[仅限该活动的受众](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience)）。
 
 如果某个受众是[与其他受众组合](/help/main/c-target/combining-multiple-audiences.md)，并且该组合受众用于创建活动，则两个受众的使用信息都列出了该新创建的活动。
-
-![audience_definition_list_usage图像](assets/audience_definition_list_usage.png)
 
 <!--
 The following audience definition card is for an audience imported from the Adobe Experience Cloud. In this instance, the audience was imported from Adobe Audience Manager (AAM).
@@ -144,13 +148,13 @@ Keep the following points in mind as you work with imported audiences:
 
 ## 使用来自 [!DNL Adobe Experience Platform] 的受众 {#aep}
 
-使用[!DNL Adobe Experience Platform]中创建的受众可提供更丰富的客户数据，从而带来更强大的个性化功能。
+在[!DNL Adobe Experience Platform]中创建的受众可提供更丰富的客户数据，从而带来更强大的个性化功能。 有关详细信息，请参阅[使用来自 [!DNL Adobe Experience Platform]](/help/main/c-integrating-target-with-mac/integrating-with-rtcdp.md#aep)的受众。
 
-有关详细信息，请参阅[使用来自 [!DNL Adobe Experience Platform]](/help/main/c-integrating-target-with-mac/integrating-with-rtcdp.md#aep)的受众。
+## 培训视频 {#training-video}
 
-## 培训视频：使用受众![教程徽章](/help/main/assets/tutorial.png)
++++ 使用受众
 
-以下视频包含有关使用受众的信息。
+以下视频包含有关使用受众的信息：
 
 * 解释术语“受众”
 * 介绍使用受众进行优化的两种方式
@@ -159,5 +163,7 @@ Keep the following points in mind as you work with imported audiences:
 * 在活动中使用受众进行被动报告
 
 >[!VIDEO](https://video.tv.adobe.com/v/30336?captions=chi_hans)
+
++++
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-audiences.md}}

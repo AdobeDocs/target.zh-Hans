@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
 source-wordcount: '1169'
 ht-degree: 2%
@@ -152,7 +152,7 @@ ht-degree: 2%
 
    流程图涵盖了活动的受众、体验和成功量度。 从图中，可以进行以下更改：
 
-   * **受众**：默认情况下，所有访客都会看到推荐，但可以改为选择现有受众。 作为创建新受众的替代方法，可以创建[仅限该活动的受众](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483)，或者[可以合并多个受众](/help/main/c-target/combining-multiple-audiences.md#section_2F1CE9434CC04174B4BA2BFC89B85D77)，以构建临时受众。
+   * **受众**：默认情况下，所有访客都会看到推荐，但可以改为选择现有受众。 作为创建新受众的替代方法，可以创建[仅限该活动的受众](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience)，或者[可以合并多个受众](/help/main/c-target/combining-multiple-audiences.md#combine)，以构建临时受众。
    * **标准**：查看标准或更改集合（在&#x200B;**[!UICONTROL 标准]**&#x200B;标签旁边）。
    * **控制组**：更改查看控制体验的参加者所占的百分比。 在[!DNL Recommendations]活动中，控制组会看到没有任何推荐的页面。
    * **设计**：查看设计代码，或更改或删除设计。

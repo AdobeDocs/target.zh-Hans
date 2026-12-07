@@ -47,7 +47,7 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
+source-git-commit: 8f73984fe921e25296d5b7d30f186936c127a3ea
 workflow-type: tm+mt
 source-wordcount: '2434'
 ht-degree: 23%
@@ -217,25 +217,25 @@ ht-degree: 23%
 
 +++ 我是否可以在活动中创建特定于该活动的受众区段？ 此类受众不应在受众库中创建，因为这样将无法重复使用。
 
-[仅限该活动的受众功能](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483)定义该活动的本地受众。
+[仅限该活动的受众功能](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience)定义该活动的本地受众。
 
 +++
 
 +++ 我如何根据用户的位置来进行定位？
 
-[地理位置受众](/help/main/c-target/c-audiences/c-target-rules/geo.md#concept_5B4D99DE685348FB877929EE0F942670)根据位置定位用户。 本页还介绍了此功能的准确度级别。
+[地理位置受众](/help/main/c-target/c-audiences/c-target-rules/geo.md#geo)根据位置定位用户。 本页还介绍了此功能的准确度级别。
 
 +++
 
 +++ 我是否可以根据会话页面上的某些属性来定位用户？
 
-最佳方式是使用mbox和[自定义受众](/help/main/c-target/c-audiences/c-target-rules/custom-parameters.md#concept_C4C6E00D7C5A4BE9B72D471DB2E3027B)来提供合适的体验。
+最佳方式是使用mbox和[自定义受众](/help/main/c-target/c-audiences/c-target-rules/custom-parameters.md#custom-parameters)来提供合适的体验。
 
 +++
 
 +++ 我是否可以根据多次访问中的访客属性提供体验？ 我是否可以将流量随机拆分成两部分？
 
-[配置文件脚本功能](/help/main/c-target/c-visitor-profile/profile-parameters.md#concept_8C07AEAB0A144FECA8B4FEB091AED4D2)是一种强大的个性化体验方式，尽管它需要编写代码。
+[配置文件脚本功能](/help/main/c-target/c-visitor-profile/profile-parameters.md#profile-scripts)是一种强大的个性化体验方式，尽管它需要编写代码。
 
 +++
 
@@ -403,7 +403,7 @@ CSS选择器是一个大小选择器。 可使用此部分进行细微的修改�
 
 +++ 我如何知道[!DNL Target]的可用性状态？
 
-[Adobe系统状态页面](/help/main/r-release-notes/system-status-updates.md#concept_5CBDF506BEFA40E483CC7DE0DA915EAD)显示[!DNL Adobe]产品和[!DNL Experience Cloud]解决方案（包括[!DNL Target]）的状态。 此页面可帮助确定问题是由系统更新还是例行维护所致。
+[Adobe系统状态页面](/help/main/r-release-notes/system-status-updates.md)显示[!DNL Adobe]产品和[!DNL Experience Cloud]解决方案（包括[!DNL Target]）的状态。 此页面可帮助确定问题是由系统更新还是例行维护所致。
 
 +++
 

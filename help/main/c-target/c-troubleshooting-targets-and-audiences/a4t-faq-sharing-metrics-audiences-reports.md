@@ -24,10 +24,10 @@ topic_v2:
     internal-label: Troubleshooting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 0c265c27dbce4051d3973fd5cfc9125523a523e5
 workflow-type: tm+mt
-source-wordcount: '249'
-ht-degree: 8%
+source-wordcount: '254'
+ht-degree: 7%
 ---
 # 共享量度、受众和报表 - A4T 常见问题解答 {#a4t-faq-sharing-metrics-audiences-reports}
 
@@ -37,7 +37,7 @@ ht-degree: 8%
 
 >[!ENDSHADEBOX]
 
-此页面回答了当[!DNL Adobe Analytics]用作[!DNL Adobe Target] (A4T)的报表源时，有关共享量度、受众和报表的常见问题。
+Analytics for [!DNL Target] (A4T)为[!DNL Adobe Target]活动启用[!DNL Adobe Analytics]报告。 以下答案说明了如何与其他用户共享此类活动的量度、受众（区段）和报表。
 
 +++ 为不同的用户组策划报告
 
@@ -54,3 +54,5 @@ ht-degree: 8%
 有关详细信息，请参阅[共享区段](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/t-seg-share.html?lang=zh-Hans)和[共享计算量度](https://experienceleague.adobe.com/docs/analytics/components/calculated-metrics/calcmetric-workflow/cm-sharing.html?lang=zh-Hans)。
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-troubleshooting-targets-and-audiences-a4t-faq-sharing-metrics-audiences-reports.md}}

@@ -3,9 +3,9 @@ user-guide-title: Adobe Target 从业者指南
 breadcrumb-title: Target 指南
 user-guide-description: 了解如何在网站、应用程序和社交渠道中个性化客户体验，从而提升营收。
 feature-set: Target
-source-git-commit: fc950ec2e0a310083200c85bfbfa5a8c977b094a
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
-source-wordcount: '1324'
+source-wordcount: '1321'
 ht-degree: 70%
 ---
 
@@ -189,7 +189,7 @@ ht-degree: 70%
 + 受众 {#audiences}
   + [开始使用受众](c-target/target.md)
   + 创建受众 {#create-audiences}
-    + [创建受众入门](c-target/c-audiences/audiences.md)
+    + [受众列表入门](c-target/c-audiences/audiences.md)
     + [在 Target 中构建受众](c-target/c-audiences/create-audience.md)
     + 受众类别 {#categories-audiences}
       + [受众类别入门](c-target/c-audiences/c-target-rules/target-rules.md)
@@ -218,8 +218,7 @@ ht-degree: 70%
     + [客户属性](c-target/c-visitor-profile/working-with-customer-attributes.md)
     + [mbox3rdPartyId 的实时轮廓同步](c-target/c-visitor-profile/3rd-party-id.md)
     + [轮廓和变量一览表](c-target/c-visitor-profile/variables-profiles-parameters-methods.md)
-  + 锁定和受众常见问题解答 {#faq-audiences}
-    + [锁定和受众常见问题解答](c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md)
+  + [锁定和受众常见问题解答](c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md)
 + 体验和产品建议 {#experiences}
   + [体验和选件入门](c-experiences/experiences.md)
   + 可视化体验编辑器 (VEC) {#vec}

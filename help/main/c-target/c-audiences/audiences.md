@@ -41,7 +41,7 @@ ht-degree: 10%
 * [创建特定于活动的受众](/help/main/c-target/creating-activity-only-audience.md)并定位它。
 * [合并多个受众](/help/main/c-target/combining-multiple-audiences.md#combine-audiences)以创建临时受众。
 
-[!DNL Adobe Analytics]收集的受众数据还可用于[!DNL Target]和其他[!DNL Adobe Experience Cloud]应用程序中的实时定位和个性化。 有关详细信息，请参阅[Experience Cloud受众](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html??lang=zh-Hans)。
+[!DNL Adobe Analytics]收集的受众数据还可用于[!DNL Target]和其他[!DNL Adobe Experience Cloud]应用程序中的实时定位和个性化。 有关详细信息，请参阅[Experience Cloud受众](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html?lang=zh-Hans&?lang=zh-Hans)。
 
 [!DNL Target]中有两种类型的受众：
 
@@ -69,7 +69,7 @@ ht-degree: 10%
 
   >[!NOTE]
   >
-  >使用[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html){target=_blank}的所有[!DNL Target]客户都可以使用[!DNL Adobe Experience Platform]源。 [!DNL Adobe Experience Platform]中可用的受众可以按原样使用，也可以将[与现有受众结合使用](/help/main/c-target/combining-multiple-audiences.md)。
+  >使用[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=zh-Hans){target=_blank}的所有[!DNL Target]客户都可以使用[!DNL Adobe Experience Platform]源。 [!DNL Adobe Experience Platform]中可用的受众可以按原样使用，也可以将[与现有受众结合使用](/help/main/c-target/combining-multiple-audiences.md)。
   >
   >用户在[!DNL Target]中必须具有&#x200B;**[!UICONTROL 审批者]**&#x200B;或更高状态才能在AEP/RTCDP ([!DNL Real-time Customer Data Platform])中配置[!DNL Target] **[!UICONTROL 目标]**&#x200B;卡。
   >

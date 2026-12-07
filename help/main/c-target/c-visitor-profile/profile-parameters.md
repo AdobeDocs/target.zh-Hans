@@ -47,7 +47,7 @@ ht-degree: 53%
 
 | 参数类型 | 描述 |
 |--- |--- |
-| mbox | 在创建 mbox 时通过页面代码直接传入。 请参阅[将参数传递到全局Mbox](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html){target=_blank}。<P>**注意**：[!DNL Target] 对于每个 mbox 调用有 50 个唯一轮廓属性的限制。 如果必须将超过50个配置文件属性传递到[!DNL Target]，请使用&#x200B;**[!UICONTROL 配置文件更新API]**&#x200B;方法传递它们。 有关详细信息，请参阅[更新用户档案](https://experienceleague.adobe.com/docs/target-dev/developer/api/profile-apis/profile-api-overview.html){target=_blank}。 |
+| mbox | 在创建 mbox 时通过页面代码直接传入。 请参阅[将参数传递到全局Mbox](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html?lang=zh-Hans){target=_blank}。<P>**注意**：[!DNL Target] 对于每个 mbox 调用有 50 个唯一轮廓属性的限制。 如果必须将超过50个配置文件属性传递到[!DNL Target]，请使用&#x200B;**[!UICONTROL 配置文件更新API]**&#x200B;方法传递它们。 有关详细信息，请参阅[更新用户档案](https://experienceleague.adobe.com/docs/target-dev/developer/api/profile-apis/profile-api-overview.html?lang=zh-Hans){target=_blank}。 |
 | 轮廓 | 直接使用 JavaScript 代码段定义。 这些代码段可存储运行总计，如消费者消费的总金额，并在每次 mbox 请求时执行这些代码段。 请参阅[配置文件脚本](#profile-scripts)。 |
 
 ## 轮廓脚本 {#profile-scripts}
@@ -198,7 +198,7 @@ if (mbox.name == 'Track_Interest') {
 
 ## 从数据层捕获数据 {#data-layer}
 
-配置文件脚本无法直接读取页面，包括驻留在数据层中的页面，因为它们是在服务器端执行的。 数据必须通过mbox请求或将数据传入Target[&#128279;](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html){target=_blank}的其他方法传入。 当数据进入 [!DNL Target] 之后，轮廓脚本可按照 mbox 参数或轮廓参数的形式读取数据。
+配置文件脚本无法直接读取页面，包括驻留在数据层中的页面，因为它们是在服务器端执行的。 数据必须通过mbox请求或将数据传入Target[&#128279;](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html?lang=zh-Hans){target=_blank}的其他方法传入。 当数据进入 [!DNL Target] 之后，轮廓脚本可按照 mbox 参数或轮廓参数的形式读取数据。
 
 ## 脚本轮廓参数的 JavaScript 参考 {#javascript-reference}
 

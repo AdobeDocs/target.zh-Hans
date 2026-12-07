@@ -50,7 +50,7 @@ ht-degree: 25%
 
 受众的定义是，购买餐厅家具的倾向大于购买客厅家具的倾向。 [!DNL Target]然后动态比较特定访客的餐厅和起居室的倾向分数，以确定该访客是否符合该受众的条件。
 
-有关详细信息，请参阅将数据导入Target的[方法](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html){target=_blank}。
+有关详细信息，请参阅将数据导入Target的[方法](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html?lang=zh-Hans){target=_blank}。
 
 ## 创建轮廓属性比较受众 {#create}
 

@@ -29,7 +29,7 @@ ht-degree: 11%
 
 >[!ENDSHADEBOX]
 
-自定义参数是[!DNL Adobe Target]中的mbox参数。 传递到mbox或通过`targetPageParams`函数传递的任何mbox参数都会显示在&#x200B;**[!UICONTROL Custom]**&#x200B;类别中，以供在受众中使用。 有关详细信息，请参阅[将参数传递到全局mbox](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html){target=_blank}。
+自定义参数是[!DNL Adobe Target]中的mbox参数。 传递到mbox或通过`targetPageParams`函数传递的任何mbox参数都会显示在&#x200B;**[!UICONTROL Custom]**&#x200B;类别中，以供在受众中使用。 有关详细信息，请参阅[将参数传递到全局mbox](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html?lang=zh-Hans){target=_blank}。
 
 创建基于mbox参数的自定义受众时，`mboxParameter`不再提示`mboxName`。 mbox 名称现在是可选的。 通过这项更改，可以使用多个mbox中的参数，或引用尚未在边缘上记录的参数。
 

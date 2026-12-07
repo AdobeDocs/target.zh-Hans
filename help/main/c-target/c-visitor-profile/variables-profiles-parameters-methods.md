@@ -131,7 +131,7 @@ ht-degree: 42%
 | mbox.param(&#39;param_name&#39;) |  |
 | 与每个请求一起自动传递的参数：<ul><li>mbox.param(&#39;browserHeight&#39;)</li><li>mbox.param(&#39;browserTimeOffset&#39;)</li><li>mbox.param(&#39;browserWidth&#39;)</li><li>mbox.param(&#39;colorDepth&#39;)</li><li>mbox.param(&#39;mboxXDomain&#39;)</li><li>mbox.param(&#39;mboxTime&#39;)</li><li>mbox.param(&#39;screenHeight&#39;)</li><li>mbox.param(&#39;screenWidth&#39;)</li></ul> |  |
 | 与订单 mbox 一起传递的参数：<ul><li>mbox.param(&#39;orderId&#39;)</li><li>mbox.param(&#39;orderTotal&#39;)</li><li>mbox.param(&#39;productPurchasedId&#39;)</li></ul> |  |
-| mbox3rdPartyId | 用于将客户 ID 同步到 Target mboxPCID 的 mbox 参数。 客户ID是公司用于跟踪访客的ID，如CRM ID、会员ID或类似者。 然后，可以使用此ID通过配置文件API和[客户属性](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html){target=_blank}添加信息。 |
+| mbox3rdPartyId | 用于将客户 ID 同步到 Target mboxPCID 的 mbox 参数。 客户ID是公司用于跟踪访客的ID，如CRM ID、会员ID或类似者。 然后，可以使用此ID通过配置文件API和[客户属性](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=zh-Hans){target=_blank}添加信息。 |
 | mboxPageValue | 在每个 mbox 调用中，都会为页面分配值。 |
 | mboxDebug | 仅用于调试信息。 已添加到at.js所查找的页面URL中。 |
 | mboxOverride.browserIp | 设置与实际位置不同的地理位置以测试在其他位置时的情况。 请参阅下面的注释。 |

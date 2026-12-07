@@ -90,13 +90,13 @@ ht-degree: 23%
 
 +++ [!DNL Adobe]是否有社区/论坛，以便我可以找到关于[!DNL Target]的答案和更多信息？
 
-[Target社区论坛](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community){target=_blank}连接[!DNL Target]名从业者。 成员共享专业知识、提出问题并与使用[!DNL Target]推动个性化和实验的其他人协作。 一个欣欣向荣的社区有赖于积极的参与，因此贡献见解和经验有助于其他人取得成功。
+[Target社区论坛](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community?profile.language=zh-Hans){target=_blank}连接[!DNL Target]名从业者。 成员共享专业知识、提出问题并与使用[!DNL Target]推动个性化和实验的其他人协作。 一个欣欣向荣的社区有赖于积极的参与，因此贡献见解和经验有助于其他人取得成功。
 
 +++
 
 +++ [!DNL Target]支持哪些浏览器？
 
-[支持的浏览器](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html){target=_blank}矩阵包含更多详细信息。 支持包括两个方面：[!DNL Target Standard]和[!DNL Target Premium]界面，以及桌面和设备上的最终用户浏览器支持。
+[支持的浏览器](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html?lang=zh-Hans){target=_blank}矩阵包含更多详细信息。 支持包括两个方面：[!DNL Target Standard]和[!DNL Target Premium]界面，以及桌面和设备上的最终用户浏览器支持。
 
 [!DNL Target]接口支持[!DNL Safari]。 可以在[!DNL Safari]中创建基于表单的活动，它具有&#x200B;**[!UICONTROL 可视化体验编辑器]** (VEC)和&#x200B;**[!UICONTROL 增强型体验编辑器]** (EEC)之外的所有功能，但[!DNL Safari]不支持这些功能。 要在VEC或EEC中编辑体验，请使用[!DNL Google Chrome]。
 
@@ -348,7 +348,7 @@ CSS选择器是一个大小选择器。 可使用此部分进行细微的修改�
 集成的以下方面提供了关键功能：
 
 * [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)
-* [客户属性](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html)
+* [客户属性](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=zh-Hans)
 * [受众](/help/main/c-integrating-target-with-mac/mmp.md)
 
 +++
@@ -395,7 +395,7 @@ CSS选择器是一个大小选择器。 可使用此部分进行细微的修改�
 
 +++ 在哪里可以了解有关[!DNL Target] API的更多信息？
 
-[交付API、NodeJS SDK和推荐API文档](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html){target=_blank}提供了有关API的详尽文档。
+[交付API、NodeJS SDK和推荐API文档](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html?lang=zh-Hans){target=_blank}提供了有关API的详尽文档。
 
 +++
 

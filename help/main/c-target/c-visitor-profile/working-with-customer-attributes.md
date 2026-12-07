@@ -47,7 +47,7 @@ ht-degree: 14%
 
 ## 客户属性的工作方式 {#overview}
 
-[客户属性](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/attributes.html)服务是[!DNL Adobe Experience Cloud]的一部分，为企业提供了一个将其客户数据推送到[!DNL Experience Cloud]平台的工具。
+[客户属性](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/attributes.html?lang=zh-Hans)服务是[!DNL Adobe Experience Cloud]的一部分，为企业提供了一个将其客户数据推送到[!DNL Experience Cloud]平台的工具。
 
 载入到 [!DNL Experience Cloud] 的数据适用于所有 [!DNL Experience Cloud] 工作流。 [!DNL Target]使用此数据根据属性定位旧客户。 [!DNL Adobe Analytics]会使用这些属性，它们可用于分析和分段。
 
@@ -59,7 +59,7 @@ ht-degree: 14%
 
 ### 先决条件和上传 {#prerequisites-uploads}
 
-* 在使用&#x200B;**[!UICONTROL 客户属性]**&#x200B;服务之前，必须满足一些先决条件要求。 有关详细信息，请参阅[客户属性](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/attributes.html#section_BD38693AFBF34926BA28E964963B4EA0)。
+* 在使用&#x200B;**[!UICONTROL 客户属性]**&#x200B;服务之前，必须满足一些先决条件要求。 有关详细信息，请参阅[客户属性](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/attributes.html?lang=zh-Hans#section_BD38693AFBF34926BA28E964963B4EA0)。
 * 了解文件上传的限制，如[客户属性数据文件和源](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=cn)中所述。 作为最佳实践：
 
   * 上载单个大型文件（在指定的[限制内](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=cn)）。 单个大文件优先于多个较小文件。
@@ -86,7 +86,7 @@ ht-degree: 14%
 
 ![crm工作流](/help/main/c-target/c-visitor-profile/assets/crm_workflow.png)
 
-有关完成以下每项任务的详细说明，请参阅[创建客户属性来源并上传数据文件](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/t-crs-usecase.html)。
+有关完成以下每项任务的详细说明，请参阅[创建客户属性来源并上传数据文件](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/t-crs-usecase.html?lang=zh-Hans)。
 
 1. 在[!DNL Experience Cloud]中，单击菜单图标（![菜单图标](/help/main/c-target/c-visitor-profile/assets/menu-icon.png)），然后单击&#x200B;**[!UICONTROL 客户属性]**。
 
@@ -115,7 +115,7 @@ ht-degree: 14%
    数据文件必须符合文件上传要求，并且不能超过100 MB。 如果文件过大，或者必须定期上传数据，则可以改为通过FTP上传文件。
 
    * **HTTPS：**&#x200B;拖放.csv数据文件或单击&#x200B;**[!UICONTROL 浏览]**&#x200B;从文件系统上传。
-   * **FTP：**&#x200B;单击FTP链接以[通过FTP上传文件](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-upload-attributes-ftp.html)。 首先，提供Adobe提供的FTP服务器的密码。 指定密码，然后单击&#x200B;**[!UICONTROL 完成]**。
+   * **FTP：**&#x200B;单击FTP链接以[通过FTP上传文件](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-upload-attributes-ftp.html?lang=zh-Hans)。 首先，提供Adobe提供的FTP服务器的密码。 指定密码，然后单击&#x200B;**[!UICONTROL 完成]**。
 
    然后将CSV、ZIP或GZIP文件传输到FTP服务器。 此文件传输成功后，请创建一个具有相同名称和`.fin`扩展名的文件。 将此空文件传输到服务器。 这表示传输结束，[!DNL Experience Cloud]开始处理数据文件。
 
@@ -129,7 +129,7 @@ ht-degree: 14%
 
 1. 配置订阅并激活属性来源。
 
-   单击&#x200B;**[!UICONTROL 添加订阅]**，然后选择解决方案以订阅这些属性。 [配置订阅](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/subscription.html)设置[!DNL Experience Cloud]和解决方案之间的数据流。 激活属性来源允许数据流动到订阅的解决方案。 已上传的客户记录与来自网站或应用程序的传入ID信号相匹配。 有关适用于此步骤的限制，请参阅[限制](#limits)。
+   单击&#x200B;**[!UICONTROL 添加订阅]**，然后选择解决方案以订阅这些属性。 [配置订阅](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/subscription.html?lang=zh-Hans)设置[!DNL Experience Cloud]和解决方案之间的数据流。 激活属性来源允许数据流动到订阅的解决方案。 已上传的客户记录与来自网站或应用程序的传入ID信号相匹配。 有关适用于此步骤的限制，请参阅[限制](#limits)。
 
 ### 限制 {#limits}
 
@@ -171,9 +171,9 @@ ht-degree: 14%
 
 ### 使用Experience Cloud ID服务 {#experience-cloud-id}
 
-如果使用Experience Cloud ID服务，则必须将客户ID和身份验证状态设置为在定位中使用客户属性。 有关详细信息，请参阅[客户ID和身份验证状态](https://experienceleague.adobe.com/docs/id-service/using/reference/authenticated-state.html)。
+如果使用Experience Cloud ID服务，则必须将客户ID和身份验证状态设置为在定位中使用客户属性。 有关详细信息，请参阅[客户ID和身份验证状态](https://experienceleague.adobe.com/docs/id-service/using/reference/authenticated-state.html?lang=zh-Hans)。
 
-有关在[!DNL Target]中使用客户属性的更多信息，请参阅[创建和上传客户属性数据](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-crs-usecase.html)。
+有关在[!DNL Target]中使用客户属性的更多信息，请参阅[创建和上传客户属性数据](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-crs-usecase.html?lang=zh-Hans)。
 
 ## 经常遇到的问题 {#issues}
 

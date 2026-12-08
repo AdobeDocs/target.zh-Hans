@@ -80,7 +80,7 @@ ht-degree: 20%
 
 ::::landing-cards-container
 :::
-![图标](https://cdn.experienceleague.adobe.com/icons/circle-play.svg)
+![图标](https://cdn.experienceleague.adobe.com/icons/circle-play.svg?lang=zh-Hans)
 
 Target 简介
 
@@ -90,7 +90,7 @@ Target 简介
 :::
 
 :::
-![图标](https://cdn.experienceleague.adobe.com/icons/list-check.svg)
+![图标](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=zh-Hans)
 
 了解 Target UI
 
@@ -100,7 +100,7 @@ Target 简介
 :::
 
 :::
-![图标](https://cdn.experienceleague.adobe.com/icons/vial.svg)
+![图标](https://cdn.experienceleague.adobe.com/icons/vial.svg?lang=zh-Hans)
 
 活动
 
@@ -110,7 +110,7 @@ Target 简介
 :::
 
 :::
-![图标](https://cdn.experienceleague.adobe.com/icons/bullhorn.svg)
+![图标](https://cdn.experienceleague.adobe.com/icons/bullhorn.svg?lang=zh-Hans)
 
 体验和产品建议
 
@@ -125,7 +125,7 @@ Target 简介
 
 ::::landing-cards-container
 :::
-![图标](https://cdn.experienceleague.adobe.com/icons/users.svg)
+![图标](https://cdn.experienceleague.adobe.com/icons/users.svg?lang=zh-Hans)
 
 受众
 
@@ -135,7 +135,7 @@ Target 简介
 :::
 
 :::
-![图标](https://cdn.experienceleague.adobe.com/icons/bullseye.svg)
+![图标](https://cdn.experienceleague.adobe.com/icons/bullseye.svg?lang=zh-Hans)
 
 推荐
 
@@ -150,7 +150,7 @@ Target 简介
 
 ::::landing-cards-container
 :::
-![图标](https://cdn.experienceleague.adobe.com/icons/chart-line.svg)
+![图标](https://cdn.experienceleague.adobe.com/icons/chart-line.svg?lang=zh-Hans)
 
 报表
 
@@ -160,7 +160,7 @@ Target 简介
 :::
 
 :::
-![图标](https://cdn.experienceleague.adobe.com/icons/puzzle-piece.svg)
+![图标](https://cdn.experienceleague.adobe.com/icons/puzzle-piece.svg?lang=zh-Hans)
 
 与Experience Cloud集成
 
@@ -175,7 +175,7 @@ Target 简介
 
 ::::landing-cards-container
 :::
-![图标](https://cdn.experienceleague.adobe.com/icons/gear.svg)
+![图标](https://cdn.experienceleague.adobe.com/icons/gear.svg?lang=zh-Hans)
 
 管理 Target
 
@@ -185,7 +185,7 @@ Target 简介
 :::
 
 :::
-![图标](https://cdn.experienceleague.adobe.com/icons/code-branch.svg)
+![图标](https://cdn.experienceleague.adobe.com/icons/code-branch.svg?lang=zh-Hans)
 
 Adobe Target开发人员指南
 
@@ -195,7 +195,7 @@ Adobe Target开发人员指南
 :::
 
 :::
-![图标](https://cdn.experienceleague.adobe.com/icons/screwdriver-wrench.svg)
+![图标](https://cdn.experienceleague.adobe.com/icons/screwdriver-wrench.svg?lang=zh-Hans)
 
 Target 故障诊断
 
@@ -205,7 +205,7 @@ Target 故障诊断
 :::
 
 :::
-![图标](https://cdn.experienceleague.adobe.com/icons/comment-dots.svg)
+![图标](https://cdn.experienceleague.adobe.com/icons/comment-dots.svg?lang=zh-Hans)
 
 资源和联系信息
 
@@ -220,4 +220,4 @@ Target 故障诊断
 
 | Adobe [!DNL Target] 解决方案帮助 | [!DNL Adobe Experience Cloud] 资源 |
 |--- |--- |
-| <ul><li>[[!DNL Adobe Target] 学习与支持](https://helpx.adobe.com/cn/support/target.html)</li><li>[高级 [!DNL Recommendations]](c-recommendations/recommendations.md)</li><li>[[!DNL Adobe Recommendations Classic]](/help/main/assets/adobe-recommendations-classic.pdf)</li><li>[[!DNL Target] API 文档](https://experienceleague.adobe.com/docs/target-dev/developer/api/target-api-overview.html?lang=zh-Hans){target=_blank}</li></ul> | <ul><li>[[!UICONTROL Target社区论坛]](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community)</li><li>[[!DNL Experience Cloud] 发行说明](https://experienceleague.adobe.com/docs/release-notes/experience-cloud/current.html?lang=zh-Hans)</li><li>[[!DNL Experience Cloud] 帮助主页](https://helpx.adobe.com/cn/support/experience-cloud.html)</li><li>[[!DNL Adobe] 培训和教程](https://helpx.adobe.com/cn/learning.html?promoid=KAUDK)</li></ul> |
+| <ul><li>[[!DNL Adobe Target] 学习与支持](https://helpx.adobe.com/cn/support/target.html)</li><li>[高级 [!DNL Recommendations]](c-recommendations/recommendations.md)</li><li>[[!DNL Adobe Recommendations Classic]](/help/main/assets/adobe-recommendations-classic.pdf)</li><li>[[!DNL Target] API 文档](https://experienceleague.adobe.com/docs/target-dev/developer/api/target-api-overview.html?lang=zh-Hans){target=_blank}</li></ul> | <ul><li>[[!UICONTROL Target社区论坛]](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community?profile.language=zh-Hans)</li><li>[[!DNL Experience Cloud] 发行说明](https://experienceleague.adobe.com/docs/release-notes/experience-cloud/current.html?lang=zh-Hans)</li><li>[[!DNL Experience Cloud] 帮助主页](https://helpx.adobe.com/cn/support/experience-cloud.html)</li><li>[[!DNL Adobe] 培训和教程](https://helpx.adobe.com/cn/learning.html?promoid=KAUDK)</li></ul> |

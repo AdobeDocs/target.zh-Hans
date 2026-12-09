@@ -75,7 +75,7 @@ ht-degree: 34%
 >[!CONTEXTUALHELP]
 >id="target_sample_size_baseline_conversion_rate"
 >title="基准线转化率"
->abstract="试验开始前的当前转化率，即控制组的平均值。 此值为必填项。 对于百分比量度，请输入百分比数值，例如输入 5 表示 5%。 对于计数量度，请直接输入原始数值（可含小数）。"
+>abstract="试验开始前的当前转化率，即控制组的平均值。 此值为必填项。 对于百分比量度，请输入百分比数值，例如输入 5 表示 5%。 对于计数量度，请输入原始十进制数值。"
 
 估计规划和运行A/B测试所需的输入。 这些值可帮助您确定需要多少流量、测试应该运行多久以及可以实际检测的影响大小。
 
@@ -165,7 +165,7 @@ ht-degree: 34%
 
    * **[!UICONTROL 变量]**：度量值的分布方式。 点进率通常具有低差异，每位用户的收入可能更高。 如果您不确定，请保留默认值 1。
 
-     在[Analytics文档](https://experienceleague.adobe.com/zh-hans/docs/analytics/components/calculated-metrics/calcmetrics-reference/cm-functions#variance)中了解如何计算&#x200B;**[!UICONTROL 差异]**
+     在[Analytics文档](https://experienceleague.adobe.com/en/docs/analytics/components/calculated-metrics/calcmetrics-reference/cm-functions#variance)中了解如何计算&#x200B;**[!UICONTROL 差异]**
 
      ![](assets/calculator-cja-analytics-2.png)
 

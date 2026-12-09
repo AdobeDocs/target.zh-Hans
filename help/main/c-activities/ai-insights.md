@@ -41,7 +41,7 @@ ht-degree: 35%
 
 >[!CONTEXTUALHELP]
 >id="target_ai_insights_hypothesis"
->title="假设验证"
+>title="假设"
 >abstract="假设是您定义的一项陈述，用于说明试验的预期结果。 请描述要更改的内容及其位置，然后说明您预期哪个量度会发生变化，以及具体如何变化。"
 
 >[!CONTEXTUALHELP]
@@ -56,7 +56,7 @@ ht-degree: 35%
 
 >[!CONTEXTUALHELP]
 >id="target_ai_insights_hypothesis"
->title="假设验证"
+>title="假设"
 >abstract="假设是您定义的一项陈述，用于说明试验的预期结果。 请描述要更改的内容及其位置，然后说明您预期哪个量度会发生变化，以及具体如何变化。"
 
 >[!CONTEXTUALHELP]

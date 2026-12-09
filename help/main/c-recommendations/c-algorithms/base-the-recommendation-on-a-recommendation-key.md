@@ -116,7 +116,7 @@ ht-degree: 12%
 
 例如，在一个会话中查看类别A然后查看类别B，结果为A：9，B：10。 如果在下一会话中查看了相同的项目，则值将更改为A：20，B：9。
 
-### 配置文件属性算法 {#profile-attribute-algorithms}
+### 轮廓属性算法 {#profile-attribute-algorithms}
 
 >[!CONTEXTUALHELP]
 >id="target_recommendations_profile_attribute"

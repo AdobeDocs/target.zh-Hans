@@ -110,7 +110,7 @@ ht-degree: 47%
 >[!CONTEXTUALHELP]
 >id="target_sample_size_baseline_metric_rate"
 >title="基准量度值"
->abstract="试验开始前的当前表现，即对照组的平均值。 此字段始终为必填项。 对于百分比量度，请输入百分数：例如，如果目前有 5% 的访客点击“立即购买”，请输入 5。 对于计数量度，请直接输入原始数值（可含小数）。"
+>abstract="试验开始前的当前表现，即对照组的平均值。 此字段始终为必填项。 对于百分比量度，请输入百分数：例如，如果目前有 5% 的访客点击“立即购买”，请输入 5。 对于计数量度，请输入原始十进制数值。"
 
 
 [!DNL Adobe Target]是[!DNL Adobe Experience Cloud]的一部分，它提供了一些工具来个性化跨Web、移动站点、应用程序、社交媒体和其他数字渠道的客户体验。 [!DNL Target]有助于最大限度地增加收入，并且可以许可为[!DNL Target Standard]或[!DNL Target Premium]。

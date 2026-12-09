@@ -198,6 +198,6 @@ ht-degree: 47%
 * Select适合的活动类型以实现您的目标。
 * 描述适用于所有活动类型的三步引导式工作流。
 
->[!VIDEO](https://video.tv.adobe.com/v/17386)
+>[!VIDEO](https://video.tv.adobe.com/v/30323?captions=chi_hans)
 
 {{$include /help/_includes/do-not-localize/c-intro/ai-augmented-intro.md}}

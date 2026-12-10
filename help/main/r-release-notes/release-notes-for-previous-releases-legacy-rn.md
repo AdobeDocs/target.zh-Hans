@@ -3,7 +3,7 @@ keywords: 发行说明；预发行说明；未来增强；未来修复；未来�
 description: 查看 Adobe Target 早期版本中包括的功能、增强和修补的列表。
 title: 早期版本中包括什么功能？
 feature: Release Notes
-source-git-commit: 1379069678c1705b3268c68de6c1999878eebd78
+source-git-commit: 1473fbcce7782f67fadaf6190ad39cfbce3e60d7
 workflow-type: tm+mt
 source-wordcount: '72491'
 ht-degree: 47%
@@ -1829,7 +1829,7 @@ Adobe Target现在包含一个新的见解仪表板，可让您从较高的层�
 
 +++查看详细信息
 
-* 添加了一个新的[!DNL Recommendations]信息源[状态](/help/main/c-recommendations/c-products/feeds.md#status)： [!UICONTROL 部分导入失败]。 (KB-2215)
+* 添加了一个新的[!DNL Recommendations]信息源[状态](/help/main/c-recommendations/c-products/feed-statuses.md#status)： [!UICONTROL 部分导入失败]。 (KB-2215)
 * 修复了在添加具有[!UICONTROL 促销活动]的[!DNL Recommendations]时影响活动创建工作流的问题。 当用户选择“[!UICONTROL 按属性提升]”并添加筛选规则（例如[!UICONTROL 参数匹配]）时，在保存和重新编辑活动后所选规则类型和操作数值未保留。 重新打开时，筛选规则类型将意外更改，并且缺少操作数值。 (TGT-53059)
 * 修复了[!DNL Recommendations] UI中的一个问题：使用单个规则创建的任何促销活动被错误地解释并显示为“项目列表”促销类型，而不管该规则的逻辑如何。 (TGT-53063)
 * 修复了在使用更新的[!UICONTROL 概述]用户界面时，包含[!DNL Recommendations]的[!UICONTROL 体验定位] (XT)活动“[!UICONTROL 下载推荐数据]”按钮缺失的问题。 （TGT-52730 和 TGT-52756）

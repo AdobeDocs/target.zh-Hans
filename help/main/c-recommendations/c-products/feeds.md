@@ -24,16 +24,16 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
+source-git-commit: 54b57ef19de22df37ca3c04c0c07bca25e097e98
 workflow-type: tm+mt
-source-wordcount: '2805'
-ht-degree: 25%
+source-wordcount: '1996'
+ht-degree: 24%
 ---
 # 信息源 {#feeds}
 
 >[!BEGINSHADEBOX]
 
-**在此页面上：**&#x200B;了解信息源如何将实体导入到[!DNL Adobe Target Recommendations]中，哪些源类型可用，以及如何创建和监视信息源。
+**在此页面上：**&#x200B;了解信息源如何将实体导入到[!DNL Adobe Target Recommendations]中，哪些源类型可用，以及如何创建和测试信息源。
 
 >[!ENDSHADEBOX]
 
@@ -69,7 +69,7 @@ ht-degree: 25%
 | 列 | 描述 |
 |---|---|
 | **名称** | 创建期间指定的信息源的名称。 要编辑信息源的名称，您必须编辑信息源本身。 使用新名称保存馈送时，将刷新馈送。 |
-| **状态** | 馈送的当前[状态](/help/main/c-recommendations/c-products/feeds.md#concept_E475986720D1400999868B3DFD14A7A0)。 |
+| **状态** | 馈送的当前状态。 显示&#x200B;**[!UICONTROL 上载失败]**&#x200B;或&#x200B;**[!UICONTROL 已部分导入]**&#x200B;的馈送有问题。 Select信息源以打开其详细信息对话框。<!--Links to restore when feed-statuses.md is visible: [status](/help/main/c-recommendations/c-products/feed-statuses.md) and [Find out why a feed failed](/help/main/c-recommendations/c-products/feed-statuses.md#upload-errors).--> |
 | **类型** | 类型包括[CSV](/help/main/c-recommendations/c-products/feeds.md#section_65CC1148C7DD448FB213FDF499D35FCA)、[[!DNL Google Product Feed]](/help/main/c-recommendations/c-products/feeds.md#section_8EFA98B5BC064140B3F74534AA93AFFF)和[Analytics分类](/help/main/c-recommendations/c-products/feeds.md#section_79E430D2C75443BEBC9AA0916A337E0A)。 |
 | **项目** | 显示信息源中的项目数。 |
 | **计划** | 显示信息源的更新计划： **[!UICONTROL 每日]**、**[!UICONTROL 每周]**、**[!DNL Every 2 Weeks]**&#x200B;或&#x200B;**[!UICONTROL 从不]**。 |
@@ -77,7 +77,7 @@ ht-degree: 25%
 
 * 单击&#x200B;**[!UICONTROL 自定义表]**&#x200B;图标（![自定义表图标](/help/main/assets/icons/ColumnSetting.svg)）以选择或取消选择要显示的列。
 * 单击&#x200B;**[!UICONTROL 信息]**&#x200B;图标（![信息图标](/help/main/assets/icons/InfoOutline.svg)）可显示显示上次上传日期和馈送URL的卡片。
-* 单击&#x200B;**[!UICONTROL 更多操作]**&#x200B;图标（![更多操作图标](/help/main/assets/icons/MoreSmallList.svg)）可访问以下操作： **[!UICONTROL 停用]**、**[!DNL Edit]**、**[!UICONTROL 复制]**&#x200B;和&#x200B;**[!UICONTROL 删除]**。
+* 单击&#x200B;**[!UICONTROL 更多操作]**&#x200B;图标（![更多操作图标](/help/main/assets/icons/MoreSmallList.svg)）可访问以下操作： **[!UICONTROL 停用]**、**[!DNL Edit]**、**[!UICONTROL 查看上传历史记录]**、**[!UICONTROL 复制]**&#x200B;和&#x200B;**[!UICONTROL 删除]**。
 
 ## Source类型 {#source-types}
 
@@ -297,6 +297,14 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
 
 1. （视情况而定）如果您选择&#x200B;**[!UICONTROL Analytics分类]**，请从下拉列表中选择报表包。
 
+<!--
+1. Before you save the feed, you can click **[!UICONTROL Test Connection]** to check that [!DNL Target] can reach your feed over URL, FTP, or SFTP. 
+
+    Note that the test does not save the feed, so you can find and fix problems with the URL or the credentials before the feed starts to fail.
+
+    ![Create Feed page](../assets/feeds_9.png)
+-->
+
 1. 单击&#x200B;**[!UICONTROL 下一步]**&#x200B;箭头以显示&#x200B;**[!UICONTROL 计划]**&#x200B;选项并选择更新选项：
 
    * **[!UICONTROL 每天]**
@@ -320,74 +328,13 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
 
 1. 单击&#x200B;**[!UICONTROL 保存]**。
 
-创建或编辑馈送后，馈送会立即运行，然后根据您的设置进行更新。 馈送在数据可用之前必须同步、处理和索引。 即使您关闭[!DNL Target]，处理过程仍会继续进行，您可以跟踪&#x200B;**[!UICONTROL 信息源]**&#x200B;列表中的进度，并显示[信息源状态](/help/main/c-recommendations/c-products/feeds.md#status)。
+<!--
+After you create or edit a feed, it runs immediately, then updates according to your settings. The feed must sync, process, and index before its data is available. Processing continues even if you close [!DNL Target], and you can follow the progress in the **[!UICONTROL Feeds]** list with the [feed status](/help/main/c-recommendations/c-products/feed-statuses.md#status).
+-->
 
 在索引过程中，产品和信息源标题显示在单个值之前，因此您已可以搜索产品并创建收藏集、排除项、设计和活动。
 
 “成功”状态表示已找到文件并已正确解析该文件。 其数据仅在索引后可用，对于较大的文件，索引需要更长的时间。 失败可能是由于URL或FTP信息不正确、文件缺失或解析错误所致。
-
-## 信息源状态和指示器 {#concept_E475986720D1400999868B3DFD14A7A0}
-
-本节将介绍可能的信息源状态及其指示器。
-
-### 信息源状态 {#status}
-
-以下是信息源可能具有的几种状态：
-
-| 状态 | 描述 |
-|--- |--- |
-| **[!UICONTROL 正在同步]** | 正在将信息源设置详细信息保存到[!DNL Target]。 |
-| **[!UICONTROL 同步失败]** | 无法将信息源设置详细信息保存到[!DNL Target]。 请重试。 |
-| **[!UICONTROL 没有运行的信息源]** | 您已创建信息源，但尚未安排该信息源（频率设置为“从不”）。 |
-| 已计划在 &lt;日期和时间>** 运行 | 信息源尚未运行，但已计划在指定的日期和时间运行。 |
-| **[!UICONTROL 正在等待下载]** | [!DNL Target]正在准备下载信息源文件。 |
-| **[!UICONTROL 正在下载信息源文件]** | [!DNL Target]正在下载信息源文件。 |
-| **[!UICONTROL 正在导入项目]** | [!DNL Target]正在从信息源文件导入项目。 |
-| 已在&#x200B;*指定时间*&#x200B;成功导入信息源 | [!DNL Target]已将信息源文件导入其内容交付系统。 已在内容交付系统中对项目属性进行了更改，这些更改将很快地反映在交付的推荐中。 如果没有看到预期的更改，请重试并刷新包含推荐的页面。<br>注意：<ul><li>如果对项目属性所做的更改导致项目被排除在推荐之外，则会立即反映该排除项。 如果项目是新添加的，或者对属性的更改导致该项目不再&#x200B;*从推荐中*，则在下一次算法更新之前不会反映此项目，此过程将在24小时内发生。</li><li>显示此状态时，更新可能尚未反映在&#x200B;**[!UICONTROL 目录搜索]** UI中。 **[!UICONTROL 目录搜索]**&#x200B;中列出了单独的状态，指示上次更新可搜索目录的时间。</li></ul> |
-| 部分导入失败 | 未上载信息源文件的所有行。 查看[部分导入失败](#partial-import-failed)。 |
-| **[!UICONTROL 未能编入索引]** | 索引操作失败。 请重试。 |
-| 找不到&#x200B;**[!UICONTROL 服务器]** | FTP、SFTP或URL位置无效或无法访问。 |
-
-#### 部分导入失败 {#partial-import-failed}
-
-以前，当并非所有行都已上载时，馈送仍会标记为成功。 这会产生所有行都已上传的错误印象。 消息现在会声明所发生的情况：馈送被标记为部分导入失败，而不是成功。
-
-以下场景显示了可能发生部分信息源导入的原因：
-
-* 您为生产环境上传了一个信息源文件，例如100行。
-* 馈送运行并上传了这些行中的80行，由于格式不正确、字段超出字符数等原因，删除了20行。
-* 馈送在UI中标记为成功，这让您感觉已上传所有100行。
-* 您预计这20种产品中会有一部分在交付活动中出现，但实际上并未出现。
-* 您上传的信息源包含所讨论产品的产品详细信息，但当您通过实体API进行查询时，无法在后端看到这些信息，这表示它们不在后端。
-
-要更新信息源（例如，更改信息源配置或信息源文件），请打开该信息源，进行任何所需更改，然后单击&#x200B;**[!UICONTROL 保存]**。 上传的实体会在 61 天后过期。 有关上传频率，请参阅[信息源概述](#concept_D1E9C7347C5D4583AA69B02E79607890)中的注释。
-
-### 信息源状态指示器 {#section_3C8A236C5CB84C769A9E9E36B8BFABA4}
-
-以下信息源状态指示器将显示在“**[!UICONTROL 状态]**”列中：
-
-| 状态指示器 | 描述 |
-|--- |--- |
-| 绿色状态指示器 | 当成功将信息源编入索引时，会显示绿色状态圆点，以指示该信息源处于成功状态。 |
-| 黄色状态指示器 | 当信息源或信息源索引延迟的时间为信息源频率的 25% 时，会显示黄色状态圆点。 例如，对于设置为每日运行的信息源，如果在计划时间后的六小时内未完成索引，则会显示黄色圆点。 注意：一旦信息源状态为“正在等待索引队列”，新更新的值即可用于交付和标准处理。 |
-| 白色状态指示器 | 当未设置信息源运行计划时，会显示白色状态圆点，以指示信息源尚未运行。 |
-| 红色状态指示器 | 如果馈送无法将数据上传到服务器，则会显示红色状态指示器。 |
-
-请仔细研究下面的示例：
-
-**示例 1:**
-
-* 第一天：上午9:00（太平洋标准时间）的每日馈送流程。
-* 第二天：现在是下午3点30分，信息源从昨天上午9点起就没有运行过。
-
-状态应为黄色，因为索引原本应在大约 6.5 小时之前运行。 6.5 小时 + 24 等于信息源运行期限的 127%。
-
-**示例 2:**
-
-* 1月1日：每月馈送流程在太平洋标准时间上午9:00进行。
-* 2月3日：上午10点，馈送已分别有一个月、一天和一小时前未运行。
-
-状态应为黄色，因为索引原本应在大约一天零一小时之前运行。 虽然这只是频率设置的 (31+(1/25))/30 = 1.03%，但它超过了延迟一天的最大值。
 
 ## 培训视频
 

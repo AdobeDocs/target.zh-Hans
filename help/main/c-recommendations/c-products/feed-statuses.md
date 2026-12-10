@@ -2,12 +2,10 @@
 keywords: 推荐信息源；信息源状态；上传错误；测试连接；故障排除
 description: 了解如何在[!DNL Adobe Target] [!DNL Recommendations]中读取馈送的状态、了解上传错误并修复常见馈送失败。
 title: '[!DNL Target Recommendations]中的信息源状态和上载错误'
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
 feature: Recommendations
 role: User, Developer
 level: Intermediate, Experienced
-hide: true
-hidefromtoc: true
 exl-id: 2068cbdb-da07-4013-94fe-e28d8c1b4d68
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -25,7 +23,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ca9a0f01ffff5c8a32c2a9d8d36c18042587c3fa
+source-git-commit: d2246e4786da71ba6369bdc07fc90ea9d9361ea3
 workflow-type: tm+mt
 source-wordcount: '1039'
 ht-degree: 4%

@@ -2,7 +2,7 @@
 keywords: 推荐信息源；信息源；SAINT；ftp；sftp；csv；分类；analytics分类
 description: 了解信息源如何使用CSV文件、[!DNL Google Product Search]信息源格式和[!DNL Analytics]产品分类将实体导入[!DNL Adobe Target] [!DNL Recommendations]。
 title: 如何在[!DNL Target Recommendations]中使用[!UICONTROL 信息源]？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
 feature: Recommendations
 role: User, Developer
 level: Intermediate, Experienced
@@ -24,16 +24,16 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 54b57ef19de22df37ca3c04c0c07bca25e097e98
+source-git-commit: d2246e4786da71ba6369bdc07fc90ea9d9361ea3
 workflow-type: tm+mt
-source-wordcount: '1996'
-ht-degree: 24%
+source-wordcount: '2141'
+ht-degree: 23%
 ---
 # 信息源 {#feeds}
 
 >[!BEGINSHADEBOX]
 
-**在此页面上：**&#x200B;了解信息源如何将实体导入到[!DNL Adobe Target Recommendations]中，哪些源类型可用，以及如何创建和测试信息源。
+**在此页面上：**&#x200B;了解信息源如何将实体导入到[!DNL Adobe Target Recommendations]中，哪些源类型可用，以及如何创建、测试和诊断信息源或排除其故障。
 
 >[!ENDSHADEBOX]
 
@@ -69,7 +69,7 @@ ht-degree: 24%
 | 列 | 描述 |
 |---|---|
 | **名称** | 创建期间指定的信息源的名称。 要编辑信息源的名称，您必须编辑信息源本身。 使用新名称保存馈送时，将刷新馈送。 |
-| **状态** | 馈送的当前状态。 显示&#x200B;**[!UICONTROL 上载失败]**&#x200B;或&#x200B;**[!UICONTROL 已部分导入]**&#x200B;的馈送有问题。 Select信息源以打开其详细信息对话框。<!--Links to restore when feed-statuses.md is visible: [status](/help/main/c-recommendations/c-products/feed-statuses.md) and [Find out why a feed failed](/help/main/c-recommendations/c-products/feed-statuses.md#upload-errors).--> |
+| **状态** | 馈送的当前[状态](/help/main/c-recommendations/c-products/feed-statuses.md)。 显示&#x200B;**[!UICONTROL 上载失败]**&#x200B;或&#x200B;**[!UICONTROL 已部分导入]**&#x200B;的馈送有问题。 Select信息源以打开其详细信息对话框。 查看[了解馈送失败的原因](/help/main/c-recommendations/c-products/feed-statuses.md#upload-errors)。 |
 | **类型** | 类型包括[CSV](/help/main/c-recommendations/c-products/feeds.md#section_65CC1148C7DD448FB213FDF499D35FCA)、[[!DNL Google Product Feed]](/help/main/c-recommendations/c-products/feeds.md#section_8EFA98B5BC064140B3F74534AA93AFFF)和[Analytics分类](/help/main/c-recommendations/c-products/feeds.md#section_79E430D2C75443BEBC9AA0916A337E0A)。 |
 | **项目** | 显示信息源中的项目数。 |
 | **计划** | 显示信息源的更新计划： **[!UICONTROL 每日]**、**[!UICONTROL 每周]**、**[!DNL Every 2 Weeks]**&#x200B;或&#x200B;**[!UICONTROL 从不]**。 |
@@ -141,7 +141,7 @@ na3457,RipCurl Watch with Black Dial,Watches & Sport,Cutting edge matte black wi
 
 [!DNL Google Product Search]信息源类型使用[!DNL Google]格式，而不是[!DNL Adobe]专有的CSV格式。 您可以重用现有的[!DNL Google Product Feed]将产品数据导入[!DNL Recommendations]。
 
-[!DNL Recommendations]接受遵循[!DNL Google]信息源规范并使用由Google[&#128279;](https://support.google.com/merchants/answer/188494?hl=en&topic=2473824&ctx=topic#US)定义的属性的.xml、.txt和.tsv文件。 指定信息源的URL或FTP位置，以便[!DNL Recommendations]服务器可以检索文件并生成您的目录。
+[!DNL Recommendations]接受遵循[!DNL Google]信息源规范并使用由Google](https://support.google.com/merchants/answer/188494?hl=en&topic=2473824&ctx=topic#US)定义的[属性的.xml、.txt和.tsv文件。 指定信息源的URL或FTP位置，以便[!DNL Recommendations]服务器可以检索文件并生成您的目录。
 
 请注意，承载[!DNL Google]馈送的服务器必须允许POST方法。
 
@@ -233,7 +233,7 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
 
 ### [!DNL Analytics]产品分类 {#section_79E430D2C75443BEBC9AA0916A337E0A}
 
-[!DNL Adobe Analytics]产品分类是唯一可用于推荐的分类。 有关此分类文件的详细信息，请参阅[关于分类](https://experienceleague.adobe.com/docs/analytics/components/classifications/c-classifications.html?lang=zh-Hans)。 推荐需要的所有信息并非都可在当前实施中使用，因此，如果要添加到分类文件，请遵循此用户指南。
+[!DNL Adobe Analytics]产品分类是唯一可用于推荐的分类。 有关此分类文件的详细信息，请参阅[关于分类](https://experienceleague.adobe.com/docs/analytics/components/classifications/c-classifications.html)。 推荐需要的所有信息并非都可在当前实施中使用，因此，如果要添加到分类文件，请遵循此用户指南。
 
 >[!IMPORTANT]
 >
@@ -297,13 +297,11 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
 
 1. （视情况而定）如果您选择&#x200B;**[!UICONTROL Analytics分类]**，请从下拉列表中选择报表包。
 
-<!--
-1. Before you save the feed, you can click **[!UICONTROL Test Connection]** to check that [!DNL Target] can reach your feed over URL, FTP, or SFTP. 
+1. 测试与信息源的连接。 默认情况下，[!DNL Target]会先测试通过URL、FTP或SFTP与您的信息源的连接，然后才能继续。 如果馈送配置无效，则无法执行下一步，因为这会阻止您创建错误馈送。 您还可以单击&#x200B;**[!UICONTROL 测试连接]**&#x200B;自行运行测试。
 
-    Note that the test does not save the feed, so you can find and fix problems with the URL or the credentials before the feed starts to fail.
+   请注意，测试不会保存馈送，因此您可以在馈送开始失败之前查找并修复URL或凭据的问题。
 
-    ![Create Feed page](../assets/feeds_9.png)
--->
+   ![创建信息源页面](../assets/feeds_9.png)
 
 1. 单击&#x200B;**[!UICONTROL 下一步]**&#x200B;箭头以显示&#x200B;**[!UICONTROL 计划]**&#x200B;选项并选择更新选项：
 
@@ -328,9 +326,7 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
 
 1. 单击&#x200B;**[!UICONTROL 保存]**。
 
-<!--
-After you create or edit a feed, it runs immediately, then updates according to your settings. The feed must sync, process, and index before its data is available. Processing continues even if you close [!DNL Target], and you can follow the progress in the **[!UICONTROL Feeds]** list with the [feed status](/help/main/c-recommendations/c-products/feed-statuses.md#status).
--->
+创建或编辑馈送后，馈送会立即运行，然后根据您的设置进行更新。 馈送在数据可用之前必须同步、处理和索引。 即使您关闭[!DNL Target]，处理过程仍会继续进行，您可以跟踪&#x200B;**[!UICONTROL 信息源]**&#x200B;列表中的进度，并显示[信息源状态](/help/main/c-recommendations/c-products/feed-statuses.md#status)。
 
 在索引过程中，产品和信息源标题显示在单个值之前，因此您已可以搜索产品并创建收藏集、排除项、设计和活动。
 
@@ -347,7 +343,7 @@ After you create or edit a feed, it runs immediately, then updates according to 
 * 了解信息源的用途
 * 了解信息源的值
 
->[!VIDEO](https://video.tv.adobe.com/v/33957?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/27695)
 
 +++
 
@@ -358,7 +354,7 @@ After you create or edit a feed, it runs immediately, then updates according to 
 * 设置信息源
 * 了解要使用哪种类型的信息源
 
->[!VIDEO](https://video.tv.adobe.com/v/33956?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/27696)
 
 +++
 

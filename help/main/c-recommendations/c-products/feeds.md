@@ -347,7 +347,7 @@ After you create or edit a feed, it runs immediately, then updates according to 
 * 了解信息源的用途
 * 了解信息源的值
 
->[!VIDEO](https://video.tv.adobe.com/v/27695)
+>[!VIDEO](https://video.tv.adobe.com/v/33957?captions=chi_hans)
 
 +++
 
@@ -358,7 +358,7 @@ After you create or edit a feed, it runs immediately, then updates according to 
 * 设置信息源
 * 了解要使用哪种类型的信息源
 
->[!VIDEO](https://video.tv.adobe.com/v/27696)
+>[!VIDEO](https://video.tv.adobe.com/v/33956?captions=chi_hans)
 
 +++
 

@@ -3,9 +3,9 @@ user-guide-title: Adobe Target 从业者指南
 breadcrumb-title: Target 指南
 user-guide-description: 了解如何在网站、应用程序和社交渠道中个性化客户体验，从而提升营收。
 feature-set: Target
-source-git-commit: 2f17b1fc725015754ad1b9eb07e5b9afc98c1fbe
+source-git-commit: 1c078ae7ebfac713ecc79579b93a468b00f9c888
 workflow-type: tm+mt
-source-wordcount: '1328'
+source-wordcount: '1330'
 ht-degree: 69%
 ---
 
@@ -117,6 +117,7 @@ ht-degree: 69%
 + 活动 {#activities}
   + [活动入门](c-activities/activities.md)
   + [分析功能板](c-activities/insights-dashboard.md)
+  + [可操作的优先级](c-activities/actionable-priorities.md)
   + [样本量计算器](c-activities/sample-size-calculator.md)
   + [Target 活动类型](c-activities/target-activities-guide.md)
   + [编辑活动](c-activities/edit-activity.md)

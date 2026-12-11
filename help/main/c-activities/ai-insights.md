@@ -6,10 +6,10 @@ feature: Activities
 role: User
 level: Intermediate
 badge: label="Beta" type="Informative"
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 5c3a0070479fafcf7a8f7591c1afba29adbf6449
 workflow-type: tm+mt
-source-wordcount: '788'
-ht-degree: 35%
+source-wordcount: '881'
+ht-degree: 31%
 ---
 # AI分析 {#ai-insights}
 
@@ -26,6 +26,16 @@ ht-degree: 35%
 >**[!UICONTROL AI分析]**&#x200B;部分仅适用于具有&#x200B;**[!UICONTROL 手动]**&#x200B;流量分配的&#x200B;**[!UICONTROL A/B测试]**&#x200B;活动。
 
 您的&#x200B;**[!UICONTROL 活动概述]**&#x200B;中的&#x200B;**[!UICONTROL AI分析]**&#x200B;菜单提供对分析和优化机会的访问。 使用此选项卡可审查试验学习情况、比较处理方法并确定可提高转化率的更改。
+
+**[!UICONTROL AI分析]**&#x200B;选项卡的&#x200B;**[!UICONTROL 活动状态]**&#x200B;横幅显示活动的状态、建议和警告，以帮助您决定下一步：
+
+* **状态**：统计显着性、领先经验以及预计的显着性时间。
+* **[!UICONTROL 推荐]**：建议的下一步骤，例如停止活动和部署入选体验，或停止不太可能达到显着值的活动。
+* **警告**：缺少视图或结果、流量缓慢或提升度太低等问题。
+
+推荐仅用于提供信息。 [!DNL Target]不会自动停止活动或部署体验。
+
+![](assets/ai-insights-activity-status.png)
 
 ## 设置 AI 洞察和机会
 

@@ -29,10 +29,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: af21c863c43314dab2c3c7f03e72b5c28d2f017d
+source-git-commit: 7e6fdc08939caf6dfa19d5d414bfa555ac56749c
 workflow-type: tm+mt
-source-wordcount: '835'
-ht-degree: 20%
+source-wordcount: '1165'
+ht-degree: 14%
 ---
 # [!DNL Target]发行说明（当前版本）
 
@@ -40,7 +40,84 @@ ht-degree: 20%
 
 问题编号（如TGT-12345）供[!DNL Adobe]内部使用。
 
-## [!DNL Target Standard/Premium] 26.12.1（2026年12月10日）
+## [!DNL Target Standard/Premium] 26.12.2（2026年12月11日）
+
+<table>
+<thead>
+<tr>
+<th><strong>添加到活动菜单的可操作优先级</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>新的<strong>可操作的优先级</strong>页面集中了[!DNL Target]帐户中需要决策或操作的情况，从而无需单独审核每个活动。 [!DNL Target]每天分析您帐户的数据，并将检测到的每种情况显示为一张信息卡，用于描述该数据并建议下一步。</p>
+<ul>
+<li><strong>需要注意</strong>选项卡识别准备好进行决策、趋向于入选者或不太可能产生结论性结果的实时测试。</li>
+<li><strong>测试候选项</strong>选项卡标识活动未使用的高流量位置，以及您的帐户尚未使用的个性化功能。</li>
+<li><strong>清理</strong>选项卡列出了不再修改或使用的已保存受众，以便您可以重复使用或删除这些受众。</li>
+<li>从卡片中，您可以诊断测试、设计测试或通过[!DNL Coworker]查看未使用的受众。</li>
+</ul>
+<p>要访问此页面，请选择<strong>活动</strong> &gt; <strong>可操作的优先级</strong>。</p>
+<p>有关详细信息，请参阅<a href="../c-activities/actionable-priorities.md">可操作的优先级页</a>。</p>
+<p>问题参考：TGT-56868</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<!--
+<table>
+<thead>
+<tr>
+<th><strong>Recommendations added to the Experiment Status Banner</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>The Experiment Status Banner on the <strong>AI Insights</strong> tab of eligible manual A/B activities now shows the status of the activity, recommendations, and warnings to help you decide what to do next. It replaces the previous conclusiveness and estimated time banner.</p>
+<ul>
+<li>The status shows the statistical significance, the leading experience, and the estimated time to significance.</li>
+<li>Recommendations suggest, for example, deploying the winning experience or stopping an activity that is unlikely to reach significance.</li>
+<li>Warnings flag issues such as missing views or outcomes, slowed traffic, or high negative lift.</li>
+</ul>
+<p>The advice is informational only. [!DNL Target] does not stop an activity or deploy an experience automatically.</p>
+<p>Issue reference: TOP-6063</p>
+</td>
+</tr>
+</tbody>
+</table>
+-->
+
+<table>
+<thead>
+<tr>
+<th><strong>已将测试连接和上传错误消息添加到推荐信息源</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<!-- Image placeholder: add a screenshot of the Test Connection button and the feed details panel here -->
+<p>[!DNL Target] 现在提供了有关[!DNL Recommendations]信息源上传的更详细的反馈。 当上载失败或只导入了部分内容时，[!DNL Target] UI会指示问题的原因以及建议的下一步，这有助于在馈送问题影响您的建议之前解决这些问题。</p>
+<ul>
+<li><strong>测试连接</strong>按钮在保存馈送之前检查[!DNL Target]是否可以访问馈送。</li>
+<li>信息源详细信息会显示上次上载尝试、部分导入的失败项目以及每次失败的原因，以及信息源的上载历史记录。</li>
+<li>如果您的组织有权访问[!DNL Coworker]，请<strong>向同事寻求帮助</strong>帮助您修复错误。</li>
+</ul>
+<p>有关详细信息，请参阅<a href="../c-recommendations/c-products/feed-statuses.md#upload-errors">了解馈送失败的原因</a>。</p>
+<p>问题参考：TAPER-8762</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+| 面积 | 更改 | 问题 |
+|---|---|---|
+| [!UICONTROL 报表] | **自动化区段报表侧面板中的区段重叠**<br>&#x200B;修复了自动化区段报表侧面板中的区段详细信息重叠的问题，该问题导致无法读取这些区段。 | TGT-56780 |
+
+## [!DNL Target Standard/Premium] 26.12.1（2026年12月3日）
 
 <table>
 <thead>

@@ -36,7 +36,7 @@ ht-degree: 68%
     + Coworker {#coworker}
       + [在Adobe Target中使用同事](c-intro/coworker-skills.md)
       + {hide-from-toc}[在Adobe Target中使用同事](c-intro/coworker-skills-gs.md)
-      + Adobe Target的{hide-from-toc}[同事](c-intro/coworker-target-plugin-skills.md)
+      + {hide-from-toc}[Adobe Target的同事](c-intro/coworker-target-plugin-skills.md)
       + {hide-from-toc}[体验优化同事](c-intro/coworker-experience-optimization-skills.md)
     + Adobe Target 欢迎套件 {#welcome}
       + [Target欢迎套件入门](/help/main/c-intro/target-welcome-kit.md)
@@ -108,7 +108,7 @@ ht-degree: 68%
     + {hide-from-toc}[集成 [!DNL Adobe Target Recommendations] 和 [!DNL Adobe Journey Optimizer]](/help/main/c-integrating-target-with-mac/ajo/recs-ajo-integration.md)
     + Adobe Journey Optimizer用例 {#use-cases}
       + {hide-from-toc}[Adobe Journey Optimizer中的热门优化用例 — 基于Web和代码的渠道](/help/main/c-integrating-target-with-mac/ajo/top-ajo-use-cases.md)
-      + 在Adobe Journey Optimizer中通过A/B测试进行的{hide-from-toc}[内容更改](/help/main/c-integrating-target-with-mac/ajo/content-change-using-ajo.md)
+      + {hide-from-toc}[在Adobe Journey Optimizer中通过A/B测试进行的内容更改](/help/main/c-integrating-target-with-mac/ajo/content-change-using-ajo.md)
       + {hide-from-toc}[在网页中添加或隐藏组件](/help/main/c-integrating-target-with-mac/ajo/add-hide-content-using-ajo.md)
   + [Experience Cloud 受众](/help/main/c-integrating-target-with-mac/mmp.md)
   + 将Target与Adobe Experience Manager (AEM)集成 {#aem}

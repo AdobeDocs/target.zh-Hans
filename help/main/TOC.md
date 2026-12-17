@@ -3,10 +3,10 @@ user-guide-title: Adobe Target 从业者指南
 breadcrumb-title: Target 指南
 user-guide-description: 了解如何在网站、应用程序和社交渠道中个性化客户体验，从而提升营收。
 feature-set: Target
-source-git-commit: 1c078ae7ebfac713ecc79579b93a468b00f9c888
+source-git-commit: 4aa71bce89324a399e57298fc8362a3792ba1fb2
 workflow-type: tm+mt
-source-wordcount: '1330'
-ht-degree: 69%
+source-wordcount: '1348'
+ht-degree: 68%
 ---
 
 # Adobe Target 从业者指南 {#using}
@@ -33,7 +33,11 @@ ht-degree: 69%
     + [术语表](c-intro/glossary.md)
   + 快速入门 {#get-started}
     + [从 Adobe Experience Cloud 访问 Target](c-intro/target-access-from-mac.md)
-    + [Adobe Target的同事技能](c-intro/coworker-skills.md)
+    + Coworker {#coworker}
+      + [在Adobe Target中使用同事](c-intro/coworker-skills.md)
+      + {hide-from-toc}[在Adobe Target中使用同事](c-intro/coworker-skills-gs.md)
+      + Adobe Target的{hide-from-toc}[同事](c-intro/coworker-target-plugin-skills.md)
+      + {hide-from-toc}[体验优化同事](c-intro/coworker-experience-optimization-skills.md)
     + Adobe Target 欢迎套件 {#welcome}
       + [Target欢迎套件入门](/help/main/c-intro/target-welcome-kit.md)
       + [第 1 章：简介](/help/main/c-intro/target-welcome-kit-1.md)
@@ -104,7 +108,7 @@ ht-degree: 69%
     + {hide-from-toc}[集成 [!DNL Adobe Target Recommendations] 和 [!DNL Adobe Journey Optimizer]](/help/main/c-integrating-target-with-mac/ajo/recs-ajo-integration.md)
     + Adobe Journey Optimizer用例 {#use-cases}
       + {hide-from-toc}[Adobe Journey Optimizer中的热门优化用例 — 基于Web和代码的渠道](/help/main/c-integrating-target-with-mac/ajo/top-ajo-use-cases.md)
-      + {hide-from-toc}[在Adobe Journey Optimizer中通过A/B测试进行的内容更改](/help/main/c-integrating-target-with-mac/ajo/content-change-using-ajo.md)
+      + 在Adobe Journey Optimizer中通过A/B测试进行的{hide-from-toc}[内容更改](/help/main/c-integrating-target-with-mac/ajo/content-change-using-ajo.md)
       + {hide-from-toc}[在网页中添加或隐藏组件](/help/main/c-integrating-target-with-mac/ajo/add-hide-content-using-ajo.md)
   + [Experience Cloud 受众](/help/main/c-integrating-target-with-mac/mmp.md)
   + 将Target与Adobe Experience Manager (AEM)集成 {#aem}
@@ -323,6 +327,7 @@ ht-degree: 69%
     + [“推荐”活动设置](c-recommendations/t-create-recs-activity/recs-activity-settings.md)
     + {hide-from-toc}[预览和启动推荐活动](/help/main/c-recommendations/t-create-recs-activity/previewing-and-launching-your-recommendations-activity.md)
   + [产品建议形式的推荐](c-recommendations/recommendations-as-an-offer.md)
+  + {hide-from-toc}[提供特定于市场的建议](c-recommendations/deliver-market-specific-recommendations.md)
   + 常见问题解答 {#recommendations-faq}
     + [“推荐”常见问题解答](c-recommendations/c-recommendations-faq/recommendations-faq.md)
     + [将“推荐”与电子邮件集成](c-recommendations/c-recommendations-faq/integrating-recs-email.md)

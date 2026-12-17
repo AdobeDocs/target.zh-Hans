@@ -2,7 +2,7 @@
 keywords: 推荐；市场；多市场；区域；环境；收藏集；项目属性；配置文件属性；备份
 description: 了解如何在Adobe Target推荐中显示与其市场匹配的访客推荐。
 title: 提供特定于市场的建议
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hans#premium newtab=true" tooltip="查看Target Premium中包含的内容。"
 hide: hide-from-toc
 feature: Recommendations
 product_v2:
@@ -146,7 +146,7 @@ ht-degree: 0%
 
 * 如果您的网站在投放API调用中选择了具有ID的环境，而不是主机，请自行验证该路由。
 
-有关目录和预览行为，请参阅[配置推荐的设置](https://experienceleague.adobe.com/en/docs/target-dev/developer/recommendations#configure-recommendations-settings)。
+有关目录和预览行为，请参阅[配置推荐的设置](https://experienceleague.adobe.com/zh-hans/docs/target-dev/developer/recommendations#configure-recommendations-settings)。
 
 ## 选项3：将收藏集与受众结合使用 {#collections}
 

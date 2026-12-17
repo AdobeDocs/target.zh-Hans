@@ -28,7 +28,7 @@ topic_v2:
     internal-label: Behavioral data
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 9278d86974eaa7ae441b4a2f8da62d22f93f1e39
 workflow-type: tm+mt
 source-wordcount: '3740'
 ht-degree: 12%
@@ -128,15 +128,21 @@ ht-degree: 12%
 例如，名为`recsAttributeRegion`的以下脚本基于访客所在的区域：
 
 ```
-var region = mbox.param('userRegion');
-if (region) return region;
+var region = user.get('recsAttributeRegion');
+if (!region) {
+    region = mbox.param('userRegion');
+}
+return region;
 ```
 
 同样，名为`recsAttributeLoyaltyTier`的以下脚本基于访客的忠诚度级别进行推荐：
 
 ```
-var tier = mbox.param('visitorLoyaltyTier');
-if (tier) return tier;
+var tier = user.get('recsAttributeLoyaltyTier');
+if (!tier) {
+    tier = mbox.param('visitorLoyaltyTier');
+}
+return tier;
 ```
 
 创建并激活脚本后，相应的&#x200B;**[!UICONTROL 区域]**&#x200B;或&#x200B;**[!UICONTROL 忠诚度级别]**&#x200B;条目将在创建标准窗口的配置文件属性下拉列表中变得可用。 `recsAttribute`前缀本身未显示在下拉列表中。

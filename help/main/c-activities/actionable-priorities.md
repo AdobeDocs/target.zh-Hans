@@ -5,9 +5,9 @@ title: 可操作的优先级
 feature: Activities
 role: User
 level: Beginner
-source-git-commit: 91c48fd0d121dae107bf3e278118363cfc9be304
+source-git-commit: 1380dfccf4f09fe66e5ff00072d43a6cc24cf69f
 workflow-type: tm+mt
-source-wordcount: '1801'
+source-wordcount: '1803'
 ht-degree: 0%
 ---
 # 可操作的优先级 {#actionable-priorities}
@@ -43,7 +43,8 @@ ht-degree: 0%
 * 手动A/B测试处于活动状态，至少在14天前首次激活，并且没有结束日期或结束日期在未来。
 * 使用标准[!DNL Target]统计方法的测试。 排除使用贝叶斯报表的测试。
 * 使用转化或收入目标量度进行测试。
-* 使用[[!DNL Analytics for Target] (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md)作为其报表源的测试是根据[!DNL Analytics]数据计算的。 排除使用[!DNL Customer Journey Analytics]作为其报表源的测试。
+* 使用[[!DNL Analytics for Target] (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md)作为其报表源的测试是根据[!DNL Analytics]数据计算的。
+* 使用[[!DNL Customer Journey Analytics]](../c-integrating-target-with-mac/cja/target-reporting-in-cja.md)作为其报表源的测试是根据[!DNL Customer Journey Analytics]数据进行评估的。
 
 只有在体验至少接收了1,000位访客后，才会与控制体验进行比较。
 

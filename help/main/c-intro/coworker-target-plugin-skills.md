@@ -6,7 +6,7 @@ feature: Overview
 role: User
 level: Beginner, Intermediate
 hide: true
-source-git-commit: 654832fddd8037b8d0cab5e275a40aceec5d8ef8
+source-git-commit: becb999cbae913fa02a5dc3b72e7fc3a8306f049
 workflow-type: tm+mt
 source-wordcount: '1848'
 ht-degree: 2%
@@ -26,7 +26,7 @@ ht-degree: 2%
 * [体验优化同事](/help/main/c-intro/coworker-experience-optimization-skills.md)
 * Adobe Target的&#x200B;**同事**
 
-使用&#x200B;**Adobe Target**&#x200B;插件的技能来浏览Target资源、检索活动报告以及管理活动、受众、选件和推荐。 在同事聊天中描述您的任务，然后在采取行动之前查看返回的推荐、配置或分析。 要查找替代以前的技能的技能，请参阅[以前的技能及其替代技能](/help/main/c-intro/coworker-skills.md#previous-skills)。
+使用&#x200B;**Adobe Target**&#x200B;插件的技能来浏览Target资源、检索活动报告以及管理活动、受众、选件和推荐。 在同事聊天中描述您的任务，然后在采取行动之前查看返回的推荐、配置或分析。 要查找替代以前的技能的技能，请参阅[以前的技能及其替代技能](/help/main/c-intro/coworker-skills-gs.md#previous-skills)。
 
 | 技能 | 作用 |
 | --- | --- |
